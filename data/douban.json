@@ -83,7 +83,7 @@
   {
    "name": "请勿打扰",
    "type": "书籍",
-   "rating": "8.2",
+   "rating": "8.1",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/38615559/",
    "source": "https://book.douban.com/subject/38615559/"
@@ -129,5 +129,5 @@
    "source": "https://book.douban.com/subject/38362466/"
   }
  ],
- "lastUpdated": "2026-11-29T03:15:43.800691+00:00"
+ "lastUpdated": "2026-11-29T11:14:45.002346+00:00"
 }

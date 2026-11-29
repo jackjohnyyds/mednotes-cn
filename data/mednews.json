@@ -95,6 +95,54 @@
    "source": "WHO 新闻",
    "summary": "Nine CEPI-supported candidate vaccines are part of the COVAX initiative, with a further nine candidates under evaluation, and procurement conversations on-going…",
    "english": true
+  },
+  {
+   "title": "Table for one: Why my self-care treat is a fancy meal on my own",
+   "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+   "time": "Sun, 29 Nov 2026 10:42:17 GMT",
+   "source": "BBC Health",
+   "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+   "english": true
+  },
+  {
+   "title": "Pharmacies get new powers to swap prescriptions during shortages",
+   "link": "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss",
+   "time": "Sat, 28 Nov 2026 06:00:11 GMT",
+   "source": "BBC Health",
+   "summary": "If a medicine is out of stock, staff can offer the same drug in a different strength or form, like a capsule instead of a pill.",
+   "english": true
+  },
+  {
+   "title": "Should I get a flu vaccine now?",
+   "link": "https://www.bbc.co.uk/news/articles/cq8e018jyjngo?at_medium=RSS&at_campaign=rss",
+   "time": "Sat, 28 Nov 2026 01:03:11 GMT",
+   "source": "BBC Health",
+   "summary": "Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?",
+   "english": true
+  },
+  {
+   "title": "What's behind the surge in severe flu cases?",
+   "link": "https://www.bbc.co.uk/news/videos/cwq6e8pez0j7o?at_medium=RSS&at_campaign=rss",
+   "time": "Fri, 27 Nov 2026 13:23:13 GMT",
+   "source": "BBC Health",
+   "summary": "A surge in severe cases of flu has prompted health officials in England to urge those most at risk to get vaccinated as soon as possible.",
+   "english": true
+  },
+  {
+   "title": "NHS boss warns of 'horrible spike' in flu as hospital admissions surge",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o?at_medium=RSS&at_campaign=rss",
+   "time": "Fri, 27 Nov 2026 09:57:37 GMT",
+   "source": "BBC Health",
+   "summary": "Health officials are urging those at risk of getting flu to get vaccinated as soon as possible.",
+   "english": true
+  },
+  {
+   "title": "Reform UK pledges to scrap hospital parking fees in England",
+   "link": "https://www.bbc.co.uk/news/articles/cw62pn8mdn39o?at_medium=RSS&at_campaign=rss",
+   "time": "Fri, 27 Nov 2026 06:00:41 GMT",
+   "source": "BBC Health",
+   "summary": "The party says it would compensate NHS trusts for lost fees by charging foreign nationals more for care.",
+   "english": true
   }
  ],
  "progress": {
@@ -222,126 +270,30 @@
   ],
   "drug": [
    {
-    "title": "适应症专利期补偿，仅仅是司美格鲁肽把生物类似药拦了一下么？",
-    "link": "https://news.yaozh.com/archive/49468.html",
-    "source": "药智新闻",
+    "title": "胃癌CAR-T治疗解析：临床获益与风险管理",
+    "link": "http://www.jksb.com.cn/html/activities/activitiesNotice/2026/1126/261546.html",
+    "source": "健康时报",
     "time": "",
     "summary": "",
     "english": false
    },
    {
-    "title": "看得见的疗效，算不清的价格：院内制剂尽调报告怎么写？",
-    "link": "https://news.yaozh.com/archive/49482.html",
-    "source": "药智新闻",
+    "title": "11月起，这些医药健康新规将影响你我生活",
+    "link": "https://www.jksb.com.cn/index.php?m=content&c=index&a=show&catid=788&id=260512",
+    "source": "健康时报",
     "time": "",
     "summary": "",
     "english": false
    },
    {
-    "title": "不押注新分子，海鲸药业凭什么把维生素D「四层通吃」？",
-    "link": "https://news.yaozh.com/archive/49483.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "眼科产品立项的“1+2+3”打法",
-    "link": "https://news.yaozh.com/archive/49484.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "参比制剂备案综述材料，如何搭建证据链？",
-    "link": "https://news.yaozh.com/archive/49481.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "3·15丨中国药品质量不合格报告",
-    "link": "https://news.yaozh.com/archive/47440.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "3·15丨中成药质量不合格报告",
-    "link": "https://news.yaozh.com/archive/47460.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "3·15丨中药材质量不合格报告",
-    "link": "https://news.yaozh.com/archive/47481.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "2027第34届河北医疗设备与健康产业展览会",
-    "link": "https://news.yaozh.com/meeting/detail/2048",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "2027 山东检验医学及体外诊断试剂展览会",
-    "link": "https://news.yaozh.com/meeting/detail/2046",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "| 药智新闻",
-    "link": "https://news.yaozh.com/?=yaozh",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "| 药智大讲堂",
-    "link": "https://edu.yaozh.com/",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "| 药智传媒",
-    "link": "https://meeting.yaozh.com/",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "| 药智数据",
-    "link": "https://db.yaozh.com",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "渝ICP备10200070号-3",
-    "link": "https://beian.miit.gov.cn/",
-    "source": "药智新闻",
+    "title": "107个新增、51个1类新药：凭什么它们能拿到2026医保入场券？",
+    "link": "https://news.39.net/shx/261119/x4xkrb4.html",
+    "source": "39健康网",
     "time": "",
     "summary": "",
     "english": false
    }
   ]
  },
- "lastUpdated": "2026-11-29T03:15:42.003273+00:00"
+ "lastUpdated": "2026-11-29T11:14:56.639701+00:00"
 }

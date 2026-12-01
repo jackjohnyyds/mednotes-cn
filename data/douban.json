@@ -65,69 +65,69 @@
    "source": "https://movie.douban.com/subject/36618556/"
   },
   {
-   "name": "工作日",
-   "type": "书籍",
-   "rating": "9",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/37938904/",
-   "source": "https://book.douban.com/subject/37938904/"
-  },
-  {
-   "name": "洛夫戴先生的小出游",
+   "name": "镜中镜",
    "type": "书籍",
    "rating": "8.3",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38567087/",
-   "source": "https://book.douban.com/subject/38567087/"
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38451627/",
+   "source": "https://book.douban.com/subject/38451627/"
   },
   {
-   "name": "我来自己说",
+   "name": "一个梦境旅行家的笔记",
    "type": "书籍",
-   "rating": "8.7",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39005512/",
-   "source": "https://book.douban.com/subject/39005512/"
+   "rating": "8.8",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38451628/",
+   "source": "https://book.douban.com/subject/38451628/"
   },
   {
-   "name": "壶中野史",
+   "name": "当“修多罗”成为经典",
+   "type": "书籍",
+   "rating": "8.4",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38597195/",
+   "source": "https://book.douban.com/subject/38597195/"
+  },
+  {
+   "name": "父权制的起源",
+   "type": "书籍",
+   "rating": "8.4",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39003126/",
+   "source": "https://book.douban.com/subject/39003126/"
+  },
+  {
+   "name": "世界诞生之日",
+   "type": "书籍",
+   "rating": "9.4",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38552193/",
+   "source": "https://book.douban.com/subject/38552193/"
+  },
+  {
+   "name": "一个人的地球派对",
+   "type": "书籍",
+   "rating": "9.1",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38649814/",
+   "source": "https://book.douban.com/subject/38649814/"
+  },
+  {
+   "name": "罗马皇帝",
    "type": "书籍",
    "rating": "",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38907949/",
-   "source": "https://book.douban.com/subject/38907949/"
+   "doubanLink": "https://book.douban.com/subject/38649328/",
+   "source": "https://book.douban.com/subject/38649328/"
   },
   {
-   "name": "堂吉诃德",
+   "name": "两世纪间的普鲁斯特",
    "type": "书籍",
-   "rating": "",
+   "rating": "9.1",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38990624/",
-   "source": "https://book.douban.com/subject/38990624/"
-  },
-  {
-   "name": "孔子与中国之道",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/37231916/",
-   "source": "https://book.douban.com/subject/37231916/"
-  },
-  {
-   "name": "螃蟹挥钳而来",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38904204/",
-   "source": "https://book.douban.com/subject/38904204/"
-  },
-  {
-   "name": "阿耆尼",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/37562584/",
-   "source": "https://book.douban.com/subject/37562584/"
+   "doubanLink": "https://book.douban.com/subject/38499938/",
+   "source": "https://book.douban.com/subject/38499938/"
   }
  ],
- "lastUpdated": "2026-11-30T12:39:23.103051+00:00"
+ "lastUpdated": "2026-12-01T03:15:52.262982+00:00"
 }

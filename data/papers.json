@@ -1,389 +1,380 @@
 {
  "items": [
   {
-   "pmid": "43109168",
-   "title": "When they bounce back: characteristics of paediatric acute care cardiology unit readmissions.",
-   "abstract": "Readmissions are a burden and common hospital quality metric. Unplanned readmissions are frequent in children with congenital and acquired cardiac defects. We sought to describe the characteristics of 7-day unplanned readmissions in children following paediatric acute care cardiology unit discharge using multicentre cardiac registry data. Utilizing the Paediatric Acute Care Collaborative and Paediatric Cardiac Critical Care Consortium registries for index and readmission hospitalisation data, we examined paediatric acute care cardiology unit encounters ending in discharge to home. Unplanned readmissions to the discharging hospital within 7 days of discharge were captured. Differences in 7-day unplanned readmission rates were assessed with respect to demographic factors, index admission type, and total index admission length of stay. The 7-day unplanned readmission rate was 4.9% (2,406/48,734) with variability noted between centres. Median time to unplanned readmission was 4.0 days. The 7-day unplanned readmission rate was higher for discharges from medical admissions (5.3% versus 4.4%, p p p = 0.0049). Patients who were readmitted had a longer index hospital length of stay (7.0 versus 5.0 days, p < 0.0001). Children with cardiac defects who experience unplanned readmission within 7 days after discharge have significant morbidity. Factors associated with unplanned readmission were identified with variability in readmission rates between centres. This suggests that this outcome may be modifiable through standardisation and quality improvement efforts. Further analyses will aim to identify risk factors that can be targeted to reduce readmissions and improve patient outcomes.",
-   "journal": "Cardiology in the young",
+   "pmid": "43112571",
+   "title": "Prevalence of Undiagnosed Valvular Heart Disease in Community-Dwelling Older Adults: Cross-Sectional Study.",
+   "abstract": "The burden of valvular heart disease (VHD) is increasing with global population aging. However, population-based data on undiagnosed VHD in community-dwelling older Chinese adults are limited. The use of N-terminal pro-brain natriuretic peptide (NT-proBNP) as a biomarker for identifying undiagnosed VHD has not been evaluated. In this cross-sectional study, we aimed to determine the prevalence and correlates of previously undiagnosed moderate to severe VHD among adults aged &#x2265;60 years in a Shanghai community, with a focus on the association with NT-proBNP. We enrolled 4765 adults (aged &#x2265;60 years) without known VHD who attended routine health examinations in Shanghai, China. All participants underwent echocardiography, clinical evaluation, and NT-proBNP measurement. Among 4765 participants, 333 (7%) had newly diagnosed moderate to severe VHD. Regurgitant lesions predominated: tricuspid regurgitation in 166 (3.5%), aortic regurgitation in 148 (3.1%), and mitral regurgitation in 112 (2.3%). Stenotic lesions were rare (n=6, 0.1%). Of the 333 affected participants, 229 (68.8%) were asymptomatic. Participants with VHD had higher NT-proBNP levels (median 161.0, IQR 103.5-316.5 vs median 90.0, IQR 58.0-141.0 ng/L; P 2 ; OR 0.695, 95% CI 0.524-0.922; P=.01), obesity (BMI &#x2265;28 kg/m 2 ; OR 0.374, 95% CI 0.226-0.620; P<.001), diabetes mellitus (OR 0.595, 95% CI 0.436-0.812; P=.001), systolic blood pressure (per 10 mm Hg increase: OR 1.109, 95% CI 1.025-1.199; P=.01), diastolic blood pressure (per 10 mm Hg increase: OR 0.819, 95% CI 0.716-0.936; P=.003), LVEF (OR 0.929, 95% CI 0.905-0.955; P<.001), and NT-proBNP &#x2265;125 ng/L (OR 3.053, 95% CI 2.361-3.948; P<.001). Receiver operating characteristic analysis showed that the optimal NT-proBNP cutoff (119.5 ng/L) predicted undiagnosed VHD with 69.4% sensitivity and 67.2% specificity (area under the curve 0.739, 95% CI 0.728-0.751; P<.001). In analyses stratified by sex and by predominant regurgitant lesion type, atrial fibrillation and elevated NT&#x2011;proBNP (&#x2265;125 ng/L) remained independent correlates of newly diagnosed VHD in both men and women, as well as across tricuspid, aortic, and mitral regurgitation. In this community-based study of older Chinese adults, newly diagnosed moderate to severe VHD was common, predominantly regurgitant, and largely asymptomatic, highlighting the public health importance of early detection. Elevated NT&#x2011;proBNP was independently associated with newly diagnosed VHD across both sexes and regurgitant lesion types. Prospective studies are warranted to determine whether incorporating NT-proBNP can improve the selection of older adults for echocardiographic evaluation.",
+   "journal": "JMIR aging",
    "year": "2026",
    "authors": [
-    "Sarah Plummer",
-    "Sonali Patel",
-    "Amy Schiller",
-    "Garret W Reichle",
-    "Justin Elhoff",
-    "Andrew H Smith",
-    "Alexandra Birely",
-    "Erica DelGrippo",
-    "Alaina K Kipps",
-    "Amy Lay",
-    "Trisha Patel",
-    "Emily Becker",
-    "Samuel P Hanke"
+    "Sibin Guan",
+    "Manyun Huang",
+    "Jie Xu",
+    "Xin Gong",
+    "Min Wang",
+    "Hao Hu",
+    "Yagang Ding",
+    "Wei Han"
    ],
-   "doi": "10.1017/S1047951126125050",
+   "doi": "10.2196/99925",
    "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43109168/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112571/"
   },
   {
-   "pmid": "43109162",
-   "title": "Sodium-Glucose Cotransporter-2 Inhibitor Therapy and Risk of Incident Atrial Fibrillation in Patients With Heart Failure With Preserved Ejection Fraction and Type 2 Diabetes.",
-   "abstract": "Atrial fibrillation (AF) frequently coexists with heart failure with preserved ejection fraction (HFpEF), particularly in patients with type 2 diabetes, due to shared cardiometabolic and inflammatory mechanisms. Sodium-glucose cotransporter-2 inhibitors (SGLT2is) have demonstrated cardiovascular benefit in HFpEF, but data regarding prevention of incident AF remain limited. We performed a retrospective propensity score-matched cohort study using the TriNetX Research Network. Adults aged &#x2265;18 years with HFpEF and diabetes mellitus receiving oral antihyperglycemic therapy were identified. Patients receiving SGLT2is were matched 1:1 with those receiving dipeptidyl peptidase-4 inhibitors (DPP-4is). The primary outcome was incident AF/flutter. Secondary outcomes included all-cause mortality, ischemic stroke, and composite major adverse cardiovascular events (cMACEs; all-cause mortality, ischemic stroke, or acute myocardial infarction). Associations were assessed using hazard ratios (HRs) and risk ratios (RRs). After propensity matching, 37,108 patients were included (18,554 per group). Compared with DPP-4i therapy, SGLT2i use was associated with lower incidence of AF/flutter (17.8% vs. 19.2%; HR: 0.84, RR: 0.93), all-cause mortality (12.5% vs. 21.4%; HR: 0.53, RR: 0.59), ischemic stroke (7.4% vs. 8.7%; HR: 0.78, RR: 0.85), and cMACE (24.4% vs. 33.0%; HR: 0.66, RR: 0.74). In patients with HFpEF and diabetes mellitus, SGLT2i therapy was associated with lower rates of incident AF/flutter and adverse cardiovascular outcomes, supporting a potential role for SGLT2is in modifying arrhythmic risk in addition to established cardiometabolic benefits.",
-   "journal": "Cardiology",
+   "pmid": "43112369",
+   "title": "P2Y12 Inhibitor Pretreatment in ST-elevation Myocardial Infarction: A Frequentist and Bayesian Meta-Analysis.",
+   "abstract": "The optimal timing of P2Y12 inhibitor administration remains a subject of debate. While P2Y12 pretreatment may enhance early platelet inhibition, its impact in patients with ST-elevation myocardial infarction (STEMI) is yet unclear. This meta-analysis aimed to evaluate the safety and efficacy of P2Y12 inhibitor pretreatment in patients with STEMI. We systematically examined PubMed, Scopus and Cochrane databases to identify studies evaluating the association between P2Y12 inhibitor pretreatment and clinical outcomes in patients with STEMI undergoing PCI. The primary outcomes were all-cause mortality and major adverse cardiovascular events (MACE), while secondary outcomes included myocardial infarction, stent thrombosis, major bleeding and angiographic findings before and after PCI. A total of twenty-five studies, comprising 121,925 patients (76,128 pretreatment vs 45,797 no pretreatment) were included in the analysis. P2Y12 inhibitor pretreatment was associated with a reduction in all-cause mortality (Risk ratio (RR): 0.78, 95% CI: 0.62-0.97), MACE (RR: 0.89, 95% CI: 0.80-0.98), stent thrombosis (RR: 0.53, 95% CI: 0.28-0.99) and a lower initial coronary perfusion (TIMI 0/1 pre-PCI; RR: 0.93, 95% CI: 0.88-0.99). There were no differences regarding major bleeding (RR: 0.92, 95% CI: 0.80-1.04) and stroke (RR: 0.89, 95% CI: 0.52-1.52). Subgroup analyses demonstrated that the associations with lower all-cause mortality and MACE were statistically significant only in unadjusted studies. These findings support a selective rather than routine pretreatment strategy, emphasizing individualized decision-making based on anticipated delays to reperfusion and clinical risk profile. Further randomized studies with more potent P2Y12 inhibitors, especially prasugrel, are needed to evaluate the robustness of these associations.",
+   "journal": "European heart journal. Cardiovascular pharmacotherapy",
    "year": "2026",
    "authors": [
-    "Irene Animah Acheampong",
-    "George Blankson",
-    "Dennis Danso Kumi",
-    "Esther Bajo Tetteh",
-    "Adama Seidu",
-    "Claire Sullivan",
-    "Michael Zacharias"
+    "Nikolaos Vythoulkas-Biotis",
+    "Konstantinos Kalogeras",
+    "Theoni Theodoropoulou",
+    "Panteleimon Pantelidis",
+    "Maria Xenou",
+    "Ioannis Gialamas",
+    "Antonios Lysandrou",
+    "Georgios E Zakynthinos",
+    "Maria Bozika",
+    "Savvas Sarantos",
+    "Stella-Maria Kyvelou",
+    "Georgios J Vlachojannis",
+    "Manolis Vavuranakis",
+    "Gerasimos Siasos"
    ],
-   "doi": "10.1159/crd/absag026",
+   "doi": "10.1093/ehjcvp/pvag107",
    "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43109162/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112369/"
   },
   {
-   "pmid": "43109155",
-   "title": "Association of 24-Hour Anion Gap Difference With Short-Term Mortality in Critically Ill Patients With Heart Failure and Infection.",
-   "abstract": "High anion gap (AG) indicates poor prognosis in critical illness. However, the prognostic significance of dynamic early AG changes in patients with concurrent heart failure (HF) and infection remains unclear. We aimed to evaluate the association between the 24-hour AG difference and short-term mortality in this population. This retrospective cohort study utilized the Zigong Fourth People's Hospital database. Patients with HF and infection admitted to the intensive care unit (ICU) were included. A 24-hour landmark analysis was applied. The AG difference was categorized based on the change (&#x394;AG) from admission to 24 hours: Decreasing (&#x394;AG 2 mmol/L). The primary outcome was 7-day all-cause mortality. A total of 299 patients were included. The 7-day mortality was 24.1%. In multivariable Cox analysis adjusted for confounders including baseline lactate and renal function, the stable difference was significantly associated with increased 7-day mortality compared to the Decreasing group (hazard ratio [HR] 2.43, 95% CI: 1.27-4.63, p = 0.007). The Increasing group showed a trend toward higher risk (HR 1.74, p = 0.126). Subgroup analyses revealed significant interactions, where the risk of an increasing difference was amplified in patients with hyperlactatemia (>2.0 mmol/L, HR 2.65) or renal dysfunction (estimated glomerular filtration rate <60, HR 6.27). Albumin-corrected AG sensitivity analysis confirmed these findings. Failure to decrease the AG within the first 24 hours of ICU admission is associated with a higher risk of short-term mortality in patients with HF and infection. The prognostic value of AG difference is particularly pronounced in high-risk subgroups with hemodynamic or metabolic instability.",
-   "journal": "Cardiology",
+   "pmid": "43112340",
+   "title": "Enhancer-Controlled Promoterless Adeno-Associated Virus With Improved Loading Capacity and Tissue Specificity.",
+   "abstract": "",
+   "journal": "Circulation",
    "year": "2026",
    "authors": [
-    "Xinyuan Gong",
-    "Jinfeng Yang",
-    "Shuang Yang",
-    "Mengmeng Dou"
-   ],
-   "doi": "10.1159/crd/absag022",
-   "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43109155/"
-  },
-  {
-   "pmid": "43109108",
-   "title": "Electrocardiographic and electrophysiological characteristics of paediatric ventricular arrhythmias successfully ablated at the left coronary cusp with and without prepotentials.",
-   "abstract": "In the ablation of ventricular arrhythmias originating from the left coronary cusp, prepotential, which may reflect preferential conduction, are used to guide ablation. In cases without a prepotential, ablation is guided by the earliest activation. Reports investigating prepotential and their clinical characteristics remain limited. We aimed to characterise the electrocardiographic and electrophysiological differences between paediatric patients with and without prepotentials undergoing successful ventricular arrhythmia ablation at the left coronary cusp. We conducted a retrospective medical record review of paediatric patients. Between April 2007 and December 2023, 12 paediatric patients who underwent successful ventricular arrhythmias ablation at the left coronary cusp were classified into a prepotential group ( n = 8) and a nonprepotential group ( n = 4). We compared electrocardiographic findings, intracardiac electrograms, and ablation outcomes between the groups. In the nonprepotential group ( n = 4), the transitional zone extended from V1 to V3. In the prepotential group ( n = 8), five cases had similar findings, while three extended to V4 or V5. The prepotential group had significantly larger maximum deflection index and peak deflection index. Intracardiac electrograms at the ablation site showed a significantly longer interval from QRS onset to unipolar -dV/dTmax in the prepotential group. The prepotential group had no recurrence, whereas the nonprepotential group had one case. In paediatric ventricular arrhythmias successfully ablated at the left coronary cusp, prepotentials were associated with distinct electrocardiographic and electrophysiological characteristics, potentially reflecting a deeper, intramural substrate.",
-   "journal": "Cardiology in the young",
-   "year": "2026",
-   "authors": [
-    "Ryo Nakagawa",
-    "Kazuhisa Suzuki",
-    "Yoko Yoshida",
-    "Tsugutoshi Suzuki",
-    "Yoshihide Nakamura"
-   ],
-   "doi": "10.1017/S1047951126124986",
-   "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43109108/"
-  },
-  {
-   "pmid": "43109106",
-   "title": "Aortic valve neocuspidisation in paediatric patients: mid&#x2011;term clinical and echocardiographic outcomes.",
-   "abstract": "Aortic valve disease in children still presents challenges due to anatomical variations and the technical limitations of conventional aortic valve replacement. The aortic valve neocuspidisation reconstructs pericardial neoscups and has shown promising haemodynamic outcomes, particularly encouraging early results. However, medium- and long-term evidence in children is limited. This retrospective study included 16 consecutive paediatric patients who underwent aortic valve neocuspidisation between April 2020 and November 2025. Clinical and echocardiographic outcomes were evaluated using serial transthoracic echocardiography. Echocardiographic parameters included the aortic regurgitation vena contracta width index, transvalvular aortic stenosis gradients, left ventricular end-diastolic diameter, and aortic root dimensions. The vena contracta index indicative of aortic regurgitation was measured as 6.1 mm/m 2 pre-operatively, 2.38 mm/m 2 in the early post-operative period, and 2.25 mm/m 2 at mid-term follow-up. Aortic stenosis gradients similarly improved from 62 mmHg to 18.5 mmHg ( p < 0.01). Left ventricular end-diastolic diameter (standard deviation score) demonstrated a sustained reduction. During a median follow-up of 45.5 months, only one patient (6.25%) required re-intervention (Ross procedure). Median ICU and hospital length of stay were 1.5 days and 7 days, respectively. Freedom from moderate/severe aortic regurgitation was 93.75%. No mortality, valve replacement, or post-operative endocarditis occurred. Aortic valve neocuspidisation was feasible and associated with favourable mid-term haemodynamic results in this small cohort of paediatric patients. Significant improvements in aortic regurgitation, transvalvular gradients, and left ventricular remodelling were maintained during follow-up. However, durability and comparative efficacy require confirmation in larger multicenter studies with longer follow-up.",
-   "journal": "Cardiology in the young",
-   "year": "2026",
-   "authors": [
-    "Atakan Atalay",
-    "Ba&#x15f;ak Soran T&#xfc;rkcan",
-    "Arif &#xd6;zbay",
-    "&#xd6;zge &#xd6;zdemir",
-    "Ay&#xe7;a Haksever",
-    "F Aysenur Pac",
-    "Alper Haz&#x131;m Gursu",
-    "Emine Azak",
-    "&#x130;brahim Ece",
-    "Oguzhan Dogan"
-   ],
-   "doi": "10.1017/S1047951126124901",
-   "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43109106/"
-  },
-  {
-   "pmid": "43109180",
-   "title": "Harnessing pharmacogenomics to optimize monoclonal antibody-based precision oncology: from leveraging biomarkers to patient stratification and pharmacists' implementation.",
-   "abstract": "Cancer immunotherapy has significantly advanced cancer treatment by harnessing the body's immune system to recognize and eliminate tumor cells while reducing harm to healthy tissues. These therapeutics span two structurally and functionally distinct paradigms: passive targeted mAbs (such as anti-EGFR, anti-VEGF, and anti-CD20 mAbs) that directly disrupt oncogenic signaling networks or recruit host effector mechanisms to clear tumor cells, and active immunotherapeutic mAbs (such as immune checkpoint inhibitors) that disrupt receptor-ligand pairings to restore native T-cell-mediated anti-tumor surveillance. However, patient responses to these therapies vary considerably, and treatment-related toxicities remain a challenge. Pharmacogenomics (PGx) has emerged as a promising tool for understanding these differences by identifying genetic factors that influence treatment outcomes. A comprehensive literature search was conducted across the PubMed/MEDLINE, Scopus, and Web of Science databases for articles published between January 2010 and January 2026, using keywords related to mAbs, pharmacogenomics, and oncology precision medicine. This review explores how pharmacogenomics and biomarkers help predict the effectiveness and safety of targeted and immunotherapeutic mAb treatments in guiding patient selection and treatment decisions, while emphasizing pharmacists' roles in genetic testing, patient education, result interpretation, interdisciplinary collaboration, and advancing personalized medicine.",
-   "journal": "Pharmacogenomics",
-   "year": "2026",
-   "authors": [
-    "Ghena Abedalqader",
-    "Anmar Al-Taie",
-    "Semra &#x15e;arda&#x15f;"
-   ],
-   "doi": "10.1080/14622416.2026.2771127",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43109180/"
-  },
-  {
-   "pmid": "43108967",
-   "title": "From Remission to Complication: Hemophagocytic Lymphohistiocytosis and Avascular Necrosis During Brentuximab Therapy in Hodgkin Lymphoma.",
-   "abstract": "Relapsed and refractory classical Hodgkin lymphoma (HL) remains a significant clinical challenge despite advances in salvage chemotherapy and autologous stem cell transplantation (ASCT). We report the case of a 37-year-old man diagnosed with stage II classical HL and treated at the university hospital in Alexandria, Egypt, who initially achieved complete remission following doxorubicin, bleomycin, vinblastine, and dacarbazine (ABVD) chemotherapy but relapsed within six months. He subsequently received salvage dexamethasone, high-dose cytarabine, and cisplatin (DHAP) chemotherapy followed by ASCT, achieving remission. A second relapse occurred, and the patient was treated with brentuximab vedotin in combination with bendamustine, resulting in complete metabolic remission. During maintenance brentuximab therapy, he developed recurrent low-grade fever, pancytopenia, and progressive left hip pain. Imaging revealed a fluorodeoxyglucose (FDG)-avid osteolytic lesion in the femoral head without evidence of nodal disease, raising concern for relapse. However, bone marrow biopsy demonstrated hemophagocytosis without lymphoma infiltration. Laboratory evaluation showed markedly elevated ferritin and triglyceride levels, supporting the diagnosis of hemophagocytic lymphohistiocytosis (HLH). Brentuximab therapy was discontinued, and corticosteroids and cyclosporine were administered, followed by gradual clinical and hematologic improvement. Subsequent magnetic resonance imaging (MRI) revealed avascular necrosis of the femoral head with multiple bone infarcts. Follow-up evaluation later confirmed disease relapse. This case highlights the diagnostic complexity of distinguishing disease progression from treatment-related complications in refractory classical HL and underscores the importance of early recognition of HLH and avascular necrosis as rare but serious adverse events associated with targeted and immunomodulatory therapies. Prompt diagnosis and appropriate management are essential to optimize patient outcomes.",
-   "journal": "Cureus",
-   "year": "2026",
-   "authors": [
-    "Maram Badra",
-    "Abdulrahman Zaki",
-    "Nooran Soror",
-    "Reem Eshra",
-    "Ashraf Elghandour",
-    "Ahmed H Abdulfattah",
-    "Mohamed H Elbahoty"
-   ],
-   "doi": "10.7759/cureus.118835",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43108967/"
-  },
-  {
-   "pmid": "43108884",
-   "title": "Contemporary evidence and specific treatment strategies for sinonasal squamous cell carcinoma.",
-   "abstract": "Sinonasal squamous cell carcinoma (SNSCCa) management is shifting from primary surgery toward organ preservation, where oncologic control must be balanced against functional morbidity. This review evaluates contemporary evidence guiding multimodality management strategies in SNSCCa specifically. Prospective phase II studies support induction chemotherapy as a response-directed approach that may permit skull base, orbit, and palate preservation in selected patients. Immunotherapy has shown encouraging outcomes in recurrent or metastatic disease, although its curative-intent role remains undefined. Molecular characterization has identified clinically relevant SNSCCa subgroups, emphasizing the rationale for genomic testing and biomarker-directed therapy. Advances in radiation administration and selective management of the clinically node-negative neck may contribute to individualized treatment, but supporting evidence remains limited. Management is shifting from a uniform surgery-first paradigm toward multidisciplinary, response-adapted care. Induction chemotherapy currently offers the strongest evidence for organ preservation, whereas immunotherapy, molecular targeting, and advanced radiation techniques require further prospective validation.",
-   "journal": "Current opinion in otolaryngology & head and neck surgery",
-   "year": "2026",
-   "authors": [
-    "Yara Yammine",
-    "Ryan K Thorpe",
-    "Ralph Abi Hachem"
-   ],
-   "doi": "10.1097/MOO.0000000000001168",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43108884/"
-  },
-  {
-   "pmid": "43108880",
-   "title": "Sentinel node biopsy in early oral cancer: evidence and challenges in its implementation.",
-   "abstract": "Elective neck dissection remains the default for the clinically node-negative neck in early oral squamous cell carcinoma, although most dissected necks are pathologically negative. This review appraises literature from the past 18&#x200a;months on sentinel lymph node biopsy (SLNB) and examines why its adoption lags the evidence. New cohorts and matched analyses report negative predictive values of 93-98% and no survival penalty when occult metastasis is detected by SLNB rather than elective dissection. False negatives cluster in tumors with greater depth of invasion, larger size, floor-of-mouth location and T3-T4 stage. Micrometastases appear to carry prognosis similar to pN1 disease, whereas isolated tumor cells do not, although the evidence is of low certainty. Tilmanocept, hybrid indocyanine green-radiocolloid tracers and magnetic nanoparticles address shine-through and technical logistics. Economic evaluations from India, the United States and Brazil find SLNB cost-saving or highly cost-effective. Yet surveys show adoption below 40% even in well resourced systems. Preclinical data suggest that preserving tumor-draining nodes may favor the response to immunotherapy. For clinical T1-T2N0 oral cancer the evidence question is largely settled. The remaining barriers namely the infrastructure, pathology workflow, staged completion surgery, training and reimbursement are implementation problems. They need solutions, particularly in low- and middle-income countries, where the burden of oral cancer is greatest.",
-   "journal": "Current opinion in otolaryngology & head and neck surgery",
-   "year": "2026",
-   "authors": [
-    "Krishnakumar Thankappan",
-    "Tejal Patel",
-    "Lakshmi Ravunniarth Menon",
-    "Subramania Iyer"
-   ],
-   "doi": "10.1097/MOO.0000000000001170",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43108880/"
-  },
-  {
-   "pmid": "43108746",
-   "title": "Efficacy of Radiotherapy and Immunotherapy Combinations in Non-Small Cell Lung Cancer: A Systematic Review of Randomized Controlled Trials.",
-   "abstract": "The effects of combined radiotherapy (RT) and immunotherapy (IO) in non-small cell lung cancer (NSCLC) were examined by stage, histology, RT modality, and IO type. Following PRISMA guidelines, PubMed, Scopus, and Web of Science were searched through July 2025 for randomized controlled trials. Screening, data extraction, and results synthesis were performed independently by two reviewers. Due to substantial clinical heterogeneity and methodological heterogeneity, meta-analysis was deemed inappropriate, and a structured narrative synthesis was conducted to preserve clinical interpretability. After full-text review of 58 records, 22 RCTs (N&#x2009;=&#x2009;6247) were included. Outcomes were found to vary by disease stage, RT/IO modality, and histology. Median overall survival (OS) in locally advanced disease was reported at 27-29 months versus 9.5-42.2 months in advanced/metastatic settings. Trials employing 3D-CRT/IMRT reported median OS of 25.6-29.2 months, whereas SBRT/SABR outcomes were heterogeneous, with variability primarily reflecting disease stage rather than RT technique. Non-ICI regimens were associated with the longest median OS (~25.6 months) compared with anti-PD-L1 regimens (~16.6 months); adenocarcinoma cohorts exhibited longer median OS than mixed NSCLC populations. RT-IO combinations were observed to confer stage- and modality-dependent survival benefits in NSCLC; further standardized RCTs were recommended to refine patient selection and protocols.",
-   "journal": "Journal of biochemical and molecular toxicology",
-   "year": "2026",
-   "authors": [
-    "Hui Jiang",
-    "Xifeng Zhang"
-   ],
-   "doi": "10.1002/jbt.71212",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43108746/"
-  },
-  {
-   "pmid": "43109046",
-   "title": "Mapping Evidence on Health System Interventions That Improve Access to HIV Services Among Children in Sub-Saharan Africa: A Scoping Review.",
-   "abstract": "Children living with HIV in sub-Saharan Africa (SSA) continue to experience poorer access to HIV services than adults. Persistent gaps in care are driven by health system barriers. Although various health system interventions have been implemented across the region, the evidence remains fragmented, and no comprehensive synthesis has mapped these interventions and their reported outcomes for children living with HIV in SSA. This scoping review mapped the evidence on health system interventions implemented to improve access to HIV services among children in SSA. A scoping review was conducted following the Joanna Briggs Institute methodology and reported according to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews (PRISMA-ScR). PubMed, Embase, Scopus, Web of Science and WHO Global Index Medicus were searched for English-language studies published between January 2015 and July 2025. Eligible studies evaluated health system interventions targeting children aged 0-14&#x2009;years living with HIV in SSA. Two reviewers independently screened studies, extracted data and synthesised findings using descriptive and thematic analysis. Of 5280 records identified, 14 studies from nine SSA countries met the inclusion criteria. Six intervention categories were identified: peer support and differentiated service delivery, digital health interventions, integrated and family-centred service delivery, HIV disclosure interventions, multimonth dispensing of ART and decentralised HIV care with family index testing. Four overarching themes emerged: bringing services closer to children and families, strengthening psychosocial support through peer and community engagement, improving health system responsiveness through innovation and integration and engaging families as partners in HIV care. Multicomponent, child- and family-centred health system interventions incorporating differentiated service delivery, community engagement, decentralised care, digital innovations and psychosocial support may improve access to and engagement with paediatric HIV services in SSA. However, the effectiveness and relative contributions of individual intervention components remain insufficiently characterised. Future implementation research should evaluate the effectiveness, sustainability, cost-effectiveness and scalability of integrated intervention packages, particularly in underrepresented high-burden settings.",
-   "journal": "AIDS research and treatment",
-   "year": "2026",
-   "authors": [
-    "Bilaal Wilson Matola",
-    "Abebe Sorsa Badacho",
-    "Edward Nicol",
-    "Juliet Charity Yauka Nyasulu"
-   ],
-   "doi": "10.1155/arat/7021697",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43109046/"
-  },
-  {
-   "pmid": "43108924",
-   "title": "Receipt of prescribed opioids is associated with achieving quality healthcare indicators among patients with chronic non-cancer pain.",
-   "abstract": "In response to increasing opioid overdose, US providers reduced opioid prescribing, resulting in several unintended consequences. We assessed the impact of opioid receipt on quality health indicators (QHI) among 300 adults prescribed opioids&#x2009;&#x2265;&#x2009;3&#xa0;months in the past year for chronic non-cancer pain (CNCP), with a history of nonprescribed opioid or stimulant use. Achievement of 15 QHI was assessed: syphilis and tuberculosis screening; hepatitis A and B, influenza, and pneumococcal vaccinations; lipid panel; breast, cervical, and colon cancer screening; pneumocystis pneumonia prophylaxis; HIV care visit, viral load, CD4, and risk reduction counseling. We compared quarterly QHI achieved by opioid receipt separately, by category, and by HIV status using generalized estimating equations accounting for repeated measures within individuals. Opioid receipt was associated with achieving a higher proportion of recommended QHI (69.49% vs 63.34%; adjusted difference&#x2009;=&#x2009;+4.74%; 95% CI&#x2009;+3.15%,&#x2009;+6.34%) compared to no opioid receipt. Female versus male gender was associated with a lower proportion of QHI achieved (62.32% vs 69.33%; adjusted difference&#x2009;=&#x2009;-7.01%; 95% CI -11.20%, -2.83%). There was no difference by HIV status. Patients losing access to opioids may receive less recommended preventive health care. Maintaining engagement in preventive and other healthcare should be a central component of opioid stewardship.",
-   "journal": "Journal of public health (Berlin, Germany)",
-   "year": "2026",
-   "authors": [
-    "Kyna Long",
-    "Vanessa M McMahan",
-    "Starley B Shade",
-    "Irene Liu",
-    "Glenn-Milo Santos",
-    "Phillip O Coffin"
-   ],
-   "doi": "10.1007/s10389-025-02495-0",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43108924/"
-  },
-  {
-   "pmid": "43108650",
-   "title": "Update on antivirals for solid organ transplant recipients.",
-   "abstract": "This review provides a summary of key antivirals that are in Phase 2 testing or beyond with relevance to the solid organ transplant recipient. Cytomegalovirus (CMV) and BK are not included as recent reviews and guidelines have covered these topics in detail. There is an expanding armamentarium of antivirals for common viral infections affecting solid organ transplant recipients. CD388/MK-1406 is an antiinfluenza drug-antibody conjugate that has the potential to provide high level protection even in settings when vaccine responses would be limited. Zelicapavir and ziresovir are undergoing studies to treat respiratory syncytial virus (RSV) and clesrovimab should be studied soon to prevent RSV in immunocompromised patients. Novel antivirals and monoclonal antibodies are being developed to allow easier use for SARS-CoV-2 in the immunocompromised. Pritelivir is a novel herpes simplex virus (HSV) antiviral that provides significant benefit for resistant or refractory cases of HSV. Bepirovirsen, elebsiran&#x200a;&#xb1;&#x200a;tobevibart, BRII-70, pevifoscovir and neracorvir are novel hepatitis B virus-active agents with promise improved control and permanent clearance of the virus. Bulevirtide and bemnifosbuvir show promise for hepatitis D virus and hepatitis E virus, respectively. Several small molecule antivirals and monoclonal antibodies give hope for improved options for the management of posttransplant viral infections.",
-   "journal": "Current opinion in organ transplantation",
-   "year": "2026",
-   "authors": [
-    "Rebecca Unterborn",
-    "Michael G Ison"
-   ],
-   "doi": "10.1097/MOT.0000000000001327",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43108650/"
-  },
-  {
-   "pmid": "43108522",
-   "title": "Hepatitis B Vaccine Efficacy in Hemodialysis Patients With Resolved Hepatitis B or Na&#xef;ve to HBV.",
-   "abstract": "Hepatitis B vaccination can prevent hepatitis B virus (HBV) transmission in patients on hemodialysis. However, the long-term efficacy of the vaccine in patients na&#xef;ve to HBV (anti-HBc negative) and with resolved HBV infection (anti-HBc positive and HBsAg negative) undergoing hemodialysis remains unclear. Patients on hemodialysis without protective anti-HBs antibodies were prospectively enrolled. The hepatitis B recombinant vaccine was administered at 0, 1, 2, and 6&#x2009;months as \"full vaccination,\" and prior vaccine responders underwent \"booster vaccination.\" Serum anti-HBs levels were evaluated at regular intervals after vaccination, and an anti-HBs titer >&#x2009;10&#x2009;mIU/mL at 12&#x2009;months was considered indicative of a positive vaccine response. Predictors of vaccine responses were investigated. From March 2019 to June 2024, 108 patients (68 HBV-na&#xef;ve and 40 resolved HBV) were enrolled. Among 96 patients who received full vaccination, HBV-na&#xef;ve patients (n&#x2009;=&#x2009;59) achieved protective anti-HBs titers at 60.9%, 57.7%, 56.4%, and 58.8% at 1, 6, 12, and 18&#x2009;months after vaccination. Patients with resolved HBV infection had vaccine response rates of 65.6%, 64.3%, 61.1%, and 53.3%, respectively. Among 12 patients who received booster vaccinations, the positive rate was 50% and 100% at 12&#x2009;months in the HBV-na&#xef;ve and resolved HBV groups, respectively. Multivariable analysis indicated that younger age and first-month vaccine response predicted 12-month vaccine responses. Patients on hemodialysis who are HBV-na&#xef;ve or have resolved HBV infection can achieve a moderate vaccine response 12&#x2009;months after full or booster vaccination. Annual antibody monitoring with booster vaccination may be recommended.",
-   "journal": "Journal of gastroenterology and hepatology",
-   "year": "2026",
-   "authors": [
-    "Chiuan-Bo Huang",
-    "Tung-Hung Su",
-    "Tai-Chung Tseng",
-    "Tai-Shuan Lai",
-    "Shih-I Chen",
-    "Yu-Hui Hung",
-    "Yu-Long Chu",
-    "Shuei-Liong Lin",
-    "Jia-Horng Kao"
-   ],
-   "doi": "10.1111/jgh.70891",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43108522/"
-  },
-  {
-   "pmid": "43108163",
-   "title": "TabPFN-SHAP metabolic networks reveal chronic liver disease progression and identify a hepatocellular carcinoma screening panel.",
-   "abstract": "The conventional biomarker discovery approach in metabolomics treats metabolites as isolated features, failing to capture their interdependencies. We applied a network-based method using Tabular Prior-Data Fitted Networks (TabPFN) integrated with SHapley Additive exPlanations (SHAP) to derive stage-specific metabolic networks capturing statistical metabolite co-contribution patterns and identify key metabolites. We analyzed 1312 participants across five stages (control, hepatitis, fibrosis, cirrhosis, and hepatocellular carcinoma (HCC)), quantitatively profiling 160 metabolites, and externally validated the results in 721 samples. We compared three approaches: (1) TabPFN-SHAP, (2) conventional statistics with machine learning, and (3) TabPFN-SHAP integrated with literature-validated biomarkers. TabPFN-SHAP-based approaches outperformed the conventional pipeline, revealing distinct stage-specific metabolic signatures with overlapping metabolites between consecutive networks, marking consistently prioritized features. A five-metabolite HCC-screening panel (sebacic acid, alpha-linolenic acid, phenylalanyl-tryptophan, arachidonic acid, and glycocholic acid) was identified. At the screening-oriented cutoff, the panel achieved an AUROC of 0.979 (95% CI: 0.966-0.991) for Control vs HCC and 0.955 (95% CI: 0.936-0.977) for Fibrosis/Cirrhosis vs HCC, with sensitivity of 0.937, specificity &#x2265;0.855, accuracy &#x2265;0.897, and negative predictive value&#x2009;&#x2265;&#x2009;0.981 across both clinical scenarios, outperforming all comparative approaches. TabPFN-SHAP provides an interpretable computational framework for metabolite-panel discovery, with demonstrated utility for HCC screening.",
-   "journal": "NPJ digital medicine",
-   "year": "2026",
-   "authors": [
-    "Yuanyuan Chen",
-    "Tianbiao Yang",
-    "Mengci Li",
-    "Tianlu Chen",
-    "Kejun Zhou",
-    "Huanming Xiao",
-    "Xiaoling Chi",
-    "Xiaoning Wang",
-    "Ping Liu",
-    "Zhenhua Zhang",
-    "Ka Zhang",
-    "Qikai Sun",
-    "Beicheng Sun",
-    "Guoxiang Xie",
-    "Wei Jia"
-   ],
-   "doi": "10.1038/s41746-026-03140-0",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43108163/"
-  },
-  {
-   "pmid": "43109054",
-   "title": "Primary synovial sarcoma of the kidney: Unravelling a rare and aggressive tumour.",
-   "abstract": "Primary renal synovial sarcoma (PRSS) is an exceptionally rare and aggressive malignancy, comprising only 1-3% of all renal neoplasms. Its clinical and radiological features often mimic renal cell carcinoma, posing significant diagnostic challenges. This case report highlights a case of primary renal synovial sarcoma and reviews the relevant published literature. A male patient in his late 40s presented with right flank pain and hematuria. Contrast-enhanced CT scan revealed a heterogeneous right upper pole renal mass measuring 7.9 x 7.2 x 6.9 cm with necrosis and vascular involvement, raising suspicion for renal cell carcinoma. He underwent radical nephrectomy with thrombectomy. Histopathological examination showed a high-grade spindle cell tumor, infiltrating the perinephric fat, renal sinus, and adrenal gland. Immunohistochemistry was positive for TLE1, SS18::SSX fusion-specific antibody, CD99, BCL2 and Vimentin, confirming PRSS. Postoperative imaging revealed lung metastases, prompting initiation of ifosfamide and doxorubicin-based chemotherapy which was later modified to gemcitabine and docetaxel due to ifosfamide induced renal tubular acidosis. PRSS is an aggressive and diagnostically challenging entity that requires a multimodal approach, including histopathology, immunohistochemistry, and molecular testing, where available. Due to the lack of standardized treatment, further studies are essential to establish optimal therapeutic protocols and improve patient outcomes.",
-   "journal": "Discoveries (Craiova, Romania)",
-   "year": "2026",
-   "authors": [
-    "Aashna Gupta",
-    "Puneet Kaur Somal",
-    "Nilay Nishith",
-    "Aishwarya Sharma",
-    "Rahul Raj",
-    "Ravikiran Pawar",
-    "Deepander Rathore",
-    "Sankalp Sancheti"
-   ],
-   "doi": "10.15190/d.2026.15",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43109054/"
-  },
-  {
-   "pmid": "43109047",
-   "title": "Platelet Transfusion-Associated Sepsis Due to Morganella morganii in a Patient With Recurrent Bladder Cancer and Glanzmann Thrombasthenia.",
-   "abstract": "Platelet transfusion-associated sepsis is a rare, life-threatening complication that may initially mimic an allergic transfusion reaction. A 72-year-old man with Glanzmann thrombasthenia received prophylactic platelet transfusion before surgery for recurrent bladder cancer. Approximately 50&#x2009;min after transfusion initiation, he developed headache, vomiting, diarrhea, and hypoxemia, followed by high fever and rigors. On the following day, he developed septic shock, disseminated intravascular coagulation, acute kidney injury, and liver dysfunction. Morganella morganii was isolated from blood cultures and the residual platelet product, confirming transfusion-associated sepsis. Despite complications including subarachnoid hemorrhage and pyogenic spondylitis, he recovered with intensive multidisciplinary treatment and was discharged without sequelae. Bacterial contamination should be considered when fever and rigors occur after platelet transfusion, even if initial symptoms suggest an allergic reaction.",
-   "journal": "IJU case reports",
-   "year": "2027",
-   "authors": [
-    "Takehiro Ejima",
-    "Shigeaki Nakazawa",
-    "Kentaro Takezawa",
-    "Taigo Kato",
-    "Koji Hatano",
-    "Yoichi Kakuta",
-    "Atsunari Kawashima",
-    "Norio Nonomura"
-   ],
-   "doi": "10.1002/iju5.70314",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43109047/"
-  },
-  {
-   "pmid": "43108919",
-   "title": "A Novel Curved Vas Guide Facilitates Safe Glissonean Pedicle Isolation in Robot-Assisted Liver Resection: An&#xa0;Operative Technique With Video.",
-   "abstract": "Robot-assisted liver resection (RLR) offers enhanced visualization and articulation; however, secure Glissonean pedicle isolation (GPI) remains technically demanding. Linear and partially blind passage of instruments behind the pedicle may increase the risk of traction injury. We introduce a novel curved device, the Vas Guide, to facilitate safe GPI during RLR. The Vas Guide is a flat, curved stainless-steel device with blunt ends and a distal hole for vessel looping, available in multiple sizes according to pedicle diameter. Two representative cases were demonstrated: peripheral G2 isolation during partial hepatectomy and left Glissonean pedicle isolation during left hepatectomy. After precise identification of entry and exit points, the Vas Guide was advanced along the natural curvature of the pedicle under direct vision, enabling smooth encirclement and secure looping in a single controlled motion. Minimally invasive GPI requires dissection along the anatomical curvature of the Glissonean pedicle; straight-line manipulation increases the risk of injury. The Vas Guide permits controlled advancement within the correct anatomical plane, enhancing precision and reproducibility. This simple, cost-effective device represents a practical solution to a persistent technical limitation in robotic hepatectomy and may contribute to safer and more standardized anatomical liver resection.",
-   "journal": "Asian journal of endoscopic surgery",
-   "year": "2026",
-   "authors": [
-    "Yu Saito",
-    "Yuji Morine",
-    "Shinichiro Yamada",
-    "Hiroki Teraoku",
-    "Katsuki Miyazaki",
-    "Tetsuya Ikemoto",
-    "Yutaro Sasaki",
-    "Junya Furukawa",
-    "Akihiko Soyama"
-   ],
-   "doi": "10.1111/ases.70409",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43108919/"
-  },
-  {
-   "pmid": "43108319",
-   "title": "Hepatic resection for a solitary metachronous liver metastasis from mixed neuroendocrine-non-neuroendocrine neoplasm of the ascending colon: a case report.",
-   "abstract": "Mixed neuroendocrine-non-neuroendocrine neoplasm of the colon is rare and aggressive, and evidence regarding hepatic resection for liver metastases is limited. We report a case of durable disease control following hepatic resection. A 75-year-old man underwent laparoscopic ileocecal resection with D3 lymph node dissection for an ascending colon tumor. Histopathological examination revealed both adenocarcinoma and neuroendocrine carcinoma components, each accounting for more than 30% of the tumor. Adjuvant capecitabine plus oxaliplatin was switched to capecitabine monotherapy after one cycle because of decreased appetite. Twelve months after colectomy, imaging detected a solitary 26-mm segment II liver metastasis without extrahepatic disease. Open left lateral sectionectomy of the liver achieved a microscopically margin-negative resection. The metastatic lesion was predominantly composed of neuroendocrine carcinoma, with approximately 2% adenocarcinoma, positive immunostaining for synaptophysin and cluster of differentiation 56, negative staining for chromogranin A, and a Ki-67 labeling index of approximately 80%. Dose-reduced S-1 plus oxaliplatin therapy after hepatectomy was discontinued after one cycle because of adverse events. The patient remains recurrence-free 33 months after hepatectomy and 45 months after initial surgery. This case suggests that complete resection may provide durable disease control in selected patients with solitary resectable liver metastases and no extrahepatic disease.",
-   "journal": "Clinical journal of gastroenterology",
-   "year": "2026",
-   "authors": [
-    "Yuki Watanabe",
-    "Ryo Takahashi",
-    "Koudai Nishimura",
-    "Kumiko Akashi",
-    "Kenya Kimura",
-    "Nobuko Ujihira",
-    "Hidetoshi Kanazawa"
-   ],
-   "doi": "10.1007/s12328-026-02502-1",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43108319/"
-  },
-  {
-   "pmid": "43108294",
-   "title": "Context-dependent effects of glucagon-like peptide-1 receptor agonists in cancer: mechanistic determinants, tumor heterogeneity, and clinical interpretation.",
-   "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1RAs) have become established therapies for type 2 diabetes and obesity because of their durable glycemic, weight-reducing, and cardiovascular benefits. Their rapidly expanding clinical use has heightened interest in whether sustained activation of the glucagon-like peptide-1 receptor (GLP-1R) may influence cancer-relevant biological processes, particularly in tissues affected by metabolic dysfunction. GLP-1R signaling intersects with several pathways involved in cellular proliferation, survival, metabolism, inflammation, and oxidative stress, including cyclic adenosine monophosphate/protein kinase A, phosphoinositide 3-kinase/Akt/mechanistic target of rapamycin, extracellular signal-regulated kinase, and AMP-activated protein kinase signaling networks. However, the available evidence remains heterogeneous across tumor types, experimental models, and clinical settings. A central unresolved question is whether reported cancer-related associations reflect direct GLP-1R-mediated effects in tumor cells or indirect systemic consequences of weight loss, improved glycemic control, reduced hyperinsulinemia, and attenuation of chronic inflammation. This review integrates mechanistic studies, preclinical tumor models, randomized clinical trials, observational cohorts, and pharmacovigilance data to critically evaluate the cancer-relevant effects of GLP-1RAs. Evidence is examined across pancreatic, thyroid, breast, colorectal, liver, renal, gynecologic, prostate, and lung cancers, with particular emphasis on tumor-specific heterogeneity, methodological limitations, and challenges in interpreting oncologic risk. Overall, current evidence supports a context-dependent and clinically cautious interpretation of the relationship between GLP-1RA exposure and cancer-related outcomes. Future translational studies should prioritize rigorous tumor-specific GLP-1R mapping, biomarker-informed mechanistic stratification, and long-term cancer-focused surveillance to improve causal interpretation and clinical risk assessment.",
-   "journal": "Molecular biomedicine",
-   "year": "2026",
-   "authors": [
-    "Asif Shahzad",
-    "Yongping Li",
-    "Yu Dou",
-    "Chongyang Han",
-    "Yueli Ni",
-    "Ying Lu",
-    "Zhuoran Teng",
-    "Wenjing Liu",
-    "Shoukat Hussain",
-    "Ziyuan Bai",
-    "Jinshan Zhang",
-    "Zhe Xu",
+    "Yanjiang Zheng",
+    "Luzi Yang",
+    "Yangpo Cao",
+    "Kaiyu Zhou",
+    "Qirun Wang",
+    "Tiange Li",
+    "Jiahao Wu",
+    "Jiangwei Qin",
+    "Congting Guo",
     "Fei Gao",
-    "Yushan Xu",
-    "Zhe Yang",
-    "Qiao Zhang"
+    "Pingzhu Zhou",
+    "Tian Lu",
+    "Yimin Hua",
+    "Yuxuan Guo",
+    "Yifei Li"
    ],
-   "doi": "10.1186/s43556-026-00640-z",
+   "doi": "10.1161/CIRCULATIONAHA.126.081429",
+   "field": "cardiology",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112340/"
+  },
+  {
+   "pmid": "43112339",
+   "title": "Letter by Aslanger and Agg&#xfc;l Regarding Article, \"Elevated Pulmonary Artery Wedge Pressure in Group 1 Pulmonary Hypertension\".",
+   "abstract": "",
+   "journal": "Circulation",
+   "year": "2026",
+   "authors": [
+    "Emre K Aslanger",
+    "Burcu Agg&#xfc;l"
+   ],
+   "doi": "10.1161/CIRCULATIONAHA.126.080609",
+   "field": "cardiology",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112339/"
+  },
+  {
+   "pmid": "43112337",
+   "title": "Letter by Dai et al Regarding Article, \"Elevated Pulmonary Artery Wedge Pressure in Group 1 Pulmonary Hypertension\".",
+   "abstract": "",
+   "journal": "Circulation",
+   "year": "2026",
+   "authors": [
+    "Shuhong Dai",
+    "ChuanZhao Ji",
+    "Tingting Gao"
+   ],
+   "doi": "10.1161/CIRCULATIONAHA.126.081350",
+   "field": "cardiology",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112337/"
+  },
+  {
+   "pmid": "43112475",
+   "title": "Perioperative systemic therapy and radiotherapy in node-positive penile squamous cell carcinoma: Current evidence on neoadjuvant and adjuvant strategies in the InPACT Er.",
+   "abstract": "Penile squamous cell carcinoma (PSCC) is a rare but aggressive malignancy in which prognosis is largely determined by nodal involvement. In patients with node-positive disease, surgery alone is frequently insufficient, particularly in the presence of bulky inguinal metastases, pelvic nodal disease, or extranodal extension. Perioperative strategies incorporating systemic therapy and/or radiotherapy have therefore become increasingly relevant, although the evidence base remains limited and predominantly non-randomized. We aimed to critically review the available evidence on neoadjuvant chemotherapy (NAC), adjuvant chemotherapy (ACT), adjuvant radiotherapy (ART), and combined chemoradiotherapy in node-positive PSCC and to contextualize current practice within the framework of contemporary international guidelines and the ongoing InPACT trial. Narrative review with structured literature search of PubMed/MEDLINE, EMBASE, Scopus, the Cochrane Library, and ClinicalTrials.gov covering the 15 years preceding the search date, with a targeted update through 2025. Selected phase 2 immunotherapy studies reported in 2025, including full-text publications and conference presentations (ASCO GU 2025 and ESMO 2025), were additionally included as contextual evidence for emerging perioperative strategies. Cisplatin/taxane-based NAC remains the best-established perioperative approach for selected cN2-N3 patients, with objective response rates of 50-57% and substantially longer survival in clinical responders than non-responders. Retrospective data suggest that ACT may be associated with improved survival in pN3 disease, while ART appears to contribute to locoregional control in patients with extranodal extension, with retrospective data suggesting that dose intensity may influence in-field control. Immunotherapy-based combinations have produced encouraging early-phase signals but remain preliminary and should not yet be regarded as practice-defining. Current evidence supports cisplatin/taxane-based NAC as the most established perioperative strategy for chemotherapy-fit patients with cN2-N3 PSCC. ACT may be considered mainly in selected pN3 patients or in those with other high-risk pathological features after lymphadenectomy, whereas ART appears most relevant for locoregional risk reduction, particularly in the presence of inguinal extranodal extension.",
+   "journal": "Canadian Urological Association journal = Journal de l'Association des urologues du Canada",
+   "year": "2026",
+   "authors": [
+    "Alberto Zambudio-Munuera",
+    "Patricia Rodr&#xed;guez-Parras",
+    "Irene Mill&#xe1;n-Ramos",
+    "&#xc1;frica Garc&#xed;a-Navarro",
+    "Mar&#xed;a Teresa Melgarejo Segura",
+    "Francisco Guti&#xe9;rrez Tejero",
+    "Ana Donaire-Barrera",
+    "Miguel Arrabal Mart&#xed;n",
+    "Miguel &#xc1;ngel Arrabal Polo"
+   ],
+   "doi": "10.5489/cuaj.9802",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112475/"
+  },
+  {
+   "pmid": "43112317",
+   "title": "Shared genetic architecture links childhood-onset liver disease genes to adult liver injury and JAG1-NOTCH signalling.",
+   "abstract": "Severe childhood-onset monogenic liver diseases implicate core pathways, but it is unclear whether more common alleles in the same genes influence adult liver injury. To address this, we curated 99 genes causing significant childhood-onset liver disease and integrated gene- and variant-level association evidence for adult liver traits from large population resources. Sixty percent of genes with data (55/92) showed at least moderate gene-level evidence of association with liver-related traits. We identified 125 genome-wide significant variant-trait associations from 81 independent variants, mapping to 40 genes (40/99), spanning hepatocellular injury, cholestasis, and biliary phenotypes. Predicted loss-of-function variation showed ~7-fold larger effects than missense variation. Variants in ABCC2, ASL, BCS1L, HFE, and SERPINA1 associated with clinical liver disease in independent cohorts. A weighted genetic risk score from 26 of these variants was associated with lower odds of MASLD and chronic liver disease, corresponding to a&#x2009;~&#x2009;0.7% absolute difference in prevalence between the highest and lowest GRS quartiles. At a transcriptomic level, JAG1-NOTCH pathway expression tracked with fibrosis severity in both MASLD and PSC. We observed that JAG1 and NOTCH2 localised to CK19&#x2009;+&#x2009;reactive ductules in chronic liver disease but not adjacent unaffected ducts. Therefore, genes implicated in severe childhood-onset monogenic liver disease contribute to adult liver injury through a spectrum of coding and regulatory variation. Convergent evidence highlights JAG1-NOTCH signalling in the ductular reaction as a shared injury-response pathway and a candidate for mechanistic and therapeutic prioritisation.",
+   "journal": "PLoS genetics",
+   "year": "2026",
+   "authors": [
+    "Joanne Mushi",
+    "Preeti Sharma",
+    "Taylor P M Richards",
+    "Annabelle Schofield",
+    "Vincent L Chen",
+    "Heather Cordell",
+    "Scott Davies",
+    "Girish Gupte",
+    "Gideon Hirschfield",
+    "Rebecca Jeyaraj",
+    "David Jones",
+    "George Mells",
+    "Ye Oo",
+    "Richard Sandford",
+    "Katherine Siminovitch",
+    "Jun Xu",
+    "Kaiyi Zhu",
+    "Michael Trauner",
+    "Jake P Mann"
+   ],
+   "doi": "10.1371/journal.pgen.1012391",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112317/"
+  },
+  {
+   "pmid": "43112293",
+   "title": "Fat Mass and Survival in Immunotherapy-Treated Metastatic Renal Cell Carcinoma Patients.",
+   "abstract": "Immune checkpoint inhibitors (ICIs) are widely prescribed as the first-line treatment for metastatic renal clear-cell carcinoma because of their overall survival (OS) benefits. However, ICIs are associated with unreliable efficacy and sometimes severe and unpredictable toxicities. There is a lack of biomarkers for efficacy or toxicity beyond the IMDC score. Body composition (fat and muscle mass) may also be a biomarker of interest. The aim of this retrospective study was to analyze the association between body composition, OS, and toxicities in patients with RCC treated with ICI as a first-line metastatic treatment. Body composition parameters - subcutaneous fat index (SFI), visceral fat index (VFI), total fat index (TFI), and skeletal muscle index (SMI) - were measured on computed tomography scans using semiautomated software. In 71 patients, no significant association was found between TFI and OS (adjusted HR, 0.71 [0.35; 1.45]) or toxicities. The TFI was strongly correlated with BMI (r = 0.81), whereas the SFI and VFI were weakly correlated. Larger studies would be valuable to better define the thresholds of different parameters (SFI, VFI, TFI, and SMI) and their association with the efficacy and toxicity of ICI.",
+   "journal": "Oncology",
+   "year": "2026",
+   "authors": [
+    "Tanguy Bouget",
+    "Marine Lottin",
+    "Abeer Najem",
+    "Sahir Javed",
+    "Marine Marrucho",
+    "Julien Elices-Diez",
+    "Pierre-Yves Cren",
+    "Marie-C&#xe9;cile Le Deley",
+    "Nicolas Penel",
+    "Aur&#xe9;lien Carnot",
+    "Gautier Marcq",
+    "Alexandra Forestier"
+   ],
+   "doi": "10.1159/000552741",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112293/"
+  },
+  {
+   "pmid": "43112230",
+   "title": "CEBPA suppresses osteosarcoma progression by regulating neutrophil function and remodeling the tumor immune microenvironment.",
+   "abstract": "Osteosarcoma is a highly aggressive malignant bone tumor that predominantly affects children and adolescents. Despite continuous advances in multimodal therapeutic strategies, its high metastatic rate and poor prognosis remain major clinical challenges. Neutrophils, as an important component of the tumor immune microenvironment, play complex roles in tumor progression; however, their regulatory mechanisms in osteosarcoma are not fully understood. In this study, we integrated public database analyses with clinical sample validation to systematically elucidate the role of the key transcription factor CCAAT/enhancer-binding protein alpha (CEBPA) in regulating neutrophil infiltration and osteosarcoma progression, and constructed a CEBPA-based immune risk scoring model. Through a combination of in vitro molecular experiments and in vivo mouse models, our findings demonstrate a significant downregulation of CEBPA expression in osteosarcoma tissues, which correlates positively with the degree of granulocyte infiltration and their functional status. Additionally, functional experiments revealed that the overexpression of CEBPA markedly inhibits the proliferation, migration, and invasion of osteosarcoma cells while simultaneously promoting the formation of neutrophil extracellular traps (NETs), thereby enhancing the cytotoxic effect of neutrophils on osteosarcoma cells. In conclusion, this study systematically elucidates that the CEBPA-neutrophil axis serves a crucial regulatory function in the progression of osteosarcoma. This finding suggests that CEBPA may serve as both a biomarker and a therapeutic target for osteosarcoma, while also offering a novel theoretical foundation for the precise immunotherapy of this malignancy.",
+   "journal": "PloS one",
+   "year": "2026",
+   "authors": [
+    "Guo-Ping Chen",
+    "Jin-Long Liang",
+    "Yi Cui",
+    "Jia-Heng Wei",
+    "Yong-Qing Xu"
+   ],
+   "doi": "10.1371/journal.pone.0355954",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112230/"
+  },
+  {
+   "pmid": "43112145",
+   "title": "Retrospective comparative study on the efficacy and safety of different immunotherapy regimens in patients with optic neuritis.",
+   "abstract": "Optic neuritis (ON) is a heterogeneous inflammatory optic neuropathy with variable treatment responses and visual outcomes. In severe acute ON, high-dose intravenous methylprednisolone (IVMP) is first-line therapy, whereas plasma exchange (PLEX) or intravenous immunoglobulin (IVIG) may be used as escalation treatment. Comparative real-world evidence for these strategies remains limited. This retrospective cohort study included 120 patients with severe acute ON treated at a tertiary referral center between May 2023 and May 2025. Severe ON was defined according to a prespecified visual-acuity criterion at presentation or during the index attack. Patients received IVMP alone (n&#x2005;=&#x2005;45), IVMP followed by PLEX (n&#x2005;=&#x2005;45), or IVMP followed by IVIG (n&#x2005;=&#x2005;30). The primary outcome was 3-month best-corrected visual acuity (BCVA, logarithm of the minimum angle of resolution [logMAR]). Secondary outcomes included BCVA improvement, favorable visual recovery, severe residual visual loss, relapse, and treatment-related adverse events. Multivariable regression analyses were performed. Patients receiving escalation therapy had worse baseline BCVA and longer treatment delay than those receiving IVMP alone. The IVMP&#x2005;+&#x2005;PLEX group had better 3-month BCVA (0.46&#x2005;&#xb1;&#x2005;0.45 logMAR) than the IVMP-alone (0.70&#x2005;&#xb1;&#x2005;0.57) and IVMP&#x2005;+&#x2005;IVIG groups (0.83&#x2005;&#xb1;&#x2005;0.68; P&#x2005;=&#x2005;.009), and showed the greatest BCVA improvement (1.75&#x2005;&#xb1;&#x2005;0.61 logMAR; P&#x2005;<&#x2005;.001). Favorable visual recovery occurred in 64.4%, 42.2%, and 36.7% of patients, respectively (P&#x2005;=&#x2005;.034). Older age, worse baseline BCVA, longer time to IVMP initiation, and aquaporin-4 immunoglobulin G positivity were independently associated with poorer 3-month visual outcomes, whereas MOG-IgG positivity was associated with better recovery. Compared with IVMP alone, IVMP&#x2005;+&#x2005;PLEX was associated with better 3-month BCVA (&#x3b2;&#x2005;=&#x2005;-0.231, 95% confidence interval, -0.405 to -0.057; P&#x2005;=&#x2005;.010) and higher odds of favorable recovery (adjusted odds ratio 2.74, 95% confidence interval, 1.18-6.36; P&#x2005;=&#x2005;.019). IVMP&#x2005;+&#x2005;IVIG was not significantly associated with improved adjusted outcomes. Adverse events were generally manageable, with no treatment-related deaths. In this retrospective cohort, IVMP followed by PLEX was associated with better short-term visual recovery than IVMP alone. Early recognition of severe ON and timely consideration of PLEX may be appropriate in selected high-risk patients, although prospective studies are needed to establish comparative efficacy.",
+   "journal": "Medicine",
+   "year": "2026",
+   "authors": [
+    "Mei Li",
+    "Yihang Chen",
+    "Xin Huang"
+   ],
+   "doi": "10.1097/MD.0000000000050913",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112145/"
+  },
+  {
+   "pmid": "43112548",
+   "title": "A DEP-Concentrated AuNP-RT-LAMP EIS Platform with MCR-ALS-Based Impedimetric-Optical Fusion and Decomposition for Specific Clinical HCV Diagnosis.",
+   "abstract": "Electrochemical biosensing platforms, while instrumentally simple, often lack acceptable clinical performance due to baseline drift, surface contamination, and nonspecific interactions that generate overlapping signals. Here, we develop an integrated on-chip dielectrophoresis (DEP)-enhanced impedimetric platform utilizing gold nanoparticle (AuNP)-labeled primers for loop-mediated isothermal amplification (DEI-LAMP) as an easy-to-use and cost-effective microfluidic device for HCV detection in 60 min achieving a limit of detection of 10 IU/mL at the point of care. Clinical validation on 73 patient samples yields 96.97% sensitivity and 90% specificity by impedimetric readout alone, across a wide range of viral loads and genotypes. An independent prospective blind validation is carried out on 18 clinical samples at hospital settings, yielding one false negative and zero false positives, meeting the performance guidelines issued by the World Health Organization for HCV detection. To address the residual four false positives obtained during the first set of clinical validation, we introduce a multimodal MCR-ALS diagnostic (MMAD) framework for separation of amplification-specific diagnostic factors from background interference. Multimodal fusion and deconvolution of electrochemical impedance spectroscopy spectra and COBAS reverse transcription polymerase chain reaction fluorescence readouts of a cohort of 73 patient plasma samples elevate the diagnostic sensitivity and specificity to 100% each. The portable DEI-LAMP platform along with the MMAD framework establishes a transferable strategy for eliminating false positives inherent to electrochemical biosensors in clinical settings, with direct implications for point-of-care diagnostic translation.",
+   "journal": "ACS sensors",
+   "year": "2026",
+   "authors": [
+    "Ranamay Saha",
+    "Sagnik Sarma Choudhury",
+    "Priyanka Sharma",
+    "Ekta Gupta",
+    "Shantanu Bhattacharya"
+   ],
+   "doi": "10.1021/acssensors.6c02984",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112548/"
+  },
+  {
+   "pmid": "43112469",
+   "title": "Nivolumab- and pembrolizumab-related adverse event reporting in hepatocellular carcinoma: A retrospective cross-sectional FAERS pharmacovigilance study.",
+   "abstract": "ObjectiveThe availability of real-world safety data regarding programmed cell death protein 1 (PD-1) inhibitors in hepatocellular carcinoma (HCC) remains limited. This study aims to compare adverse event (AE) reporting patterns associated with nivolumab and pembrolizumab in HCC using the Food and Drug Administration (FDA) Adverse Event Reporting System (FAERS).MethodsThis retrospective cross-sectional pharmacovigilance study identified HCC reports from indication terms and restricted primary analyses to reports listing nivolumab or pembrolizumab as the primary suspect (PS). The archival comparator covered 2004 Q1-2025 Q2; observed target-drug reporting began in 2015. Reporting odds ratios (RORs), proportional reporting ratios (PRRs), chi-square statistics and information components (ICs) were evaluated jointly. Between-drug differences were assessed with an exploratory ROR heterogeneity Z test. Organ-specific time-to-onset (TTO) was summarized using medians and interquartile ranges.ResultsThe PS cohort comprised 1,477 reports (nivolumab, 1,204; pembrolizumab, 273). The overall median age was 65.0 years (interquartile range [IQR], 57.0-71.0), and 71.8% of reports concerned male patients. The liver transplant rejection signal with nivolumab had an ROR of 263.68 (95% confidence interval [CI], 162.84-426.95; 17 reports). Pembrolizumab had signals for immune-mediated dermatitis (ROR, 482.82; 95% CI, 198.85-1172.32; five reports) and immune-mediated myocarditis (ROR, 230.06; 95% CI, 85.61-618.26; four reports). Eight of 20 between-drug comparisons had nominal P P = 0.0353), whereas the immune-mediated hepatitis comparison was not significant ( P = 0.7794). Median TTO was 18.0 days for immune-mediated hepatitis and 23.0 days for myocarditis.ConclusionsDifferential reporting signals may help prioritize clinical vigilance in HCC. These findings generate safety hypotheses and do not establish comparative incidence, causality or superiority of either PD-1 inhibitor.",
+   "journal": "Science progress",
+   "year": "2026",
+   "authors": [
+    "Ying Liang",
+    "Jiaying Chen",
+    "Zhirong Yang",
+    "Xiuling Zhu",
+    "Xiaoling Zhou",
+    "Xinqian Yu"
+   ],
+   "doi": "10.1177/00368504261513579",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112469/"
+  },
+  {
+   "pmid": "43112285",
+   "title": "Prevalence of Hepatitis B Virus, Hepatitis C Virus, and triple infection among people living with HIV in Ethiopia: A systematic review and meta-analysis.",
+   "abstract": "Hepatitis B virus (HBV) and hepatitis C virus (HCV) infections are prevalent among people living with HIV (PLHIV) due to shared transmission pathways. Co-infection complicates the clinical course and adversely affects long-term outcomes. Despite its clinical and public health implications, co-infection burden among PLHIV in Ethiopia remains poorly defined, with prior reviews lacking data on triple viral infection. This study aims to systematically summarize the prevalence of HBV, HCV, and triple viral infection among PLHIV in Ethiopia. Systematic database searches were performed on PubMed, Cochrane Library, Google Scholar, HINARI, African Journals Online (AJOL), Europe PMC, and institutional repositories. Analysis was performed using STATA version 19. Heterogeneity was quantified using I2 statistic and Cochran's Q test. A qualitative summary of the included studies was performed, and effect sizes were pooled using a random-effects model to estimate the pooled prevalence with a corresponding 95% confidence interval. We included 46 eligible studies in this review. The pooled prevalence of HBV infection among PLHIV was 8% (95% CI: 6.3-9.9) and HCV infection was 5.3% (95% CI: 2.5-9.0). Subgroup analyses revealed higher prevalence among TB-HIV patients for both HBV (17.5%, 95% CI: 3.1-39.5) and HCV (16.0%, 95% CI: 0.01-52.8). A statistically significant temporal increase in HBV prevalence was observed in studies conducted after 2015 (9.9%) compared to 2015 or earlier (5.2%; p&#x2009;=&#x2009;0.005). Triple viral infection was estimated to be 1.7% (95% CI: 0.1-4.9) of PLHIV, with sensitivity analysis reducing this to 0.9% (95% CI: 0.2-2) after excluding an influential study. The prevalence of HBV, HCV, and HBV-HCV infection among PLHIV observed in this study is higher than many global estimates, with substantial regional and population-level variability. The pooled estimates are limited by substantial heterogeneity and the small number of studies for subgroup estimates. Our findings suggest that hepatitis co-infection may represent an important comorbidity among PLHIV in Ethiopia and support the need for targeted screening, vaccination programs, and early initiation of appropriate antiviral therapy to reduce the burden of hepatitis co-infection.",
+   "journal": "PloS one",
+   "year": "2026",
+   "authors": [
+    "Kibruyisfaw Weldeab Abore",
+    "Robel Tibebu Kasaye",
+    "Paulos Mengistu Abebe",
+    "Fanuel Alemayehu Tefera",
+    "Samson Sintayehu Gebrie",
+    "Enbakom Tilahun Bekele",
+    "Ahmed Hassen Mohummed",
+    "Michael Ashenafi Worku",
+    "Abweld Ayalneh Tsega"
+   ],
+   "doi": "10.1371/journal.pone.0363890",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112285/"
+  },
+  {
+   "pmid": "43112083",
+   "title": "Diagnostic performance of the controlled attenuation parameter for detecting hepatic steatosis in patients with chronic hepatitis B.",
+   "abstract": "Hepatic steatosis is common in patients with chronic hepatitis B (CHB) and may affect clinical assessment. Liver biopsy is the reference standard for steatosis evaluation, but its invasiveness limits routine application. The controlled attenuation parameter (CAP) is a noninvasive method for estimating hepatic fat content. This retrospective matched case-control study included 216 patients with CHB who underwent liver biopsy and CAP assessment between January 2022 and December 2025. Histopathology was used as the reference standard. A total of 108 patients with biopsy-confirmed hepatic steatosis were matched to 108 patients without histological evidence of steatosis, with age (&#xb1;2 years) as the primary matching criterion and sex as a secondary matching variable. Receiver operating characteristic curve analysis was performed to evaluate the diagnostic performance of the CAP, and its correlation with histologic steatosis burden was assessed. The CAP value was significantly higher in the steatosis group than in the non-steatosis group (255.6&#x2005;&#xb1;&#x2005;36.8 vs 223.8&#x2005;&#xb1;&#x2005;31.5 dB/m, P&#x2005;<&#x2005;.001). The area under the receiver operating characteristic curve was 0.824 (95% confidence interval: 0.768-0.880), with an optimal cutoff value of 239.5 dB/m, sensitivity of 80.6%, specificity of 74.1%, positive predictive value of 75.7%, and negative predictive value of 79.3%. CAP values increased progressively with histologic steatosis grade and were positively correlated with steatosis burden (R&#x2005;=&#x2005;0.701, P&#x2005;<&#x2005;.001). The CAP showed good diagnostic performance for detecting hepatic steatosis in patients with CHB and may serve as a useful noninvasive assessment tool.",
+   "journal": "Medicine",
+   "year": "2026",
+   "authors": [
+    "Ting Feng",
+    "Shanshan Wang",
+    "Yan Huang",
+    "Xincheng Xie",
+    "Yuandong Zhu",
+    "Lei Fang"
+   ],
+   "doi": "10.1097/MD.0000000000051683",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112083/"
+  },
+  {
+   "pmid": "43111745",
+   "title": "Akkermansia muciniphila Alleviates Alcohol-Induced Liver Injury and Reshapes the Gut Microbiota-Short-Chain Fatty Acid-Host Response Network.",
+   "abstract": "To investigate the protective effects of Akkermansia muciniphila (Akk) against alcohol-associated liver disease (ALD) and to characterize, through integrated multi-omics analysis, the potential regulatory relationships among the gut microbiota, short-chain fatty acids (SCFAs), and host responses following Akk intervention.&#xa0;Following a 1-week antibiotic pretreatment and a 1-week liquid-diet adaptation period, mice underwent a 6-week Lieber-DeCarli dietary intervention, with oral Akk administration in the treatment group. The effects of Akk on alcohol-induced liver injury and intestinal barrier dysfunction were evaluated using serum biochemical indices, hepatic lipid metabolism and oxidative stress markers, histopathological staining, inflammatory cytokine measurements, and immunofluorescence analysis of colonic tight junction proteins. Changes in gut microbial structure were analyzed by 16&#x200b;S rRNA sequencing, and microbial metabolic alterations were assessed by quantitative measurement of SCFAs in intestinal contents. Correlation analyses were then performed between Akk-responsive taxa and SCFA changes, and a microbiota-SCFA-host gene association network was constructed using the GutMGene database. External validation was conducted with the human alcoholic hepatitis transcriptomic dataset GSE142530, and the expression of representative candidate host response genes was examined by qPCR.&#xa0;Alcohol exposure caused marked hepatic histopathological injury, lipid accumulation, oxidative stress, and inflammatory responses in mice, together with colonic mucosal damage, abnormal tight junction protein expression, and elevated serum LPS levels. Akk intervention alleviated these abnormalities to varying degrees and promoted partial recovery of gut microbial structure. SCFA analysis showed that Akk partially corrected the alcohol-induced disruption of the SCFA profile, with particularly notable changes in butyrate and valerate. Integrated analysis of Akk-responsive taxa, SCFAs, and GutMGene records identified 39 potential host response genes, mainly involved in inflammatory regulation, chemokine production, cytokine regulation, and epigenetic processes. Intersection with differentially expressed genes from the GSE142530 alcoholic hepatitis dataset yielded six overlapping candidate genes: CXCL8, DEFB1, FOXP3, HDAC11, HDAC7, and LYZ. On the basis of network analysis and functional modules, Defb1, Ffar2, Ccl2, and Hdac7 were selected for qPCR validation in mouse tissues. Their expression patterns were responsive to both alcohol exposure and Akk intervention.&#xa0;Akk ameliorated alcohol-induced liver injury in association with remodeling of the gut microbiota, partial restoration of SCFA metabolism, improvement of the intestinal barrier, and modulation of inflammation-related host responses. Multilayer data integration suggests that the microbiota-SCFA-host response network may contribute to Akk-mediated protection of the gut-liver axis and identifies candidate regulatory mechanisms for further investigation of probiotic interventions in ALD.",
+   "journal": "Probiotics and antimicrobial proteins",
+   "year": "2026",
+   "authors": [
+    "Jinyu Li",
+    "Xiangkun Meng",
+    "Yanru Kang",
+    "Yanjing Li",
+    "Jiali Yang",
+    "Qingqing Hai",
+    "Rong He",
+    "Yuchen Mian",
+    "Jiabing He",
+    "Lina Zhang",
+    "Shaoqi Yang"
+   ],
+   "doi": "10.1007/s12602-026-11320-3",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111745/"
+  },
+  {
+   "pmid": "43112294",
+   "title": "Practical Guide for Managing Philadelphia-Negative Myeloproliferative Neoplasms in Patients with Organ Dysfunction.",
+   "abstract": "Classical Philadelphia-negative myeloproliferative neoplasms (MPNs), including polycythemia vera, essential thrombocythemia, and myelofibrosis, frequently occur in patients with renal, hepatic, cardiovascular, or hematologic comorbidities. These vulnerabilities complicate treatment selection, dose adjustment, and toxicity monitoring. However, patients with advanced kidney disease, dialysis dependence, decompensated cirrhosis, severe cytopenias, or overlapping organ impairment are often underrepresented in prospective trials. This narrative review presents a practical, organ-adapted framework for selecting MPN therapy in clinically complex patients. We define renal and hepatic impairment, compare commonly used cytoreductive and targeted therapies, including hydroxyurea, busulfan, anagrelide, ruxolitinib, fedratinib, momelotinib, pacritinib, ropeginterferon alfa-2b, and pegylated interferon alfa-2a, and discuss their use in dialysis, decompensated liver disease, cytopenic myelofibrosis, anemia-dominant myelofibrosis, and combined organ vulnerability. The proposed approach prioritizes label-based dose modification when available, cautious dose initiation when evidence is extrapolated, structured early monitoring, and multidisciplinary review for high-risk patients. Management of Philadelphia-negative MPNs in organ dysfunction should be individualized according to disease phenotype, treatment goal, organ reserve, hematologic tolerance, frailty, and label-specific safety restrictions. In renal impairment, hydroxyurea and ruxolitinib may remain feasible in selected patients when dose-adjusted and monitored closely, whereas dialysis and severe renal impairment require conservative initiation and multidisciplinary review because direct evidence remains limited. In myelofibrosis, JAK inhibitor choice should be phenotype-adapted; ruxolitinib remains a common standard when blood counts and organ function permit, momelotinib is attractive in anemia-dominant disease, pacritinib is particularly relevant in severe thrombocytopenia, and fedratinib is useful in selected settings but requires thiamine-focused safety management. In hepatic dysfunction or overlapping organ vulnerability, therapy should prioritize safety, reversible contributors, conservative starting strategies, explicit stopping rules, and early reassessment.",
+   "journal": "Oncology",
+   "year": "2026",
+   "authors": [
+    "Shams Abdulsalam",
+    "Rafal Al-Shibly",
+    "Rasha Kaddoura",
+    "Omar Mohammad Ismail",
+    "Mohamed A Yassin"
+   ],
+   "doi": "10.1159/000553574",
    "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43108294/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112294/"
+  },
+  {
+   "pmid": "43112136",
+   "title": "Global, regional, and national burden and trends of alcohol-attributable liver cancer and gallbladder and biliary tract cancer, 1990-2021: An analysis of Global Burden of Disease data.",
+   "abstract": "Alcohol is a Group 1 carcinogen with established causal links to both liver cancer due to alcohol use (LCA) and Gallbladder and Biliary Tract Cancer (GBC). While single-cancer epidemiology has been extensively studied, the global comorbidity patterns and spatiotemporal evolution of LCA and GBC remain poorly characterized, limiting the development of integrated prevention strategies. We analyzed data from the Global Burden of Disease (GBD) 2021 study, covering 204 countries and territories between 1990 and 2021. Age-standardized incidence, mortality, and disability-adjusted life year (DALY) rates were used as core indicators. Comorbidity patterns were classified using quartile analysis, temporal trends were quantified via estimated annual percentage change (EAPC), and the Bayesian Age-Period-Cohort (BAPC) model was employed to predict burden trends through 2050. In 2021, global LCA and GBC burdens exhibited marked geographical heterogeneity with no overlapping high-burden regions at the cross-sectional level. Countries were categorized into 3 comorbidity types: GBC-dominant (43.1%-44.6%), LCA-dominant (27.9%-28.9%), and concordant (27.5%-27.9%). Between 1990 and 2021, the 2 cancers showed divergent inverse trends across sociodemographic index (SDI) strata: LCA burden increased in high-SDI regions while GBC burden declined, whereas low- and middle-SDI regions faced dual rising burdens. By 2050, global LCA DALY rates are projected to remain persistently high, while GBC burden will continue its steady decline. This study provides the first global systematic analysis of LCA and GBC comorbidity, revealing their distinct spatial co-occurrence patterns and divergent temporal trajectories. Our findings call for stratified prevention strategies: high-SDI regions should prioritize alcohol control and LCA screening, while low- and middle-SDI regions need to simultaneously strengthen alcohol education and standardized management of benign biliary diseases.",
+   "journal": "Medicine",
+   "year": "2026",
+   "authors": [
+    "Qi Li",
+    "Yaozhi Chen"
+   ],
+   "doi": "10.1097/MD.0000000000051633",
+   "field": "Liver cancer",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112136/"
+  },
+  {
+   "pmid": "43112036",
+   "title": "Evaluation of Liver Function and Lipid Profiles as Potential Biomarkers of Radio-Adaptive Response Following Acute Gamma Radiation in Rats.",
+   "abstract": "This study aimed to evaluate the biological effects of acute low-dose gamma radiation and assess the radio-adaptive response (RAR) in rats. Adult male rats were exposed to acute gamma radiation doses of 0.25, 0.5, and 0.75 Gy, followed by a 2 Gy challenge dose 14 days later. Liver function markers (ALT, AST, ALP, and total bilirubin), lipid profile parameters (HDL, LDL, total cholesterol, and triglycerides), and serum protein levels (total protein, albumin, and globulin) were measured 24 hours after irradiation. Acute gamma exposure led to dose-dependent decreases in total protein (8.03-4.31 g/dl), albumin (4.11-2.34 g/dl), and globulin (3.52-1.44 g/dl), along with significant increases in triglycerides (24.78-93.46 mg/dl), cholesterol (50.64-124.48 mg/dl), ALP (57.14-134.4 U/L), ALT (25.94-75.1 U/L), and AST (5.40-91.56 U/L). These findings highlight the escalating harmful effects associated with increasing acute gamma doses. Analysis of the RAR revealed that moderate priming doses promoted adaptive response trends. Notably, LDL, cholesterol, triglycerides, and total protein exhibited significant linear dose-response relationships, suggesting their potential as biomarkers for acute gamma radiation biodosimetry. These results provide a foundation for further studies to validate these markers for dose assessment and to investigate the dynamics of RAR under varied challenge doses and post-irradiation conditions.",
+   "journal": "Asian Pacific journal of cancer prevention : APJCP",
+   "year": "2026",
+   "authors": [
+    "Misara M Awad",
+    "Ahmed A Abdel-Aal",
+    "Hussein M Abdelhafez",
+    "Ahmed M Aref",
+    "Mohamed H Hagrass",
+    "Mohamed T Zaghber",
+    "Seham M El-Marakby"
+   ],
+   "doi": "10.31557/APJCP.2026.27.11.4221",
+   "field": "Liver cancer",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112036/"
+  },
+  {
+   "pmid": "43112016",
+   "title": "Antiproliferative Activity of Uncaria gambir Ethanol Extract on HepG2 Hepatocellular Carcinoma Cells and Associated Changes in Nrf2, PDGFA, and CYGB Expression.",
+   "abstract": "This study aimed to evaluate the antiproliferative activity of the ethanol extract of Uncaria gambir (EG) on HepG2 human hepatocellular carcinoma cells and to investigate its effect on the protein expression of Nrf2, PDGFA, and CYGB as key molecular markers of HCC progression. This in vitro study investigated the antiproliferative effects of the ethanol extract of U. gambir (EG) on HepG2 hepatocellular carcinoma cells. The half-maximal inhibitory concentration (IC&#x2085;&#x2080;) was determined using the MTT assay. Cell proliferation was assessed by BrdU incorporation. Protein expression levels of nuclear factor erythroid 2-related factor 2 (Nrf2), platelet-derived growth factor subunit A (PDGFA), and cytoglobin (CYGB), which are implicated in hepatocellular carcinoma progression, were quantified using an enzyme-linked immunosorbent assay (ELISA). Data were analysed using ANOVA and the Kruskal-Wallis test. EG treatment significantly inhibited HepG2 hepatocellular carcinoma cell proliferation compared with untreated controls (p = 0.003). Furthermore, EG significantly reduced the expression of Nrf2 (p < 0.001), PDGFA (p < 0.05), and CYGB (p = 0.046) at concentrations of 500, 1000, and 2000 &#xb5;g/mL, in a concentration-dependent manner. The ethanol extract of U. gambir exhibited antiproliferative activity against HepG2 hepatocellular carcinoma cells and was associated with reduced expression of proteins implicated in HCC progression. These findings support further investigation of U. gambir as a potential source of bioactive compounds for HCC prevention and therapy.",
+   "journal": "Asian Pacific journal of cancer prevention : APJCP",
+   "year": "2026",
+   "authors": [
+    "Deasyka Yastani",
+    "Syarifah Dewi",
+    "Novi Silvia Hardiany",
+    "Sri Widia Azraki Jusman"
+   ],
+   "doi": "10.31557/APJCP.2026.27.11.4045",
+   "field": "Liver cancer",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112016/"
   }
  ],
- "lastUpdated": "2026-11-30T12:39:21.168605+00:00",
+ "lastUpdated": "2026-12-01T03:15:54.720454+00:00",
  "fields": [
   "cardiology",
   "immunotherapy",

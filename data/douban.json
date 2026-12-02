@@ -67,7 +67,7 @@
   {
    "name": "个体生活",
    "type": "书籍",
-   "rating": "",
+   "rating": "8.5",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/38596791/",
    "source": "https://book.douban.com/subject/38596791/"
@@ -129,5 +129,5 @@
    "source": "https://book.douban.com/subject/38673122/"
   }
  ],
- "lastUpdated": "2026-12-01T20:08:51.428375+00:00"
+ "lastUpdated": "2026-12-02T03:15:52.175500+00:00"
 }

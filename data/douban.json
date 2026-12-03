@@ -11,7 +11,7 @@
   {
    "name": "一切如你所见",
    "type": "电影",
-   "rating": "8.6",
+   "rating": "8.5",
    "comment": "距离入狱服刑还有34天，血液检测公司Theranos创始人伊丽莎白·霍姆斯邀请摄制组走进自己的生活，允许他们记录她的一举…",
    "doubanLink": "https://movie.douban.com/subject/38643086/",
    "source": "https://movie.douban.com/subject/38643086/"
@@ -65,25 +65,25 @@
    "source": "https://movie.douban.com/subject/36618556/"
   },
   {
-   "name": "个体生活",
+   "name": "当“修多罗”成为经典",
    "type": "书籍",
-   "rating": "8.5",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38596791/",
-   "source": "https://book.douban.com/subject/38596791/"
+   "rating": "7.8",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38597195/",
+   "source": "https://book.douban.com/subject/38597195/"
   },
   {
-   "name": "女孩和女人的生活",
+   "name": "他们在哈伦县说",
    "type": "书籍",
-   "rating": "9",
-   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38542213/",
-   "source": "https://book.douban.com/subject/38542213/"
+   "rating": "8.7",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/37928231/",
+   "source": "https://book.douban.com/subject/37928231/"
   },
   {
    "name": "工作日",
    "type": "书籍",
-   "rating": "9",
+   "rating": "8.4",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/37938904/",
    "source": "https://book.douban.com/subject/37938904/"
@@ -91,43 +91,43 @@
   {
    "name": "艺术的精神疗愈",
    "type": "书籍",
-   "rating": "9.7",
+   "rating": "8.9",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/38177157/",
    "source": "https://book.douban.com/subject/38177157/"
   },
   {
-   "name": "制造奥古斯塔",
+   "name": "情有可原",
+   "type": "书籍",
+   "rating": "8",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/37938905/",
+   "source": "https://book.douban.com/subject/37938905/"
+  },
+  {
+   "name": "室町人的精神",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/37404962/",
+   "source": "https://book.douban.com/subject/37404962/"
+  },
+  {
+   "name": "如果痛苦是重力",
+   "type": "书籍",
+   "rating": "8.7",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38614781/",
+   "source": "https://book.douban.com/subject/38614781/"
+  },
+  {
+   "name": "洞",
    "type": "书籍",
    "rating": "",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38560063/",
-   "source": "https://book.douban.com/subject/38560063/"
-  },
-  {
-   "name": "大道显化",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38686579/",
-   "source": "https://book.douban.com/subject/38686579/"
-  },
-  {
-   "name": "咚咚吊桥，坠落",
-   "type": "书籍",
-   "rating": "7.6",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38176014/",
-   "source": "https://book.douban.com/subject/38176014/"
-  },
-  {
-   "name": "G.W.F.黑格尔",
-   "type": "书籍",
-   "rating": "9.8",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38673122/",
-   "source": "https://book.douban.com/subject/38673122/"
+   "doubanLink": "https://book.douban.com/subject/38561739/",
+   "source": "https://book.douban.com/subject/38561739/"
   }
  ],
- "lastUpdated": "2026-12-02T03:15:52.175500+00:00"
+ "lastUpdated": "2026-12-03T01:19:20.619429+00:00"
 }

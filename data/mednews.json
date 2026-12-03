@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "title": "诉说消费｜雪假来了，新手买雪具别急着“一步到顶配”",
+   "link": "http://health.people.com.cn/n1/2026/1203/c14739-40845061.html",
+   "time": "Thu, 03 Dec 2026 01:33:00 GMT",
+   "source": "人民网健康",
+   "summary": "近期，吉林、内蒙古呼伦贝尔、新疆阿勒泰、河北张家口等地陆续公布雪假安排，部分地区可连休5天，并推出免费滑雪、滑冰体验。雪假遇上新雪季，雪具等消费受到关注。面对五花八门的产品，有消费者盲目追求顶配、专业款，反而踩进消费陷阱。 据央视报道，多个平台数据显示，11月1日至15日，“滑雪”关键词搜索量同比增长141%，南方用户…",
+   "english": false
+  },
+  {
    "title": "语言千千万，大脑有“通解”",
    "link": "http://health.people.com.cn/n1/2026/1203/c14739-40844788.html",
    "time": "Wed, 02 Dec 2026 23:52:00 GMT",
@@ -25,11 +33,11 @@
    "english": false
   },
   {
-   "title": "为什么说空腹拔牙是高风险行为？",
-   "link": "http://health.people.com.cn/n1/2026/1203/c14739-40844777.html",
-   "time": "Wed, 02 Dec 2026 23:44:00 GMT",
-   "source": "人民网健康",
-   "summary": "新华社海口12月2日电（记者陈凯姿、李佳巍）许多人拔牙前都有这样一段经历，走进诊室，医生会问一句：“吃饭了吗？”有网友心里纳闷，这是医生在跟我客套寒暄吗？拔牙为啥还要问我“吃没吃饭”？其实，一句日常客套话的背后与拔牙的安全密切相关：空腹拔牙是高风险行为。 拔牙为啥要问“吃没吃饭” 生活中不少人因“赶时间、图省事”，空腹…",
+   "title": "上海市原副市长刘振元逝世，享年92岁",
+   "link": "https://m.thepaper.cn/newsDetail_forward_34613746",
+   "time": "Thu, 03 Dec 2026 03:00:24 GMT",
+   "source": "澎湃新闻",
+   "summary": "据《解放日报》2026年12月3日消息，中国共产党的优秀党员，上海市原副市长刘振元同志因病医治无效，于2026年12月1日3时在上海中山医院逝世，享年92岁。",
    "english": false
   },
   {
@@ -94,54 +102,6 @@
    "time": "Mon, 24 Aug 2020 16:44:16 Z",
    "source": "WHO 新闻",
    "summary": "Nine CEPI-supported candidate vaccines are part of the COVAX initiative, with a further nine candidates under evaluation, and procurement conversations on-going…",
-   "english": true
-  },
-  {
-   "title": "Got the winter itch? Here's why - and how to treat it",
-   "link": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
-   "time": "Thu, 03 Dec 2026 00:57:45 GMT",
-   "source": "BBC Health",
-   "summary": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to treat it.",
-   "english": true
-  },
-  {
-   "title": "Children prioritised for new hearts after NHS transplant policy criticised",
-   "link": "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o?at_medium=RSS&at_campaign=rss",
-   "time": "Wed, 02 Dec 2026 06:02:03 GMT",
-   "source": "BBC Health",
-   "summary": "Until now, when a heart became available from a donor aged 16 or older, children were placed behind adults in the queue.",
-   "english": true
-  },
-  {
-   "title": "Thousands of one-year-olds invited for flu vaccine across England",
-   "link": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
-   "time": "Wed, 02 Dec 2026 01:24:37 GMT",
-   "source": "BBC Health",
-   "summary": "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK.",
-   "english": true
-  },
-  {
-   "title": "Vital pancreatic cancer drug supplies improve after shortage",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&at_campaign=rss",
-   "time": "Tue, 01 Dec 2026 00:04:19 GMT",
-   "source": "BBC Health",
-   "summary": "Creon has been subject to an official serious shortage protocol for more than two years, one of the longest of any medicine.",
-   "english": true
-  },
-  {
-   "title": "Pedro Pascal speaks of grief about his mother's death",
-   "link": "https://www.bbc.co.uk/news/articles/ck5y193llx7ro?at_medium=RSS&at_campaign=rss",
-   "time": "Mon, 30 Nov 2026 15:24:17 GMT",
-   "source": "BBC Health",
-   "summary": "The star describes how he has struggled with his mother's loss - and has had therapy - almost all his life.",
-   "english": true
-  },
-  {
-   "title": "Cancer-finding blood tests for patients with baffling disease",
-   "link": "https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss",
-   "time": "Mon, 30 Nov 2026 00:10:40 GMT",
-   "source": "BBC Health",
-   "summary": "The ctDNA blood test looks for tell-tale genetic material that can suggest where the cancer began.",
    "english": true
   }
  ],
@@ -246,38 +206,126 @@
   ],
   "drug": [
    {
-    "title": "乳腺癌ADC药物选择与全程管理",
-    "link": "http://www.jksb.com.cn/html/activities/activitiesNotice/2026/1202/261759.html",
-    "source": "健康时报",
+    "title": "难溶性药物口服递送如何破局？一起来聊聊脂质递送系统",
+    "link": "https://news.yaozh.com/archive/49443.html",
+    "source": "药智新闻",
     "time": "",
     "summary": "",
     "english": false
    },
    {
-    "title": "11月起，这些医药健康新规将影响你我生活",
-    "link": "https://www.jksb.com.cn/index.php?m=content&c=index&a=show&catid=788&id=260512",
-    "source": "健康时报",
+    "title": "从抗抑郁到抗焦虑，绿叶制药「再下一城」",
+    "link": "https://news.yaozh.com/archive/49504.html",
+    "source": "药智新闻",
     "time": "",
     "summary": "",
     "english": false
    },
    {
-    "title": "吃了十年药，第一次看到“停”的可能！全球首个乙肝功能性治愈药在中国上市",
-    "link": "https://news.39.net/shx/261130/x8xojy4.html",
-    "source": "39健康网",
+    "title": "又一款ADC启动3期临床，瞄准卵巢癌",
+    "link": "https://news.yaozh.com/archive/49501.html",
+    "source": "药智新闻",
     "time": "",
     "summary": "",
     "english": false
    },
    {
-    "title": "107个新增、51个1类新药：凭什么它们能拿到2026医保入场券？",
-    "link": "https://news.39.net/shx/261119/x4xkrb4.html",
-    "source": "39健康网",
+    "title": "6类外周血管介入耗材，拟中选结果出炉",
+    "link": "https://news.yaozh.com/archive/49505.html",
+    "source": "药智新闻",
+    "time": "",
+    "summary": "",
+    "english": false
+   },
+   {
+    "title": "两家药企、三项临床试验违规，FDA出手！",
+    "link": "https://news.yaozh.com/archive/49529.html",
+    "source": "药智新闻",
+    "time": "",
+    "summary": "",
+    "english": false
+   },
+   {
+    "title": "看得见的疗效，算不清的价格：院内制剂尽调报告怎么写？",
+    "link": "https://news.yaozh.com/archive/49482.html",
+    "source": "药智新闻",
+    "time": "",
+    "summary": "",
+    "english": false
+   },
+   {
+    "title": "不押注新分子，海鲸药业凭什么把维生素D「四层通吃」？",
+    "link": "https://news.yaozh.com/archive/49483.html",
+    "source": "药智新闻",
+    "time": "",
+    "summary": "",
+    "english": false
+   },
+   {
+    "title": "院内制剂项目价值评估——处方好，不等于项目值钱",
+    "link": "https://news.yaozh.com/archive/49517.html",
+    "source": "药智新闻",
+    "time": "",
+    "summary": "",
+    "english": false
+   },
+   {
+    "title": "首付是信息费，里程碑才是价格，创新药立项怎么做？",
+    "link": "https://news.yaozh.com/archive/49514.html",
+    "source": "药智新闻",
+    "time": "",
+    "summary": "",
+    "english": false
+   },
+   {
+    "title": "3·15丨中国药品质量不合格报告",
+    "link": "https://news.yaozh.com/archive/47440.html",
+    "source": "药智新闻",
+    "time": "",
+    "summary": "",
+    "english": false
+   },
+   {
+    "title": "3·15丨中成药质量不合格报告",
+    "link": "https://news.yaozh.com/archive/47460.html",
+    "source": "药智新闻",
+    "time": "",
+    "summary": "",
+    "english": false
+   },
+   {
+    "title": "3·15丨中药材质量不合格报告",
+    "link": "https://news.yaozh.com/archive/47481.html",
+    "source": "药智新闻",
+    "time": "",
+    "summary": "",
+    "english": false
+   },
+   {
+    "title": "2027第34届河北医疗设备与健康产业展览会",
+    "link": "https://news.yaozh.com/meeting/detail/2048",
+    "source": "药智新闻",
+    "time": "",
+    "summary": "",
+    "english": false
+   },
+   {
+    "title": "| 药智新闻",
+    "link": "https://news.yaozh.com/?=yaozh",
+    "source": "药智新闻",
+    "time": "",
+    "summary": "",
+    "english": false
+   },
+   {
+    "title": "| 药智大讲堂",
+    "link": "https://edu.yaozh.com/",
+    "source": "药智新闻",
     "time": "",
     "summary": "",
     "english": false
    }
   ]
  },
- "lastUpdated": "2026-12-03T01:19:20.721540+00:00"
+ "lastUpdated": "2026-12-03T03:15:43.637553+00:00"
 }

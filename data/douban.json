@@ -1,28 +1,12 @@
 {
  "items": [
   {
-   "name": "黑球",
-   "type": "电影",
-   "rating": "8.7",
-   "comment": "影片以西班牙传奇同志诗人费德里戈·加西亚·洛尔卡一份仅存四页的未竟剧本《黑球》为锚点，用160分钟精妙地编织了一幅叙事三…",
-   "doubanLink": "https://movie.douban.com/subject/37215318/",
-   "source": "https://movie.douban.com/subject/37215318/"
-  },
-  {
    "name": "一切如你所见",
    "type": "电影",
    "rating": "8.5",
    "comment": "距离入狱服刑还有34天，血液检测公司Theranos创始人伊丽莎白·霍姆斯邀请摄制组走进自己的生活，允许他们记录她的一举…",
    "doubanLink": "https://movie.douban.com/subject/38643086/",
    "source": "https://movie.douban.com/subject/38643086/"
-  },
-  {
-   "name": "可能的爱",
-   "type": "电影",
-   "rating": "8.6",
-   "comment": "四位陌生人的命运偶然交织，由此引发了错综复杂的情感纠葛，这些纠葛不仅挑战了他们现有的关系，更迫使他们直面关于爱情与承诺的…",
-   "doubanLink": "https://movie.douban.com/subject/36847425/",
-   "source": "https://movie.douban.com/subject/36847425/"
   },
   {
    "name": "峡湾",
@@ -33,20 +17,20 @@
    "source": "https://movie.douban.com/subject/37168181/"
   },
   {
+   "name": "故土",
+   "type": "电影",
+   "rating": "7.6",
+   "comment": "1949年夏天，正值冷战高峰期，父女俩驾驶着一辆黑色别克车，从美国控制的法兰克福出发，穿越满目疮痍的德国，前往苏联控制的…",
+   "doubanLink": "https://movie.douban.com/subject/37487816/",
+   "source": "https://movie.douban.com/subject/37487816/"
+  },
+  {
    "name": "童话继姐妹",
    "type": "电影",
    "rating": "7.7",
    "comment": "因被指责在皇家舞会上制造了魔法恶作剧，继姐莉莉丝将亲姐姐变成了青蛙。她必须与灰姑娘和一只巨魔联手，拯救王国，并证明反派也…",
    "doubanLink": "https://movie.douban.com/subject/37383586/",
    "source": "https://movie.douban.com/subject/37383586/"
-  },
-  {
-   "name": "懦夫",
-   "type": "电影",
-   "rating": "7.5",
-   "comment": "皮埃尔是一位年轻的比利时士兵，他希望在第一次世界大战的战场上证明自己。在前线后方，他遇到了弗朗西斯，后者受命想办法提振士…",
-   "doubanLink": "https://movie.douban.com/subject/37148241/",
-   "source": "https://movie.douban.com/subject/37148241/"
   },
   {
    "name": "多萝西",
@@ -65,69 +49,85 @@
    "source": "https://movie.douban.com/subject/36618556/"
   },
   {
-   "name": "请勿打扰",
-   "type": "书籍",
-   "rating": "8.2",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38615559/",
-   "source": "https://book.douban.com/subject/38615559/"
+   "name": "蚊子杯：最后一役",
+   "type": "电影",
+   "rating": "7.3",
+   "comment": "珍珠港事件后，四名大学橄榄球明星加入了海军陆战队。在出征冲绳之前，他们与传奇球员们共同参加了一场历史性的比赛——对许多人…",
+   "doubanLink": "https://movie.douban.com/subject/37305697/",
+   "source": "https://movie.douban.com/subject/37305697/"
   },
   {
-   "name": "必须保卫现实",
+   "name": "马斯克",
+   "type": "电影",
+   "rating": "7.0",
+   "comment": "梳理埃隆·马斯克数十年的人生轨迹，从早年创业碰壁到打造特斯拉、SpaceX 两大商业帝国，再到收购推特引发的行业震荡。<…",
+   "doubanLink": "https://movie.douban.com/subject/36404279/",
+   "source": "https://movie.douban.com/subject/36404279/"
+  },
+  {
+   "name": "个体生活",
    "type": "书籍",
    "rating": "8.4",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38596791/",
+   "source": "https://book.douban.com/subject/38596791/"
+  },
+  {
+   "name": "咚咚吊桥，坠落",
+   "type": "书籍",
+   "rating": "7.5",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38176014/",
+   "source": "https://book.douban.com/subject/38176014/"
+  },
+  {
+   "name": "穷亲戚",
+   "type": "书籍",
+   "rating": "8.1",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38644894/",
+   "source": "https://book.douban.com/subject/38644894/"
+  },
+  {
+   "name": "白痴",
+   "type": "书籍",
+   "rating": "",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38676227/",
-   "source": "https://book.douban.com/subject/38676227/"
+   "doubanLink": "https://book.douban.com/subject/38632499/",
+   "source": "https://book.douban.com/subject/38632499/"
   },
   {
-   "name": "杜甫的历史图景：战乱",
+   "name": "身体与命运",
    "type": "书籍",
-   "rating": "8.9",
+   "rating": "8.5",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38991222/",
+   "source": "https://book.douban.com/subject/38991222/"
+  },
+  {
+   "name": "乌云之下",
+   "type": "书籍",
+   "rating": "7.9",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38369053/",
+   "source": "https://book.douban.com/subject/38369053/"
+  },
+  {
+   "name": "格陵兰的非洲人",
+   "type": "书籍",
+   "rating": "",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39004007/",
-   "source": "https://book.douban.com/subject/39004007/"
+   "doubanLink": "https://book.douban.com/subject/38546845/",
+   "source": "https://book.douban.com/subject/38546845/"
   },
   {
-   "name": "祈祷落幕时",
+   "name": "文学理论",
    "type": "书籍",
-   "rating": "",
+   "rating": "9",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39107881/",
-   "source": "https://book.douban.com/subject/39107881/"
-  },
-  {
-   "name": "算法抵抗",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38582241/",
-   "source": "https://book.douban.com/subject/38582241/"
-  },
-  {
-   "name": "我失去了后山",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38540780/",
-   "source": "https://book.douban.com/subject/38540780/"
-  },
-  {
-   "name": "汉画像的世界",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/37502399/",
-   "source": "https://book.douban.com/subject/37502399/"
-  },
-  {
-   "name": "耻辱龛",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38676718/",
-   "source": "https://book.douban.com/subject/38676718/"
+   "doubanLink": "https://book.douban.com/subject/38414683/",
+   "source": "https://book.douban.com/subject/38414683/"
   }
  ],
- "lastUpdated": "2026-12-04T03:43:44.145162+00:00"
+ "lastUpdated": "2026-12-05T03:15:41.635215+00:00"
 }

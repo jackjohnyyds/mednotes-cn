@@ -75,7 +75,7 @@
   {
    "name": "森林人",
    "type": "书籍",
-   "rating": "8.5",
+   "rating": "8",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/39004005/",
    "source": "https://book.douban.com/subject/39004005/"
@@ -83,7 +83,7 @@
   {
    "name": "必须保卫现实",
    "type": "书籍",
-   "rating": "8.4",
+   "rating": "8.2",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/38676227/",
    "source": "https://book.douban.com/subject/38676227/"
@@ -129,5 +129,5 @@
    "source": "https://book.douban.com/subject/38546845/"
   }
  ],
- "lastUpdated": "2026-12-06T03:15:36.915763+00:00"
+ "lastUpdated": "2026-12-06T11:10:40.023954+00:00"
 }

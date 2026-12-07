@@ -1,369 +1,372 @@
 {
  "items": [
   {
-   "pmid": "43144562",
-   "title": "Balloon-Assisted Stabilization Technique for Accurate Stent Deployment in Hypermobile Coronary Segments.",
-   "abstract": "Precise stent placement during percutaneous coronary intervention (PCI) can be challenging in highly mobile coronary segments, where conventional adjunctive techniques may fail to provide adequate stabilization. We report two cases illustrating a simple and effective balloon-assisted stabilization technique for optimal stent deployment in hypermobile coronary arteries. In the first case, excessive vessel motion during PCI of the ramus intermedius resulted in proximal stent migration into the left main coronary artery, necessitating retrieval. In the second case, marked mobility of an obtuse marginal branch hindered accurate stent positioning. In both patients, a secondary semi-compliant balloon was advanced alongside or proximal to the target lesion and inflated at low pressure (3-4 atm) to stabilize the vessel. This maneuver eliminated target motion, enabling precise angiographic positioning and successful stent deployment without complications. Balloon-assisted stabilization provides a simple, reproducible, and cost-effective method for facilitating accurate stent delivery. Unlike traditional anchor or buddy-wire techniques, it directly immobilizes the target vessel, thereby minimizing the risk of geographic miss or stent migration. The technique may be particularly valuable when hypermobility, defined as visible or apparent vessel oscillation exceeding 2 mm during the cardiac cycle, persists despite conventional support strategies.",
-   "journal": "Turk Kardiyoloji Dernegi arsivi : Turk Kardiyoloji Derneginin yayin organidir",
+   "pmid": "43146437",
+   "title": "Covered Stent Closure of Unroofed Coronary Sinus Atrial Septal Defect Using 3-Dimensional Virtual Planning.",
+   "abstract": "We present the case of a 40-year-old female with multiple cardiac defects, including a left superior vena cava draining to an unroofed coronary sinus atrial septal defect, who underwent covered stent closure of the defect. Multi-modality imaging with 3-dimensional modeling and virtual planning guided successful covered stent closure.",
+   "journal": "Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions",
    "year": "2026",
    "authors": [
-    "Aslan Erdo&#x11f;an",
-    "H&#xfc;seyin Akg&#xfc;n",
-    "&#xd6;mer Gen&#xe7;",
-    "Ahmet G&#xfc;ler"
+    "Jonathan Pacella",
+    "Ryan Moore",
+    "Nicole Brown",
+    "Shabana Shahanavaz"
    ],
-   "doi": "10.5543/tkda.2026.67786",
+   "doi": "10.1002/ccd.70971",
    "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144562/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146437/"
   },
   {
-   "pmid": "43144559",
-   "title": "Thromboembolic Risk and Bleeding Outcomes After Discontinuation of Oral Anticoagulation Therapy After Catheter Ablation for Atrial Fibrillation-A Systematic Review, Meta-Analysis, and Meta-Regression.",
-   "abstract": "The optimal anticoagulation strategy after atrial fibrillation (AF) ablation remains uncertain; prior evidence has been largely from nonrandomized studies, but newer randomized studies are emerging. To compare thromboembolic (TE) and major bleeding events (MBE) after successful AF ablation among patients who discontinued oral anticoagulation (OFF-OAC) vs. continued oral anticoagulation (ON-OAC). PubMed, Embase, Cochrane Library, Scopus, and Web of Science were searched from 1990 through November 2025, supplemented by ClinicalTrials.gov and WHO ICTRP. Randomized controlled trials (RCTs) and nonrandomized studies of adults undergoing AF ablation reporting extractable OFF- vs. ON-OAC outcomes beyond a&#x2009;&#x2265;&#x2009;3-month post-ablation period were included. Abstracts, conference proceedings, non-AF ablation studies, and studies without extractable comparative data were excluded. Data were extracted in duplicate using PRISMA guidance. Risk of bias was assessed using ROBINS-I v2 and RoB 2. Outcomes were pooled as incidence rate ratios (IRRs) using inverse-variance random-effects meta-analysis (DerSimonian-Laird), with heterogeneity assessed using &#x3c4; 2 , and I 2 . TE (ischemic stroke, transient ischemic attack, and/or systemic embolism) and MBE, as defined by individual studies. TE was reported in 27 studies (25 nonrandomized; 2 RCTs), including 250&#x2009;605 patients (OFF-OAC 86&#x2009;021; ON-OAC 164&#x2009;584) and 2757 TE events. Overall, TE did not differ between OFF-OAC and ON-OAC (IRR 0.88 [95% CI 0.66-1.18]; I 2 &#x2009;=&#x2009;56.3%). In RCTs, TE risk was numerically higher with OFF-OAC, although the difference was not statistically significant (IRR 1.66 [0.72-3.83]). In propensity score-matched cohorts, TE risk was significantly higher with discontinuation (IRR 2.19 [1.39-3.46]), whereas no significant difference was observed in unmatched cohorts (IRR 0.79 [0.54-1.15]). CHADS 2 &#x2265;&#x2009;3 subgroup showed higher TE risk (IRR 1.82 [1.24-2.68]). Certainty of evidence was very low for non-RCTs and moderate for RCTs. Meta-regression showed no effect modification, including prior stroke/TIA. MBE was reported in 23 studies (247&#x2009;950 patients; 2602 events) and was lower with OFF-OAC (IRR 0.35 [0.25-0.49]; I 2 &#x2009;=&#x2009;52.9%), with similar trends in RCTs and non-RCTs. OAC discontinuation was associated with fewer major bleeds and no overall difference in TE. However, in patients with a higher risk (CHADS 2 &#x2265;&#x2009;3), discontinuation appears to be associated with a higher TE risk, supporting individualized decisions in these patients.",
-   "journal": "Journal of cardiovascular electrophysiology",
+   "pmid": "43146424",
+   "title": "Association of Mediastinal Adipose Tissue with Anthracycline Cardiotoxicity in Adolescents and Young Adults With Cancer.",
+   "abstract": "Adolescents and young adults (AYAs) treated with high-dose anthracyclines are at increased risk for cancer therapy-related cardiac dysfunction, yet reliable predictors of cardiotoxicity remain limited. Mediastinal adipose tissue (MAT), a metabolically active fat depot linked to cardiometabolic disease, can be quantified on routine chest computed tomography (CT) scans. Whether MAT can serve as an imaging marker of anthracycline-induced cardiotoxicity in AYAs is unknown. AYAs with new sarcoma diagnoses were prospectively evaluated. MAT area and density were quantified using routine CT scans. Measurements were obtained at the T4 vertebral level at baseline, immediately after anthracycline treatment, and at 1 year. In parallel, cardiac function was quantified using established echocardiographic measures at baseline and 1 year. A total of 52 AYAs were included; 46% were female. The mean age at diagnosis was 24.9 &#xb1; 6.6 years old. The median BMI was 25.4 (interquartile range [IQR]: 22.0-30.9), with 35% of patients being obese. The median doxorubicin dose administered was 429.3 (IQR: 301.7-447.9). Both MAT area and density significantly increased after chemotherapy ( p p r = -0.34, p = 0.04) and GLS ( r = -0.39, p = 0.02). Baseline MAT area was also inversely associated with 1-year GLS ( r = -0.48, p < 0.01). AYA patients treated with cardiotoxic chemotherapy demonstrated significant MAT changes. Higher baseline MAT area and density were associated with worse 1-year cardiac function, supporting MAT as a potential risk marker of anthracycline-induced cardiotoxicity.",
+   "journal": "Journal of adolescent and young adult oncology",
    "year": "2026",
    "authors": [
-    "Vadivelu Ramalingam",
-    "Deepti Ranganathan",
-    "Rizwan S Abdulkader",
-    "Peter Tai",
-    "Arindam Bagga",
-    "Jonathan Cardona Velez",
-    "Amin Hasheminia",
-    "Vidal Essebag",
-    "Jacqueline Joza",
-    "Atul Verma"
+    "Savannah V Rauschendorfer",
+    "Efstratios Koutroumpakis",
+    "Behrang Amini",
+    "Juhee Song",
+    "Efthymios Triantafyllou",
+    "Michelle A T Hildebrandt",
+    "Anita Deswal",
+    "J Andrew Livingston",
+    "Michael Roth",
+    "Eugenie S Kleinerman"
    ],
-   "doi": "10.1111/jce.70578",
+   "doi": "10.1177/21565333261509966",
    "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144559/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146424/"
   },
   {
-   "pmid": "43144557",
-   "title": "Assessment of Lipoprotein(a) Knowledge, Awareness, and Clinical Practice Among Healthcare Providers in the North Regions of Saudi Arabia and Associated Medical Facilities: A Cross-Sectional Study.",
-   "abstract": "Lipoprotein(a) (Lp(a)) is an independent genetically determined risk factor for atherosclerotic cardiovascular disease (ASCVD) and calcific aortic valve stenosis. Despite guideline recommendations supporting routine Lp(a) measurement, major gaps in knowledge and clinical implementation continue to exist among physicians worldwide and are thought to be present in the Arabian Gulf region as well. The primary aim of this study was to determine physicians' knowledge, awareness, and practice patterns related to Lp(a) throughout North Regions of Saudi Arabia and to help understand and describe physicians' self-reported perceived barriers to Lp(a) testing and management. Multicenter cross-sectional survey was conducted between April and June 2026, spanning four northern regions (Al- Jawf, Tabuk, Hail, Northern Borders), targeting physicians practicing in governmental, academic, and private institutions. Physicians were asked to complete a validated questionnaire designed to assess baseline knowledge about Lp(a) (scored 17-item knowledge assessment), self-reported awareness, testing and treatment practices, and awareness of clinical guidelines pertaining to Lp(a). Multivariate linear regression analysis was used to determine independent predictors of knowledge score. A total of 400 physicians met inclusion criteria and completed survey (mean age 45.3&#x2009;&#xb1;&#x2009;11.8 years, 60.8% males). Mean Lp(a) knowledge score was 8.13&#x2009;&#xb1;&#x2009;2.54 out of a possible 17 points, demonstrating only moderate knowledge among respondents. Half of respondents (49%) reported ever ordering an Lp(a) test and only 5.6% reported ordering tests for patients routinely. Reported barriers to ordering an Lp(a) test included: lack of knowledge (39.7%), lack of test availability (27.0%), and lack of awareness of clinical utility (19.6%). Statins were the most commonly reported agent prescribed for elevated Lp(a) levels overall (64.8%) despite lack of evidence supporting their ability to lower Lp(a). Physician seniority (&#x3b2;&#x2009;=&#x2009;0.406) and physician specialty (&#x3b2;&#x2009;=&#x2009;0.330) were independent predictors of knowledge score (R 2 = 0.318, p&#x2009;<&#x2009;0.001). Overall, European Society of Cardiology (ESC) guidelines for cardiovascular prevention endorsed by the European Atherosclerosis Society (EAS) were the most commonly adhered to clinical guidelines (72.9%). Physicians throughout Saudi Arabia's northern region have moderate knowledge about Lp(a) and report poor clinical practice patterns with regards to Lp(a) screening and management, especially among junior and primary care physicians. Continuing medical education efforts, increased access to testing, and region-specific clinical practice guidelines may help address the Lp(a) gap.",
-   "journal": "Journal of evaluation in clinical practice",
+   "pmid": "43146417",
+   "title": "Systemic inflammatory response index and systemic immune-inflammation index in arrhythmic risk assessment in nonischemic dilated cardiomyopathy.",
+   "abstract": "Identifying patients at risk of major arrhythmic events (MAEs) remains challenging in nonischemic dilated cardiomyopathy (NIDCM), as left ventricular ejection fraction alone provides limited risk discrimination. Given the potential contribution of systemic inflammation to arrhythmogenesis, we investigated the association of the systemic immune-inflammation index (SII) and systemic inflammatory response index (SIRI) with MAEs in patients with NIDCM. This retrospective, single-center study included 1152 patients with NIDCM. SII and SIRI were calculated from baseline blood cell counts. The primary endpoint comprised appropriate implantable cardioverter-defibrillator therapy, sudden cardiac death, and sustained ventricular tachycardia or fibrillation. During a mean follow-up of 68.4&#x2009;&#xb1;&#x2009;25.5&#x2009;months, MAEs occurred in 351 patients (30.5%). Both indices were independently associated with MAEs. SIRI showed greater discrimination than SII (AUC 0.798 vs. 0.760; p &#x2009;=&#x2009;0.022), with higher time-dependent AUCs at 3&#x2009;years (0.804 vs. 0.700) and 5&#x2009;years (0.763 vs. 0.691). Both indices improved risk reclassification beyond the baseline clinical model and remained associated with MAEs after accounting for competing mortality. Elevated SII and SIRI were associated with MAEs in patients with NIDCM. These readily available inflammatory indices may provide complementary information for arrhythmic risk assessment, although external validation is needed.",
+   "journal": "Biomarkers in medicine",
    "year": "2026",
    "authors": [
-    "Aseel Awad Alsaidan",
-    "Ghada Othman Elkhawaga"
+    "Habibe Kafes",
+    "&#xd6;zge &#xc7;akmak Karaaslan",
+    "Nedret Ulvan",
+    "Ahmet Temizhan",
+    "Serkan Topalo&#x11f;lu"
    ],
-   "doi": "10.1111/jep.70783",
+   "doi": "10.1080/17520363.2026.2772891",
    "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144557/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146417/"
   },
   {
-   "pmid": "43144554",
-   "title": "Effects of Transvenous Lead Extraction on Tricuspid Regurgitation and Right Ventricular Function Assessed by Echocardiography: A Cohort Study.",
-   "abstract": "Transvenous lead extraction (TLE) in patients with cardiac implantable electronic devices (CIED) may be associated with tricuspid valve damage. Data on tricuspid regurgitation (TR) after TLE are limited and discordant. Furthermore, the effects of TLE on right ventricular (RV) contractility are unknown. Our aim was to investigate variations in TR degree and RV function in a cohort of CIED patients undergoing TLE at Karolinska University Hospital. Fifty-free consecutive CIED patients (69&#x2009;&#xb1;&#x2009;16&#x2009;yr, 77% men) assessed by 2D transthoracic echocardiography and speckle tracking strain imaging before and after non-laser pacemaker or defibrillation lead TLE were enrolled. TR degree and maximal velocity, RV fractional area change (FAC), tricuspid annular plane systolic excursion (TAPSE), RV global and free wall strain were evaluated. On average, TR degree remained unchanged post TLE (1.2&#x2009;&#xb1;&#x2009;0.8 both pre and post TLE; p&#x2009;=&#x2009;0.85). However, 4 patients (8%) experienced an increase of at least one TR grade, resulting in moderate or greater TR post TLE. Baseline FAC slightly increased after TLE (p&#x2009;=&#x2009;0.02), whereas TAPSE was unchanged. RV global and free wall strain improved after TLE (p&#x2009;=&#x2009;0.01 and p&#x2009;=&#x2009;0.005, respectively), and pulmonary artery systolic pressure decreased (p&#x2009;=&#x2009;0.03). Following TLE, most CIED patients showed improved RV systolic function and mechanics and lower pulmonary artery systolic pressure on 2D echocardiography. TR remained stable in most patients, but 8% of patients developed at least moderate TR.",
-   "journal": "Journal of cardiovascular electrophysiology",
+   "pmid": "43146401",
+   "title": "Obesity is not a choice: biological vulnerability in an obesogenic environment.",
+   "abstract": "",
+   "journal": "European heart journal",
    "year": "2026",
    "authors": [
-    "Cinzia Valzania",
-    "Ingibj&#xf6;rg Kristj&#xe1;nsd&#xf3;ttir",
-    "Giuseppe Boriani",
-    "Fredrik Gadler",
-    "Maria J Eriksson"
+    "Wilfried Mullens",
+    "Klaus Witte",
+    "Pieter Martens",
+    "an International Obesity and Cardiovascular Disease Writing Group"
    ],
-   "doi": "10.1111/jce.70586",
+   "doi": "10.1093/eurheartj/ehag886",
    "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144554/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146401/"
   },
   {
-   "pmid": "43144521",
-   "title": "Understanding metacognition in binge eating disorder: a systematic review of current evidence.",
-   "abstract": "Literature has suggested evidence of an association between metacognition and eating disorders, with a limited focus on binge eating disorder (BED). To date, no study has systematically reviewed the state of knowledge regarding metacognition and binge eating disorder. This systematic review was conducted in accordance with PRISMA guidelines. Asearch was conducted on PubMed and PsycINFO on October19, 2024. The search was updated on October04, 2025 and on September12, 2026, and two additional studies met the inclusion criteria. Amethodological quality assessment was performed on eligible studies via the JBI Critical Appraisal Tools. One hundred sixty&#x2011;six studies were screened, and thirty&#x2011;three were assessed for eligibility, with 9 included. Metacognition was assessed using the MCQ-65, MCQ-30, MCQ-C, MSAS, MDTQ, BAEQ, and MBEQ. Binge eating severity was significantly associated with positive and negative metacognitions about binge eating, low confidence, the need to control thought, and beliefs about desire thinking; positive metacognitions about binge eating were associated with severity but were not consistently found to be an independent contributor. Impaired self-monitoring and difficulties in impulse control were identified as the most central features in BED. Maladaptive metacognitive processes were associated with emotion regulation difficulties. Low emotional clarity, non-acceptance of emotions, and impaired impulse control were linked to binge eating. Metacognitive and meta-emotion-based interventions showed symptom remission at post-treatment and follow-up. The findings highlight the importance of maladaptive metacognitive beliefs and processes in BED and provide preliminary support for integrated metacognitive and meta-emotion interventions which need further examination in randomized controlled trials.",
-   "journal": "Eating disorders",
+   "pmid": "43146400",
+   "title": "ESC EuroAsia Summit in Almaty (Kazakhstan): turning regional dialogue into action.",
+   "abstract": "",
+   "journal": "European heart journal",
    "year": "2026",
    "authors": [
-    "Kristina Abazaj",
-    "Sylvain Iceta",
-    "Sebastien Guillaume",
-    "Valentin Flaudias"
+    "Yeldana Absamatova",
+    "Svetlana Mosteoru",
+    "Robert Gil"
    ],
-   "doi": "10.1080/10640266.2026.2771808",
+   "doi": "10.1093/eurheartj/ehag769",
    "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144521/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146400/"
   },
   {
-   "pmid": "43144592",
-   "title": "Chromothripsis in Pediatric B-cell Acute Lymphoblastic Leukemia.",
-   "abstract": "B-cell acute lymphoblastic leukemia (B-ALL) is the most common pediatric acute leukemia and remains the leading cause of cancer-related death in children and young adults. Despite recent advancements in treatment, including improvements in molecular diagnostic technologies and the emergence of immunotherapies, 15% of B-ALL patients continue to experience relapses. In recent years, chromothripsis, the catastrophic shattering and rearrangement of a single chromosome through a one-time event, has been identified in highly complex cases of childhood B-ALL. Most notably, the phenomenon has been observed as an initiating event in the intrachromosomal amplification of chromosome 21 (iAMP21), following breakage-fusion-bridge cycles, and leads to the formation of derivative chromosomes with a genetic predisposition to ALL. Chromothripsis has also been found to mediate the disruption of several key genes, including RUNX1, TP53, and RB1, resulting in a deletion and/or loss-of-function that allows for the progression of oncogenic processes. Although chromothripsis is rare in pediatric B-ALL, its occurrence has the potential to drive cancer evolution and may be associated with inferior prognosis. This review examines pediatric B-ALL cases in which chromothripsis has been observed, evaluating how the phenomenon has impacted disease progression and patient outcomes.",
-   "journal": "Journal of the Association of Genetic Technologists",
+   "pmid": "43146408",
+   "title": "A global real-world study of treatment patterns and outcomes in early-stage non-small-cell lung cancer: Lung Cancer Canvas trial protocol.",
+   "abstract": "Treatment options for early-stage NSCLC have expanded rapidly in recent years, resulting in evolving guidelines and complex treatment selection. Consequently, multidisciplinary team evaluation and biomarker testing are increasingly important. Due to differences in healthcare systems and treatment availability, questions have arisen around delivery of guideline-concordant care globally. Additionally, randomized trial evidence supporting current guidelines may have limited generalizability to certain real-world populations. There is a need for real-world evidence to better understand how treatment patterns are evolving, biomarker testing is implemented, and trial outcomes translate into real-world practice. Lung Cancer Canvas is a non-interventional study addressing these needs through chart review of >3,000 patients with early-stage NSCLC. Eligible patients from &#x2265;17 countries/regions will be enrolled into one of four Cohorts: the \"all-comer\" Cohort (patients with resectable/unresectable stage I&#x2012;III NSCLC), \"resectable EGFR m\" Cohort (patients with resected stage IA2&#x2012;IIIB[N2] EGFR -mutated NSCLC), \"unresectable EGFR m\" Cohort (patients with unresectable stage III EGFR -mutated NSCLC who receive consolidation osimertinib after chemoradiotherapy), and \"AEGEAN\" Cohort (patients with resectable stage II&#x2012;III EGFR / ALK wild-type NSCLC who receive&#x2009; &#x2265;1 dose of neoadjuvant durvalumab). Annual data extractions are planned from 2026&#x2012;2030 and will provide timely insights into the evolving treatment landscape and inform future research. Non-small-cell lung cancer (NSCLC) accounts for ~85% of lung cancer cases, with ~50% of patients diagnosed with early-stage disease. For these patients, additional treatment options have recently become available, including immunotherapies (treatments that help the immune system fight cancer) and targeted therapies (treatments that target specific features of cancer cells). Many guidelines recommend patients are assessed by a team of specialists and undergo testing at diagnosis to determine suitable treatments (&#x201c;biomarker testing&#x201d;). There is a need to understand how these treatments and testing are used, and how trial outcomes translate to real-world clinical practice. This paper describes the design of Lung Cancer Canvas, a real-world study aiming to address these needs through medical chart review of eligible patients with stage I&#x2012;III NSCLC. The study will enroll&#x2009; >3,000 patients across&#x2009; &#x2265;17 countries/regions into one of four Cohorts: patients with resectable (amenable to surgical removal) or unresectable stage I&#x2012;III NSCLC; patients with resectable NSCLC whose tumors have alterations or &#x201c;mutations&#x201d; in the EGFR gene (&#x201c; EGFR m NSCLC&#x201d;); patients with unresectable EGFR m NSCLC who receive the targeted therapy osimertinib after chemoradiotherapy; and patients with resectable stage II&#x2012;III NSCLC whose tumors do not have EGFR mutations or rearrangements in the ALK gene, and who received&#x2009; &#x2265;1 dose of the immunotherapy durvalumab before planned surgery. By collecting real-world information over 5 years, this study will provide insights into how early-stage NSCLC care evolves as new treatments are approved and adopted into clinical practice, and inform future research.",
+   "journal": "Future oncology (London, England)",
    "year": "2026",
    "authors": [
-    "Dori Chau",
-    "Kevin Murgas",
-    "Carlos A Tirado"
+    "Giannis Mountzios",
+    "Ross A Soo",
+    "Isabelle Opitz",
+    "Geoffrey Liu",
+    "Hiroaki Akamatsu",
+    "Kristin A Higgins",
+    "Chi-Fu Jeffrey Yang",
+    "Mary Kate Shanahan",
+    "Feruza Nasirova",
+    "Yi Liang",
+    "Sabra Zaraa",
+    "Umberto Malapelle"
    ],
-   "doi": "",
+   "doi": "10.1080/14796694.2026.2769665",
    "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144592/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146408/"
   },
   {
-   "pmid": "43144518",
-   "title": "Predictive Biomarkers Beyond PD-L1 for Precision Immunotherapy in Gastric and Gastroesophageal Junction Adenocarcinoma.",
-   "abstract": "Immune-checkpoint inhibition (ICI) targeting programmed cell death protein 1 (PD-1)/programmed death ligand 1 (PD-L1) has transformed the treatment landscape of gastric and gastroesophageal junction adenocarcinoma (G/GEJ AC); however, clinical benefits remain heterogeneous. This heterogeneity reflects biologically distinct immune ecosystems shaped by differences in immune-cell composition, stromal context, molecular characteristics, checkpoint gene expression, and the spatial organization of the tumor microenvironment in G/GEJ AC, underscoring the need for biomarkers that reliably identify patients most likely to benefit from ICI. Microsatellite instability-high/mismatch-repair deficiency is the most reproducible positive predictor of benefit but is present in only a small minority of patients. PD-L1 expression status remains the most widely used and clinically relevant predictive biomarker, although its predictive value is biologically incomplete and technically imperfect. Candidate biomarkers require validation that distinguishes treatment selection from prognosis and response monitoring. In this review, we summarize the immunogenic features of G/GEJ AC, examine the limitations of PD-L1 status as a predictive biomarker, and highlight emerging approaches to improve patient selection for immunotherapy.",
-   "journal": "Targeted oncology",
-   "year": "2026",
+   "pmid": "43146326",
+   "title": "Autosomal Dominant Polycystic Kidney Disease in Thailand: Clinical, Genetics and Outcomes.",
+   "abstract": "Autosomal dominant polycystic kidney disease (ADPKD) is the most common genetic kidney disease that leads to kidney failure. Genotype-phenotype correlation in the context of Thailand is needed to guide local practice. Retrospective registry-based analysis of ADPKD, with early prospective cohort enrollment at Siriraj Hospital, Thailand. ADPKD patients diagnosed at Siriraj Hospital from 2000 to 2023, with genetic testing results and at least 1 year of clinical information. Patients were divided into 4 groups according to the type of genetic variant: (1) PKD1 protein truncating variant ( PKD1-T) , (2) PKD1 protein non-truncating variant ( PKD1-NT ), (3) PKD2 variant ( PKD2 ), and (4) no pathogenic variants found, which included patients with variants of uncertain significance in PKD1 or PKD2 as well as those without any variants. Clinical characteristics and renal survival. Survival analysis using the Kaplan-Meier method to estimate event-free survival probabilities, whereas differences between groups were assessed using the log-rank test. We included 175 patients, 45.7% male. Common comorbidities included hypertension (76.6%) and dyslipidemia (34.3%). The mean age of ADPKD diagnosis was 41.8 years. Genetic analysis revealed 45.7% PKD1-T , 11.4% PKD1-NT , 13.1% PKD2 , and 29.7% with no pathogenic variants found. There were no significant differences in gender, comorbidities, and renal complications among the 4 groups. Extrarenal manifestations were similar, except for liver and pancreatic cysts, which were more frequent in the PKD2 group. 33.7% of patients progressed to kidney failure. PKD1-T and PKD1-NT significantly increased the risk of kidney failure compared to PKD2 (aHR, 12.70; 95% CI, 2.87-59.15; P = 0.001 and aHR, 11.62; 95% CI, 2.27-59.41, P = 0.003, respectively). The retrospective single-center design and the lack of routine screening for extrarenal abnormalities. This is the first genotype-phenotype correlation of ADPKD in the Thai population, showing that PKD1-T carries the most severe outcomes. As the largest reported cohort of patients with ADPKD in Thailand, this study paves the pathway for prospective studies to improve understanding and management of ADPKD in this population. Autosomal dominant polycystic kidney disease (ADPKD) is a common inherited condition, but data from Southeast Asia remain limited. We studied a large group of Thai patients to better understand their genetic patterns, disease progression, and related complications. We found that patients with certain genetic changes tend to have more severe disease and reach kidney failure earlier. Imaging of kidney size was also helpful in predicting disease progression, even when genetic results were unclear. Common complications outside the kidney, such as liver cysts, were frequently seen, whereas brain aneurysms were identified mainly when patients had symptoms rather than through routine screening. These findings highlight the value of combining genetic and imaging information and support a targeted, risk-based approach to patient monitoring and care.",
+   "journal": "Kidney medicine",
+   "year": "2027",
    "authors": [
-    "Akira Ooki",
-    "Keitaro Shimozaki",
-    "Kaoru Yoshikawa",
-    "Kensei Yamaguchi"
+    "Kornchanok Vareesangthip",
+    "Janewit Wongboonsin",
+    "Kitilak Rochaikun",
+    "Kittiporn Punuch",
+    "Duangkamon Bunditvorapoom",
+    "Numpueng Ridchuayrod",
+    "Wanna Thongnoppakhun",
+    "Pa-Thai Yenchitsomanus",
+    "Manop Pithukpakorn",
+    "Chanin Limwongse",
+    "Kriengsak Vareesangthip"
    ],
-   "doi": "10.1007/s11523-026-01281-6",
+   "doi": "10.1016/j.xkme.2026.101562",
    "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144518/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146326/"
   },
   {
-   "pmid": "43144362",
-   "title": "A Modular mRNA-LNP Platform Designed to Promote in vivo Self-Assembly of Antigen-Displaying Extracellular Vesicles Elicits Antitumor Immunity in Mice.",
-   "abstract": "Extracellular vesicle (EV) vaccines hold promise for cancer immunotherapy but are hampered by inefficient ex vivo manufacturing. To overcome this, we aim to develop a vaccine system designed to promote in vivo self-assembly of antigen-displaying EVs using ionizable lipid nanoparticles (LNPs) for messenger RNA (mRNA) delivery and to evaluate its antitumor potential. We engineered mRNA-LNPs encoding a modular fusion protein that integrates a tumor antigen, a transmembrane anchor, and an ESCRT-recruitment module for EV generation. Recruitment modules, including viral L-domains and host adaptor motifs, were systematically screened in vitro to enhance antigen secretion. The optimized construct was evaluated in murine subcutaneous and metastatic melanoma models via intramuscular administration, and subsequently extended to a TROP2-targeted triple-negative breast cancer (TNBC) model. Anti-tumor immunity was assessed through profiling cellular and humoral responses and tumor microenvironment (TME) remodeling. In vitro screening identified the ITCH-derived 4WW domain as a potent enhancer of sEV secretion and antigen loading in cultured cells. Mechanistically, in vitro studies support 4WW-mediated recruitment of the scaffold protein AMOT, which may connect cargo to the ESCRT-I machinery. In vivo, immunization with mRNA-LNPs encoding a 4WW-fused transmembrane antigen triggered robust antigen-specific T cell responses and remodeled the immunosuppressive TME. The vaccine demonstrated prophylactic and therapeutic antitumor activity in subcutaneous and metastatic melanoma models. Extending the platform to target TROP2 in a TNBC model induced profound humoral immunity and significant tumor growth inhibition. This modular vaccine system, intended to couple mRNA delivery to EV biogenesis in vivo, offers a promising platform for cancer immunotherapy. Its proposed in vivo EV-mediated mechanism remains to be directly validated.",
+   "pmid": "43146287",
+   "title": "Metal-Organic Framework-Based Nanoplatforms for the Theranostic Applications of Glioma: A Review of Current Preclinical Studies.",
+   "abstract": "Glioma, the most common primary tumor of the central nervous system, imposes a substantial clinical and societal burden due to its high recurrence rate, poor prognosis, elevated mortality, and frequent disability. Despite the use of surgery, radiotherapy, and chemotherapy as the standard therapeutic regimen, their efficacy is severely restricted by tumor heterogeneity, the blood-brain barrier, and the immunosuppressive tumor microenvironment. As hybrid organic-inorganic materials, metal-organic frameworks (MOFs) possess several essential characteristics, such as a high specific surface area, tunable pore structures, structural flexibility, easy functionalization, and controllable properties. MOF-based platforms can be functionalized with targeting ligands or biomimetic cell membrane coatings to facilitate drug transport across the BBB, thereby providing innovative approaches to address current challenges in glioma therapy. We describe the unique attributes of MOFs and their advantages in biomedical applications. We elaborate on the recent advances of MOF-based platforms in chemotherapy, radiotherapy, immunotherapy, and phototherapy. Preclinical studies have shown tumor growth inhibition and even prolonged survival after MOF-based platform treatment in orthotopic glioma models. Currently, MOF-based glioma therapies are still largely preclinical, and their clinical effectiveness remains to be proven. We critically discuss the existing translational challenges, including the biosafety risks induced by framework instability and metal-ion leakage, possible long-term neurotoxicity, batch-to-batch variability and challenges in scale-up, production compliant with good manufacturing practice, and quality control. This review bridges current therapeutic mechanisms with unresolved translational hurdles to outline key priorities for MOF-based glioma therapy, highlighting that future interdisciplinary research should focus on optimizing the physicochemical properties of MOFs and the developing of scalable synthesis protocols to accelerate clinical translation.",
    "journal": "International journal of nanomedicine",
    "year": "2026",
    "authors": [
-    "Qiaojuan Li",
-    "Chengye Liu",
-    "Jinying Chen",
-    "Jingjing Zhao",
-    "Peng Lin",
-    "Yaoming Su",
-    "Yuxiang He",
-    "Yu Yang",
-    "Hongwu Yu",
-    "Zhixiang Hu",
-    "Yan Li",
-    "Shenglin Huang"
+    "Qian Sun",
+    "Xinze Guo"
    ],
-   "doi": "10.2147/IJN.S647292",
+   "doi": "10.2147/IJN.S653124",
    "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144362/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146287/"
   },
   {
-   "pmid": "43144185",
-   "title": "Cancer Cell Membrane-Modified Nanoparticles for Sono-Immunotherapy of Pancreatic Cancer.",
-   "abstract": "Pancreatic cancer responds poorly to immune checkpoint blockade. We investigated whether Panc02 cell membrane-coated nanoparticles co-delivering IR780 and R837 could enhance sonodynamic therapy (SDT) combined with PD-L1 blockade. IR780 and the immune adjuvant R837 were encapsulated in poly(lactic-co-glycolic acid) nanoparticles and coated with Panc02 cell membranes to obtain M-IRP. Physicochemical properties, cellular uptake, IR780-associated subcellular localization, reactive oxygen species (ROS)-probe responses, apoptosis, immunogenic cell death (ICD)-associated markers, and dendritic-cell costimulatory markers were assessed. Antitumor activity and immune-related endpoints were evaluated in an orthotopic Panc02-luci model over 15 days, with three mice per treatment group. Membrane coating supported greater uptake by Panc02 cells, while IR780-associated fluorescence colocalized with mitochondrial staining. Ultrasound-treated M-IRP increased intracellular oxidation-dependent probe fluorescence, apoptosis, extracellular ATP, calreticulin (CRT)-associated fluorescence, and high mobility group box 1 (HMGB1) redistribution. Increased CD80/CD86 expression was observed in mouse bone marrow-derived dendritic cells (BMDCs) gated on CD11c. Tumor-associated fluorescence was higher for M-IRP than IRP at 12 and 24&#xa0;h (p < 0.05). M-IRP-mediated SDT combined with anti-PD-L1 inhibited short-term orthotopic tumor growth and increased intratumoral CD8&#x207a; T-cell staining. This study provided a new strategy for the precision treatment for pancreatic cancer and laid an experimental foundation for the combined application of sonodynamic therapy and immunotherapy, supporting further investigation of membrane-assisted sono-immunotherapy.",
-   "journal": "International journal of nanomedicine",
+   "pmid": "43146193",
+   "title": "Neurophysiological Insights and Successful Aggressive Immunomodulation in Severe MOG-Associated Acute Disseminated Encephalomyelitis With Fulminant Bulbar Palsy: A Case Report.",
+   "abstract": "Myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD) frequently presents as acute disseminated encephalomyelitis (ADEM) in pediatric and adolescent populations. While often steroid-responsive, severe cases with fulminant bulbar palsy and respiratory failure are rare and diagnostically challenging. We report a 15-year-old female patient who presented with acute quadriparesis, urinary retention, and rapidly progressive bulbar palsy requiring mechanical ventilation. Extensive laboratory evaluation, including cerebrospinal fluid (CSF) analysis and serum MOG-IgG testing using a live cell-based assay, was positive at a titer of 1:80, while cerebrospinal fluid oligoclonal bands were absent. Neurophysiological testing demonstrated absent F-wave responses in all tested nerves despite preserved distal motor and sensory conduction, indicating proximal motor pathway dysfunction. The patient was successfully managed with a stepwise escalation of immunomodulatory therapy - including pulse corticosteroids, therapeutic plasma exchange (PLEX), intravenous immunoglobulin (IVIG), and rituximab - ultimately leading to complete respiratory weaning and decannulation. This case underscores the diagnostic utility of early neurophysiological testing in predicting the severity of demyelination in MOG-ADEM. It highlights the efficacy of aggressive, sequential immunotherapy in achieving functional recovery in fulminant presentations.",
+   "journal": "Cureus",
    "year": "2026",
    "authors": [
-    "Jing Cao",
-    "Jiarui Li",
-    "Yinuo Zheng",
-    "Mengyu Song",
-    "Ling Wang",
-    "Songcheng Xu",
-    "Xiaoying Li",
-    "Qing Zhu",
-    "Litao Sun"
+    "Sakshi Taori",
+    "Kaandeeban Mohanraj",
+    "Vedant Bawa",
+    "Naveen Punchayil Narayanankutty"
    ],
-   "doi": "10.2147/IJN.S629083",
+   "doi": "10.7759/cureus.119230",
    "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144185/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146193/"
   },
   {
-   "pmid": "43144165",
-   "title": "GPLD1 Mediates the Liver&#x2011;Brain Axis to Clear Cerebral &#x3b1;&#x2011;Synuclein and Suppress Neuroinflammation in Parkinson's Disease.",
-   "abstract": "Parkinson's disease (PD) is defined by abnormal &#x3b1;-synuclein (&#x3b1;-syn) aggregation, persistent neuroinflammation and dopaminergic neuronal loss. Traditional central single-target treatments merely relieve motor symptoms instead of halting disease progression, making the liver-brain axis a vital direction for systematic PD intervention. Glycosylphosphatidylinositol-specific phospholipase D1 (GPLD1), a liver-produced exerkine, fails to cross intact blood-brain barrier (BBB) and regulates liver-brain crosstalk by binding cerebral endothelial tissue non-specific alkaline phosphatase (TNAP). This review outlines &#x3b1;-syn spreading, the reciprocal pathological loop between &#x3b1;-syn and neuroinflammation, liver-brain axis interactions and GPLD1 biological properties, and puts forward a triple synergistic regulatory hypothesis. First, GPLD1 enhances hepatocyte autophagy to clear circulating pathological &#x3b1;-syn and reduce its brain entry. Second, it suppresses endothelial TNAP to repair BBB and speed up transendothelial export of cerebral &#x3b1;-syn to peripheral blood. Third, it blocks peripheral inflammatory mediators from penetrating the central nervous system, shifts glia toward anti-inflammatory phenotypes, breaks pathological feedback loops and protects dopaminergic neurons. The GPLD1-TNAP axis simultaneously modulates two core PD lesions with high biosafety and diverse intervention options. Conserved in multiple neurodegenerative disorders, this pathway bears prominent translational prospects. Yet direct evidence from PD animal models and clinical studies is still lacking, and critical puzzles regarding its molecular cascades and population expression features await clarification. Based on this axis, researchers can develop non-invasive biomarkers, TNAP inhibitors, recombinant GPLD1, liver-targeted gene drugs and exercise-mimetic compounds. Combined use with immunotherapy and dopamine replacement regimens also works well, delivering novel theoretical frameworks and translational ideas for multi-organ disease-modifying therapy of PD.",
+   "pmid": "43146136",
+   "title": "Postural orthostatic tachycardia syndrome (POTS) and systemic autoinflammatory diseases: a report of two cases.",
+   "abstract": "Postural orthostatic tachycardia syndrome (POTS) is a common disorder of the autonomic nervous system that can be associated with systemic autoimmune and inflammatory disorders. However, a possible association between POTS and systemic autoinflammatory diseases (SAIDs)-a group of disorders caused by dysregulation of innate immune system resulting in recurrent systemic inflammation-has not been previously reported. We describe 2 patients with POTS and SAIDs who improved with colchicine, prednisone and immunotherapies. These 2 cases suggest a potential association between POTS and SAIDs highlighting consideration for autonomic dysfunction in patients with immunoinflammatory disorders. Further research is needed to elucidate possible shared pathophysiologic mechanisms and to guide targeted treatment strategies for patients with both POTS and SAIDs.",
+   "journal": "Oxford medical case reports",
+   "year": "2026",
+   "authors": [
+    "Svetlana Blitshteyn",
+    "Freshta Masoud"
+   ],
+   "doi": "10.1093/omcr/omag228",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146136/"
+  },
+  {
+   "pmid": "43146362",
+   "title": "Viral metagenomic profiling of pigs at slaughter: Insights into public health and food safety risks.",
+   "abstract": "Pigs are reservoirs for a variety of viruses, including hepatitis E virus (HEV), that can also infect humans. Here, we investigated the pig enteric virome, with a focus on virus genera with zoonotic potential. In 2019, caecum contents were collected from 250 pigs at eight slaughterhouses across the Netherlands. Viral nucleic acids were enriched using probe-based hybridization capture, sequenced on the Illumina platform, and analyzed using a metagenomics pipeline. Phylogenetic analysis was performed for selected viruses to assess their genetic similarity to strains detected in other host species. Sequences from 37 viral families were detected, including families associated with both pig and human infection and disease: HEV (in 24% of samples), norovirus (37%), sapovirus (65%), rotavirus A-C, and H (37%, 77%, 30%, and 10%), and mammalian orthoreovirus (16%). The \"Better Life\" label was statistically associated with distinct microbiome clusters, suggesting that changes in animal housing conditions affect porcine virome composition. Most of the identified viral sequences mapping to virus families that include both human and porcine viruses were host-specific (norovirus GII.11, GII.18, GII.19; sapovirus GIII, GV-GVII and GX-GXI; rotavirus A-C and H). However, some sequences were highly similar to those previously detected in humans. These include HEV, a known zoonotic pathogen, but also mammalian orthoreovirus. Some sequences matched viruses thought to exclusively infect other host species: murine norovirus GV (5%), Theiler's murine encephalomyelitis virus (2%), Aichivirus A8 (2%); bovine norovirus GIII.2 (one sample); avian rotavirus F (8%); and human Rhinovirus C8 (2%). The presence of sequences mapping to viruses thought to be specific for mice, cattle or birds suggested significant inter-species contact. Importantly, the use of probe-based hybridization capture and metagenomic sequencing proved effective in uncovering a broad range of known as well as unexpected viruses, highlighting its value for surveillance and risk assessment.",
+   "journal": "One health (Amsterdam, Netherlands)",
+   "year": "2026",
+   "authors": [
+    "Dennis Schmitz",
+    "Ren&#xe9; A M Dirks",
+    "Nils P Sosef",
+    "Linda P B Verhoef",
+    "Stefan T van der Krieken",
+    "Annelies Kroneman",
+    "Jeroen F J Laros",
+    "Marion P G Koopmans",
+    "Ingeborg L A Boxman",
+    "Miranda de Graaf"
+   ],
+   "doi": "10.1016/j.onehlt.2026.101627",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146362/"
+  },
+  {
+   "pmid": "43146132",
+   "title": "Immune checkpoint modulation beyond cancer: a conceptual framework for small-molecule host-directed antiviral therapy.",
+   "abstract": "Immune checkpoints are important regulators of antiviral immunity, but their roles in viral infections are more complex than the conventional model of immune inhibition. Although sustained checkpoint signaling can impair antiviral T-cell function and contribute to viral persistence, it can also limit immune-mediated tissue damage. This dual role presents a major challenge for therapeutic intervention, as indiscriminate checkpoint inhibition may improve viral control at the expense of increased immunopathology. In this review, we examine how viral infections reshape immune checkpoint networks through antiviral signaling, protein homeostasis, cellular metabolism, and tissue-specific immune regulation. We discuss the implications of these mechanisms for chronic viral infections, including human immunodeficiency virus and hepatitis B and C viruses, as well as acute respiratory infections caused by influenza A virus, severe acute respiratory syndrome coronavirus 2, and respiratory syncytial virus. Particular attention is given to small-molecule checkpoint modulators and their potential to regulate protein interactions, stability, localization, and signaling beyond conventional receptor-ligand blockade. We distinguish the pharmacological evidence supporting these compounds, which is derived primarily from oncology-related research, from the much more limited evidence of their direct antiviral activity. However, direct evidence that these compounds can achieve effective checkpoint modulation while improving viral control and limiting tissue injury remains limited. We therefore discuss the need for rigorous target validation and a more precise approach to patient selection and treatment design. Integrating viral burden, antiviral T-cell function, checkpoint activity, and inflammatory status may help identify patients most likely to benefit from intervention and guide treatment timing, intensity, and discontinuation. Combining checkpoint modulation with direct-acting antivirals or other host-directed therapies may offer additional benefits if viral suppression and immune restoration can be appropriately balanced. A shift from sustained checkpoint blockade toward context-dependent immune modulation may provide a basis for developing more precise host-directed antiviral strategies.",
+   "journal": "Frontiers in microbiology",
+   "year": "2026",
+   "authors": [
+    "Xiaowei Tian",
+    "Shuoxiang Gao",
+    "Yingzhuo Dou",
+    "Jiyan Cui",
+    "Mengyi Li",
+    "Ruixin Yang",
+    "Wenjun Wang",
+    "Xianfeng Hui"
+   ],
+   "doi": "10.3389/fmicb.2026.2023654",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146132/"
+  },
+  {
+   "pmid": "43145678",
+   "title": "Trends in Prior Documented Chronic Liver Disease Diagnosis Before First Decompensation: A 20-Year Cohort Study in Hong Kong.",
+   "abstract": "Chronic liver disease (CLD) may remain clinically silent until hepatic decompensation. Despite efforts to improve disease recognition, it remains unclear whether recognition of CLD before decompensation has improved. This territory-wide retrospective cohort study included patients with cirrhosis and first hepatic decompensation in Hong Kong between 2000 and 2020. Prior documented CLD diagnosis was defined as CLD documentation more than 30&#x2009;days before first decompensation. Temporal trends in prior documented CLD diagnosis and etiologies were assessed using logistic regression with interaction testing. Factors associated with prior documented CLD diagnosis were evaluated using multivariable logistic regression. Among 13&#x2009;515 patients with first decompensation, 6388 (47.3%) had no prior documented CLD diagnosis. The proportion with prior documented CLD diagnosis increased modestly over time (adjusted odds ratio per year 1.025, 95% confidence interval [CI] 1.020-1.031; p&#x2009;<&#x2009;0.001). Patients with prior documented CLD diagnosis had worse liver function at first decompensation, with higher Child-Pugh and Model for End-stage Liver Disease scores. The documentation of specific CLD etiologies increased over time, whereas the proportion classified as other etiologies declined. Compared with viral aetiology, non-viral aetiology was associated with lower odds of prior documented CLD diagnosis (adjusted odds ratio 0.807, 95% CI: 0.736-0.885; p&#x2009;<&#x2009;0.001). In this cohort, first hepatic decompensation often coincided with the first documented CLD diagnosis despite modest improvement in prior recognition over time. These findings reinforce the need for structured programs to screen and identify patients with CLD before decompensation occurs. Chronic liver disease can remain hidden until a serious complication brings people to medical attention. In Hong Kong, the proportion of patients diagnosed before this stage improved only modestly over the past 20&#x2009;years. Patients with non&#x2010;viral liver disease were less likely to have a prior documented diagnosis than those with viral hepatitis. Earlier risk&#x2010;based assessments, including simple fibrosis assessment and assessment of metabolic risk factors and alcohol use, may help identify liver disease before it becomes advanced.",
+   "journal": "Liver international : official journal of the International Association for the Study of the Liver",
+   "year": "2027",
+   "authors": [
+    "Junlong Dai",
+    "Jan Catherine G Carrera",
+    "Vicki Wing-Ki Hui",
+    "Terry Cheuk-Fung Yip",
+    "Yee-Kit Tse",
+    "Grace Lai-Hung Wong",
+    "Vincent Wai-Sun Wong",
+    "Jimmy Che-To Lai"
+   ],
+   "doi": "10.1111/liv.71029",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43145678/"
+  },
+  {
+   "pmid": "43145015",
+   "title": "Epstein-Barr Virus-Positive Diffuse Large B-Cell Lymphoma of the Nasopharynx Presenting With Neck Pain: A Case Report.",
+   "abstract": "Lymphomas are malignancies that primarily arise in lymph nodes and are broadly classified as Hodgkin lymphoma and non-Hodgkin lymphoma (NHL). NHL is further divided into B-cell, T-cell, and NK/T-cell types. The head and neck region is the second most common site for extranodal NHL, although nasopharyngeal involvement is relatively rare. Epstein-Barr virus-positive diffuse large B-cell lymphoma (EBV+ DLBCL) is an aggressive B-cell lymphoma subtype, and both nodal and extranodal presentations are uncommon. Here, we report a case of nasopharyngeal EBV+ DLBCL whose initial symptom was neck pain. A 52-year-old man with HIV infection presented with left-sided neck pain accompanied by tinnitus, hearing loss, dizziness, and headache. Nasal endoscopy with biopsy and immunohistochemistry revealed CD20 positivity and partial EBER positivity, leading to a diagnosis of EBV+ DLBCL (Stage IIA, IPI score 0). The patient also had chronic kidney disease Stage 3 and drug-induced hepatitis. After two cycles of R-CHOP chemotherapy, his tumor burden decreased markedly, but he was lost to follow-up after the third cycle. This case suggests that nasopharyngeal EBV+ DLBCL should be considered in HIV-infected individuals with unexplained neck pain. Early nasal endoscopic biopsy facilitates timely diagnosis. The R-CHOP regimen can achieve favorable early responses even in HIV-associated EBV+ DLBCL patients with concurrent hepatic and renal dysfunction, though close monitoring of underlying diseases and treatment-related complications remains essential.",
+   "journal": "Cancer reports (Hoboken, N.J.)",
+   "year": "2026",
+   "authors": [
+    "Jingtong Liang",
+    "Hui Fan"
+   ],
+   "doi": "10.1002/cnr2.70739",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43145015/"
+  },
+  {
+   "pmid": "43145004",
+   "title": "A Systematic Review of Hepatitis E Virus Infections in Solid Organ Transplant Recipients.",
+   "abstract": "We describe the epidemiology and outcomes of hepatitis E virus (HEV) infection after solid organ transplantation (SOT). PubMed and Ovid/MEDLINE were reviewed through May 2026 using key words \"acute or chronic hepatitis E\" and \"solid organ transplant.\" Overall, 42 observational studies and 78 case reports/series were included. HEV prevalence ranged from 0.2% to 55.6%. Chronic HEV was documented in 86/153 (56.2%) cross-sectional and 414/474 (87.3%) cohort study patients. Among 272 cases (124 Kidney, 84 Liver, 25 Heart, 28 Lung, 11 other SOT), the majority were male (186/256; 72.7%); median age was 50 (range, 20-79) years. Most were asymptomatic (92/142, 64.8%) with mild elevations of ALT [median, 125 (9-2053 IU/ml)] and AST [median, 99 IU/ml (10-1178)]. Diagnosis of HEV was delayed by a median of 7 (range 0.5-60) months. Among 96 patients with liver biopsies, 15 (15.6%) subsequently progressed to liver fibrosis. HEV RNA was detected in the majority (262/272, 96.3%), with genotype 3 as the most common (195/212, 91%). Chronic HEV occurred in 173/272 (63.6%) patients. Antiviral therapy was given to 127/272 (46.7%) recipients, mostly ribavirin (117/127, 92.1%). The majority were alive at follow-up (205/232, 88.4%), with two-thirds (133/205, 64.9%) having viral eradication. HEV after SOT is often asymptomatic with mild transaminasemia. Because of the risk of chronic infection with liver fibrosis, HEV infection should be suspected in patients with unexplained persistent transaminasemia. Since HEV serologies may be falsely negative, HEV RNA is suggested for diagnosis. Ribavirin is the most common drug for HEV treatment.",
+   "journal": "Clinical transplantation",
+   "year": "2026",
+   "authors": [
+    "Cybele Lara R Abad",
+    "Raymund R Razonable"
+   ],
+   "doi": "10.1111/ctr.70786",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43145004/"
+  },
+  {
+   "pmid": "43146361",
+   "title": "Feasibility of screening and brief intervention for multiple health behaviors within a mobile cancer prevention outreach program in underserved areas of Brittany, France.",
+   "abstract": "To assess the feasibility, acceptability, and indicators of potential effectiveness of a tablet-assisted Screening, Brief Intervention and Referral to Treatment (SBIRT) targeting multiple lifestyle risk behaviors in a mobile cancer prevention outreach program in underserved areas. A mixed-methods cross-sectional evaluation guided by the RE-AIM framework was conducted between April 2024 and March 2025 in a mobile cancer prevention unit in underserved areas of Brittany, France, using screening data, post-intervention questionnaires, and semi-structured interviews. SBIRT was offered to 84 of 284 visitors. Sessions averaged 39&#xa0;min; 89% completed the screening with little or no help, and 80% and 90% rated the feedback and brief intervention as highly useful. Participants adhered to 11/18 guidelines, with the lowest adherence to fruit and vegetable (6%) and fish (18%) consumption recommendations. Sixty percent intended to change their habits, 89% set behavioral goals, and 39% were referred to specialized care. Interviews highlighted appreciation of the empathic approach and differing readiness to change. Mobile outreach-delivered SBIRT was feasible, well accepted, and facilitated meaningful discussions on behavior change among underserved populations. Personalized feedback, stakeholder involvement, and provider training appear essential for implementation; longitudinal studies are needed to confirm effects on behavior change.",
+   "journal": "Preventive medicine reports",
+   "year": "2026",
+   "authors": [
+    "Camille Forcier",
+    "Aymery Constant",
+    "Sterenn Le Goarant",
+    "Nathalie Massart",
+    "Ronan Thibault",
+    "David Val-Laillet",
+    "Romain Moirand",
+    "Claudia Lefeuvre-Plesse",
+    "Aur&#xe9;lie P&#xe9;tureau"
+   ],
+   "doi": "10.1016/j.pmedr.2026.103637",
+   "field": "Liver cancer",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146361/"
+  },
+  {
+   "pmid": "43146220",
+   "title": "Immunoheterogeneity of Lymphocyte Subsets in a Large Cohort: Identification of Four Immune Subtypes and Clinical Association Analysis.",
+   "abstract": "Lymphocyte subsets are critical indicators for assessing immune status, but their complex multidimensional information challenges direct clinical application. This study integrated 12 patient-level lymphocyte subset parameters via principal component analysis (PCA) to establish a biologically meaningful immunophenotyping system and to investigate its distribution characteristics and diagnostic value across clinical diseases. A total of 5,092 patients with lymphocyte subset results and clinical diagnoses were enrolled. PCA extracted immune dimensions from a 5,092&#xd7;12 matrix, and patients were classified into four immune subtypes based on the highest-scoring principal component. Immune phenotypes, blood counts, coagulation, liver/kidney function, lipid metabolism, and cytokine profiles were compared among subtypes. Disease distribution was analyzed, and ROC analysis was performed for pemphigus, Epstein-Barr virus (EBV) infection, and autoimmune encephalitis to evaluate diagnostic performance. PCA extracted four dimensions, explaining 88.42% of total variance. PC1 reflected total T-cell count; PC2 captured NK/T-cell balance; PC3 reflected the helper/cytotoxic T-cell regulatory axis; and PC4 reflected B-cell proportion. Subtypes were PC1 (T-cell-dominant, 21.6%), PC2 (NK-cell-dominant, 25.8%), PC3 (CD4-dominant, 26.5%), and PC4 (B-cell-dominant, 26.0%). Subtypes differed significantly in immune phenotypes, blood counts, coagulation, liver/kidney function, and cytokines. PC1 showed most renal impairment, PC3 the highest inflammatory markers, and PC4 anemia and a hypometabolic phenotype. Lupus nephritis and hemolytic uremic syndrome were enriched in PC4; Sj&#xf6;gren's syndrome predominantly clustered in PC4; autoimmune encephalitis and neuromyelitis optica in PC1; amyotrophic lateral sclerosis/motor neuron disease in PC3; breast cancer and multiple myeloma in PC4; EBV infection and pemphigus in PC1. ROC analysis showed pemphigus diagnosis relied on PC1 and PC4 (AUC=0.867 and 0.858), EBV on PC1 and PC3 (AUC=0.975 and 0.905), and autoimmune encephalitis on PC1 (AUC=0.870) and PC2 (screening sensitivity 88.9%). These associations are biologically plausible but exploratory and require validation. This study established a lymphocyte subset-based immunophenotyping system. The four subtypes demonstrate distinct biological characteristics and clinical heterogeneity, with specific disease associations and excellent diagnostic performance in three representative conditions. These findings are hypothesis-generating; diagnostic and precision-therapy implications require validation in independent, multicenter, prospective cohorts. This work provides a novel approach and valuable tool for immunophenotyping and potential precision therapy, with scientific and translational value.",
    "journal": "Journal of inflammation research",
    "year": "2026",
    "authors": [
-    "Zehao Zhang",
-    "Tingting Liu",
-    "Long Jin",
-    "Christina Wei",
-    "Yi Zhao",
-    "Xiangshu Cheng",
-    "Jianshe Wei"
+    "Zhongjun Shen",
+    "Yuying Nie",
+    "Qian Zhang",
+    "Jingjin Tao",
+    "Qi Liu",
+    "He Wang",
+    "Zhongxin Li",
+    "Chong Wang",
+    "Xiangyi Xu",
+    "Shuo Yang",
+    "Liyan Cui"
    ],
-   "doi": "10.2147/JIR.S648519",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144165/"
-  },
-  {
-   "pmid": "43144490",
-   "title": "Illness perception and health-related quality of life in patients with chronic hepatitis B: the mediating role of self-management.",
-   "abstract": "Chronic hepatitis B (CHB) remains a significant global public health challenge. Illness perception and self-management behaviors are recognized as key factors influencing Health-related quality of life (HRQoL) in chronic conditions. This study aims to examine the relationships between illness perception, self-management, and HRQoL in CHB patients, and test the mediating role of self-management between illness perception and HRQoL. Data were collected from 368 CHB patients using the Brief Illness Perception Questionnaire (B&#x2011;IPQ), the Chronic Hepatitis B Self&#x2011;Management Scale (CHBSMS), and the EQ&#x2011;5D&#x2011;3&#xa0;L. HRQoL was assessed using the EQ-5D Visual Analogue Scale (VAS) and a binary health status indicator, derived from the EQ-5D utility index. Correlation analyses, multiple linear regression, logistic regression and bootstrap mediation analyses were conducted. Self-management was negatively correlated with illness perception (r = -0.212) while positively related to both EQ-5D VAS (r&#x2009;=&#x2009;0.344) and EQ-5D utility index (r&#x2009;=&#x2009;0.198). Mediation analyses indicated that self-management accounted for a significant indirect pathway between illness perception and HRQoL, explaining 22.7% of the association on EQ-5D VAS and 14.0% on health status. The study suggests that self-management was associated with a significant indirect pathway between illness perception and HRQoL in CHB patients. Interventions targeting illness perception and self-management could be hypothesized to improve HRQoL in this population, pending evaluation in future longitudinal or intervention studies. Chronic hepatitis B is a long-term condition affecting millions of people worldwide, often associated with reduced Health-related quality of life (HRQoL). This study examines whether self-management behaviors&#x2014;such as medication adherence and healthy lifestyle choices&#x2014;are related to the link between how patients perceive their illness and their overall HRQoL. The findings show that patients with more negative views about their hepatitis B tend to have poorer self-management, which in turn is associated with lower HRQoL. Conversely, those with more positive illness perceptions engage in better self-management and report higher well-being. The study reveals that self-management was associated with a meaningful portion of the relationship between illness perception and HRQoL. This means that helping patients develop more balanced views of their condition&#x2014;while also supporting them to manage their health effectively&#x2014;could be a promising direction for improving their daily lives and emotional well-being, if confirmed in future studies.",
-   "journal": "Quality of life research : an international journal of quality of life aspects of treatment, care and rehabilitation",
-   "year": "2026",
-   "authors": [
-    "Huiyu Ao",
-    "Xiangyong Li",
-    "Yulan Chen",
-    "Jinghua Li",
-    "Yusheng Jie",
-    "Jing Gu"
-   ],
-   "doi": "10.1007/s11136-026-04449-9",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144490/"
-  },
-  {
-   "pmid": "43144070",
-   "title": "A prognostic ecotype of hepatocellular carcinoma defined by spatial proximity.",
-   "abstract": "This study integrated single-cell RNA sequencing and spatial multiomics to compare ecosystems of hepatocellular carcinoma (HCC) between different hepatitis B virus (HBV) statuses. HBV-positive tumors showed an immunosuppressive microenvironment enriched with fibroblasts, exhausted T cells, inflammatory macrophages, and an SPP1 + malignant hepatocyte state. Spatial transcriptomics revealed that this SPP1 + malignant hepatocyte state lay close to fibroblasts with a spatial signaling gradient. SPP1 perturbation further influenced the migration of fibroblasts in the HBV-integrated model. In the spatial proteomics validation cohort, shorter distance between SPP1 + malignant hepatocytes and COL1A1 + fibroblasts was associated with poorer survival, nominating SPP1- centered spatial proximity as a marker for patient stratification and a candidate therapeutic target in HBV-associated HCC.",
-   "journal": "iMeta",
-   "year": "2026",
-   "authors": [
-    "Li Shen",
-    "Rui Zhang",
-    "Mei Meng",
-    "Xianchao Zhou",
-    "Jian He"
-   ],
-   "doi": "10.1002/imt2.70202",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144070/"
-  },
-  {
-   "pmid": "43143810",
-   "title": "Khat ( Catha edulis )-Associated Drug-Induced Liver Injury With Early Bridging Fibrosis: A Case Report From South Africa.",
-   "abstract": "Khat ( Catha edulis ) should be considered a cause of drug-induced liver injury (DILI) in patients from East African backgrounds presenting with unexplained hepatocellular liver injury. Prolonged khat exposure may be associated with chronic active hepatitis and hepatic fibrosis. Liver biopsy may aid diagnosis and help distinguish khat-associated DILI from autoimmune hepatitis.",
-   "journal": "Clinical case reports",
-   "year": "2026",
-   "authors": [
-    "D L Moodley",
-    "C Burton",
-    "M S Gabriel",
-    "A A Abdelsalem",
-    "S Singh",
-    "A C van Wyk"
-   ],
-   "doi": "10.1002/ccr3.73747",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43143810/"
-  },
-  {
-   "pmid": "43143724",
-   "title": "Pevifoscorvir sodium (ALG-000184): advancing towards a novel therapeutic for chronic hepatitis B virus.",
-   "abstract": "",
-   "journal": "Translational gastroenterology and hepatology",
-   "year": "2026",
-   "authors": [
-    "Kyongmin Kim",
-    "Muhammad Azhar Sajjad"
-   ],
-   "doi": "10.21037/tgh-2026-0159",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43143724/"
-  },
-  {
-   "pmid": "43143722",
-   "title": "Narrative review on the clinical utility of direct bilirubin and bilirubin fractionation in cirrhosis and acute-on-chronic liver failure.",
-   "abstract": "The term \"liver function tests\" can obscure the distinction between hepatocellular injury and hepatic functional capacity. Total bilirubin (TB) combines fractions with different biological and analytical determinants. This review addresses two separate questions in cirrhosis and acute-on-chronic liver failure (ACLF): how bilirubin fractionation informs mechanistic interpretation, and whether direct bilirubin (DB) or DB-derived measures improve prognosis beyond TB and established severity scores. We reviewed human literature published from January 1, 2000 through June 8, 2026 using PubMed/MEDLINE, Embase, Web of Science, and the Cochrane Library, without a database language restriction. Targeted reference verification was performed on September 10, 2026. Absolute DB, the direct-to-TB ratio (DB/TB), and composite indices were synthesized separately, with a structured qualitative appraisal of the principal studies. Fractionation helps distinguish predominantly unconjugated from direct-reacting hyperbilirubinemia, but routine DB assays may include albumin-bound delta bilirubin and do not measure conjugated bilirubin exclusively. In the principal head-to-head general cirrhosis study, a single-center retrospective cohort of 983 hospitalized patients, DB showed slightly greater discrimination than TB for 6-month death or transplantation. External validation was absent. Studies of DB/TB, DB-to-albumin ratios (DBARs), and other composite models are not replications of that comparison. Associations in ACLF and cholestatic disease remain dependent on the population, definition, assay, and outcome; added calibration or clinical decision value has not been established. Selective fractionation is useful for interpreting unexplained hyperbilirubinemia or suspected cholestasis. Current evidence does not justify replacing TB in established prognostic scores or measuring DB with every hepatic panel. Prognostic adoption requires external validation against contemporary models, platform-specific analytical validation, and demonstration that a defined testing pathway improves decisions and outcomes.",
-   "journal": "Translational gastroenterology and hepatology",
-   "year": "2026",
-   "authors": [
-    "Danny Aboujamra",
-    "Rakahn Haddadin",
-    "Jackson Hoekstra",
-    "Victoria Diaz",
-    "Yasra Badi",
-    "Tajveer Sangha",
-    "Zahra Dossaji",
-    "Katerina Roma",
-    "Robert G Gish"
-   ],
-   "doi": "10.21037/tgh-2026-0153",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43143722/"
-  },
-  {
-   "pmid": "43144395",
-   "title": "Efficacy and Safety of Initial Transarterial Chemoembolization for Intermediate-to-Advanced Hepatocellular Carcinoma with Contained Hemorrhage: A Propensity Score-Adjusted Cohort Study.",
-   "abstract": "The clinical impact of contained hemorrhage in hepatocellular carcinoma (HCC)-intratumoral or subcapsular bleeding without peritoneal extravasation-in patients undergoing transarterial chemoembolization (TACE) remains poorly defined. This study evaluated the efficacy, safety, and survival outcomes of initial TACE in intermediate-to-advanced HCC with contained hemorrhage. Consecutive patients who received initial TACE, with or without systemic therapy, between June 2020 and August 2022 were retrospectively enrolled and categorized into contained hemorrhagic HCC (hHCC) and non-hemorrhagic HCC (nhHCC) groups. Propensity score matching (PSM) and inverse probability of treatment weighting (IPTW) balanced baseline covariates. Primary and secondary endpoints were progression-free survival (PFS) and overall survival (OS). Among 244 patients, 34&#xa0;had hHCC (16 intratumoral, 18 subcapsular) and 210&#xa0;had nhHCC. Across unadjusted, PSM-matched (32 pairs), and IPTW-adjusted cohorts, median PFS (8.6 vs 7.6 months, P = 0.749) and OS (19.3 vs 21.2 months, P = 0.477) did not differ significantly. Contained hemorrhage was not an independent predictor of PFS or OS on multivariable Cox regression. Objective response (67.6% vs 71.4%, P = 0.652) and curative downstaging rates (11.8% vs 13.3%, P = 0.802) were comparable. However, hHCC patients had higher rates of grade 3 pleural effusion/ascites (11.8% vs 2.9%, P = 0.015) and liver abscess (5.9% vs 0.5%, P = 0.008). Absence of systemic therapy independently predicted worse OS (adjusted HR = 1.529, P = 0.019). Contained hemorrhage does not independently compromise tumor response, downstaging, or survival after initial TACE, though subcapsular cases may carry elevated post-embolization complication risks.",
-   "journal": "Journal of hepatocellular carcinoma",
-   "year": "2026",
-   "authors": [
-    "Wei-Han Luo",
-    "Hui Li",
-    "Teng-Chao Zhou",
-    "Ting Zhu",
-    "Jun Luo",
-    "Jie Tan"
-   ],
-   "doi": "10.2147/JHC.S653782",
+   "doi": "10.2147/JIR.S647285",
    "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144395/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146220/"
   },
   {
-   "pmid": "43144393",
-   "title": "Complement-Mediated Hemolytic Uremic Syndrome in the Postpartum State: Diagnostic Challenges, Complement Inhibition Outcomes, and Lessons.",
-   "abstract": "Complement-mediated hemolytic uremic syndrome (cm-HUS) is a rare but potentially devastating cause of postpartum thrombotic microangiopathy (TMA). Its clinical overlap with preeclampsia/HELLP (hemolysis, elevated liver enzymes, low platelets) syndrome and other peripartum conditions frequently delays diagnosis, resulting in avoidable renal injury. The aim of this study was to describe the clinical presentations, diagnostic trajectories, genetic findings, treatment timing, and outcomes of three women with postpartum cm-HUS managed at a single tertiary center. All three patients presented during the postpartum period with the characteristic TMA triad of microangiopathic hemolytic anemia, thrombocytopenia, and AKI. Initial working diagnoses included pregnancy-related TMA due to preeclampsia/HELLP syndrome. Persistent or worsening hemolysis and renal failure beyond expected postpartum recovery timelines prompted reassessment. A disintegrin and metalloproteinase with a thrombospondin type 1 motif, member 13 (ADAMTS13) activity was detectable in all patients (range, 46-66.7%), effectively excluding thrombotic thrombocytopenic purpura. Complement inhibition therapy was initiated empirically in all cases. Hematologic improvement was observed within 24 to 96 h of treatment initiation. Two patients achieved complete renal recovery; one attained partial recovery with residual chronic kidney disease. Complement genetic testing revealed homozygous or heterozygous polymorphisms in CD46 and CFH classified as variants of uncertain significance. These cases illustrate the diagnostic challenge of distinguishing postpartum cm-HUS from other pregnancy-associated complications, such as preeclampsia and HELLP syndrome, and underscore the need for urgent evaluation for complement-mediated disease in patients with nonresolving or persistent TMA initially thought to be pregnancy related. Once thrombotic thrombocytopenic purpura is excluded, early initiation of terminal complement inhibition offers the best opportunity for hematologic remission and renal salvage.",
-   "journal": "Journal of hematology",
+   "pmid": "43146048",
+   "title": "The ADAR-Based RNA Editing System: From Molecular Mechanisms to Therapeutic Opportunities.",
+   "abstract": "Adenosine deaminases acting on RNA (ADARs) catalyze the conversion of adenosine to inosine within double-stranded RNA, reprogramming genetic information at the transcript level without altering the underlying genome. Through this reaction-together with catalytically independent functions in RNA binding and innate immune modulation-ADAR proteins shape neuronal excitability, immune self-tolerance, and tissue homeostasis, and their dysregulation contributes to disease in a strongly context-dependent manner. In this review, we synthesize the molecular architecture and catalytic mechanism of the ADAR system, the editing-dependent and editing-independent regulation it exerts on coding and noncoding RNAs, and the consequences of ADAR dysregulation in cancer and in nonmalignant disease, including immune and inflammatory disorders, neurological conditions, and host-virus interactions. We then examine therapeutic strategies that inhibit, degrade, recruit, or engineer ADAR proteins, and summarize the preclinical and clinical landscape, including ongoing trials registered on ClinicalTrials.gov. We also discuss the challenges that will determine clinical translation: isoform selectivity, the immune toxicity of systemic inhibition, delivery barriers, off-target effects, and the development of editing-based biomarkers. As the first ADAR-directed agents reach patients, the field is shifting from characterizing an RNA modification enzyme toward wielding a programmable therapeutic modality.",
+   "journal": "MedComm",
    "year": "2026",
    "authors": [
-    "Navneet Gupta",
-    "Hardik Jain",
-    "Aishwarya Malode",
-    "Rama Ganesh"
+    "Yi Tong",
+    "Zeyuan Qiang",
+    "Yong Zeng",
+    "Muhammad Azhar",
+    "Jiwei Huang",
+    "Haichuan Wang"
    ],
-   "doi": "10.14740/jh2229",
+   "doi": "10.1002/mco2.71188",
    "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43144393/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43146048/"
   },
   {
-   "pmid": "43143742",
-   "title": "A global analysis of epidemiological trends and behavioral risk factors in major gastrointestinal cancers from 1990 to 2021.",
-   "abstract": "Gastrointestinal (GI) cancers represent a third of global cancer mortality. However, their temporal trends and associations with behavioral risk factors are not comprehensively characterized across regions. We aimed to estimate the global and regional burden of GI cancers and their association with behavioral risk factors from 1990 to 2021. Using data from the Global Burden of Disease Study 2021 (GBD 2021), we analyzed esophageal cancer (EC), stomach cancer (SC), colorectal cancer (CRC), liver cancer (LC), and pancreatic cancer (PC) and 11 behavioral risk factors. From 1990 to 2021, the age-standardized incidence rate (ASIR) increased for CRC [estimated annual percentage change (EAPC): 0.15; 95% confidence interval (CI): 0.12-0.19] and PC (EAPC: 0.34; 95% CI: 0.31-0.36). Notably, CRC incidence among those aged 15-49 years increased significantly from 4.0 to 5.4 per 100,000. The ASIR for LC increased in America (EAPC: 1.89; 95% CI: 1.80-1.98) and Europe (EAPC: 1.09; 95% CI: 0.98-1.19). CRC accounted for 52.7% of behavior-related gastrointestinal cancer deaths (BRGDs) worldwide. Smoking was the leading factor for BRGDs, followed by high alcohol use and low whole-grain diets. Regarding dietary risks, the most notable change occurred in Asia, where the top two risks shifted from diet low in vegetables and diet high in sodium in 1990 to diet low in milk and diet low in whole grains by 2021. GI cancer burden demonstrates significant spatiotemporal heterogeneity. Addressing modifiable behavioral risk factors, particularly smoking cessation, reduced alcohol consumption, and dietary interventions, is crucial for controlling GI cancers.",
-   "journal": "Translational gastroenterology and hepatology",
+   "pmid": "43145790",
+   "title": "Association of LRRC15 + Cancer-Associated Fibroblasts With Immune Cells in Colorectal Cancer: Multiplex IHC and AI-Assisted Study.",
+   "abstract": "The role of leucine-rich repeat-containing 15 (LRRC15)-positive cancer-associated fibroblasts (CAFs) in the tumor immune microenvironment of colorectal cancer (CRC) remains unclear. We assessed LRRC15 expression in 72 CRC and 10 advanced adenoma (AA) cases using immunohistochemistry (IHC). An artificial intelligence (AI) model quantified LRRC15 + CAFs and tumor-infiltrating lymphocytes (TILs). We further evaluated the association between LRRC15 + CAFs and CD4 + , CD8 + , and CD163 + cells using multiplex IHC in a separate cohort of 100 patients selected from 834 stage II-IV CRC cases. LRRC15 expression increased from normal tissue to AA and CRC, particularly in the stromal area (mean stromal H-score: normal 0.078, AA 1.333, CRC 2.168; p&#x2009; + CAFs were positively associated with advanced tumor features, including pT category (r&#x2009;=&#x2009;0.508, p&#x2009; + CAF density was higher in microsatellite stable/microsatellite instability-low (MSS/MSI-L) than in microsatellite instability-high (MSI-H) tumors (32.6/mm 2 vs. 13.2/mm 2 , p&#x2009;=&#x2009;0.01 in the glandular area; 436.7/mm 2 vs. 200.7/mm 2 , p&#x2009;=&#x2009;0.05 in the stromal area). Stromal LRRC15 expression was inversely correlated with CD163 + (r&#x2009;=&#x2009;-0.582), CD8 + (r&#x2009;=&#x2009;-0.268), and CD4 + cells (r&#x2009;=&#x2009;-0.481) in the overall cohort (all p&#x2009; + and CD8 + cells were observed in MSS/MSI-L but not MSI-H tumors, whereas that with CD163 + cells was observed in both. LRRC15 + CAFs are associated with reduced immune cell infiltration in CRC. LRRC15 may serve as a stromal marker reflecting an immune-excluded tumor microenvironment.",
+   "journal": "Journal of gastroenterology and hepatology",
    "year": "2026",
    "authors": [
-    "Xiaoya Wang",
-    "Xuecheng Fang",
-    "Tiantian Du",
-    "Chuanhao Zhao",
-    "Yusha Zhao",
-    "Wenrui Wang",
-    "Jiaqi Xing",
-    "Rui Wang",
-    "Yifan Wang",
-    "Haoyun Tang",
-    "Xu Qiao",
-    "Zhen Li"
+    "Young Joo Yang",
+    "Deok-Beom Jung",
+    "Jongwon Lee",
+    "Ming Fan",
+    "Sungyong Jang",
+    "Daehong Lee",
+    "Yeon-Mi Ryu",
+    "Yong Sik Yoon",
+    "Chan Wook Kim",
+    "Jong Lyul Lee",
+    "Sang Yeob Kim",
+    "Seung-Mo Hong",
+    "Jihyun Chun",
+    "Seung Wook Hong",
+    "Sung Wook Hwang",
+    "Sang Hyoung Park",
+    "Dong-Hoon Yang",
+    "Byong Duk Ye",
+    "Jeong-Sik Byeon",
+    "Hyung Il Kim",
+    "Gyeong-Chae Bae",
+    "Suk-Kyun Yang",
+    "Jeong Eun Kim",
+    "Seung-Jae Myung"
    ],
-   "doi": "10.21037/tgh-2026-0149",
+   "doi": "10.1111/jgh.70900",
    "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43143742/"
-  },
-  {
-   "pmid": "43143718",
-   "title": "Breast and gynecologic cancer risk in women with metabolic dysfunction-associated steatotic liver disease with versus without cirrhosis: a retrospective TriNetX cohort study.",
-   "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is associated with extrahepatic malignancy, but whether progression to cirrhosis is associated with additional breast or gynecologic cancer risk remains uncertain. We evaluated breast, endometrial, and cervical cancer incidence in women with MASLD with and without cirrhosis. We conducted a retrospective cohort study using the TriNetX United States Collaborative Network. Women aged 40-80 years with MASLD (diagnosis code K76.0) were classified as having MASLD-related cirrhosis when K74.60 or K74.69 occurred on or after MASLD; the cohort-specific index date was the date on which the selected index criteria were first met. Patients with competing liver disease etiologies or liver transplantation were excluded. Each cancer analysis excluded patients with a recorded history of that malignancy before the outcome window. Outcomes from 1 day through 5 years after index were incident breast (C50), endometrial (C54.1), and cervical (C53) cancer. One-to-one propensity score matching included age, race/ethnicity, hypertension, diabetes mellitus, dyslipidemia, obesity, documented nicotine dependence/smoking, hormone replacement therapy, polycystic ovarian syndrome, and prior breast cancer screening. Kaplan-Meier analysis was the primary time-to-event analysis, with multivariable Cox regression performed for breast cancer. Before matching, 38,792 women with MASLD-related cirrhosis and 720,243 with MASLD without cirrhosis met eligibility criteria. The cirrhosis cohort was older and had higher prevalences of diabetes mellitus, hypertension, and obesity. After matching, 36,869 patients remained per group, with all standardized mean differences &#x2264;0.02. Median observed follow-up was 742 versus 1,143 days. Breast cancer occurred in 476 versus 589 patients [hazard ratio (HR) 0.963, 95% confidence interval (CI) 0.854-1.087], endometrial cancer in 159 versus 213 (HR 0.879, 95% CI: 0.716-1.080), and cervical cancer in 77 versus 77 (HR 1.169, 95% CI: 0.852-1.604). Adjusted Cox analysis for breast cancer yielded an HR of 0.95 (95% CI: 0.91-0.99). In this retrospective coded electronic health record cohort, MASLD-related cirrhosis was not associated with a statistically significant increase in breast, endometrial, or cervical cancer incidence in the primary time-to-event analyses. These findings do not establish equivalence or exclude smaller associations. Differential follow-up, competing mortality, incomplete screening capture, outcome misclassification, and residual confounding should be considered when interpreting the results.",
-   "journal": "Translational gastroenterology and hepatology",
-   "year": "2026",
-   "authors": [
-    "Taha Shakarchi",
-    "Ban Al-Abayechi",
-    "Zahra Shakarchi",
-    "Katherine Thompson Brunner",
-    "Corrine Zarwan",
-    "Ahmed Al-Khazraji"
-   ],
-   "doi": "10.21037/tgh-2026-0114",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43143718/"
-  },
-  {
-   "pmid": "43143676",
-   "title": "The rising burden of liver cancer due to non-alcoholic steatohepatitis in an ageing population: an analysis from the Global Burden of Disease study.",
-   "abstract": "The global burden of liver cancer due to non-alcoholic steatohepatitis (NASH) is increasing, particularly among older adults&#x2265;60 years; however, global data specifically targeting this age group remains limited. Therefore, this study aimed to evaluate the global, regional, and national incidence, mortality, temporal trends, and socioeconomic inequalities of liver cancer due to NASH among adults aged 60 years or older from 1990 to 2021. We used data from the Global Burden of Disease (GBD) 2021 study to assess the incidence and mortality of NASH-related liver cancer (NALC) in individuals aged&#x2265;60 years from 1990 to 2021. Trends were evaluated using age-standardised rates and average annual percent changes. Health inequality was evaluated using the slope index of inequality (SII) and the concentration index (CIX). From 1990 to 2021, the global age-standardised incidence and mortality rates of NALC in older adults increased steadily, particularly in high sociodemographic index (SDI) regions. The burden was most concentrated in the 65-69-year age group. Although age-standardised incidence and mortality rates declined in low SDI regions, overall rates remained highest in these areas. SII and CIX results showed a reduction in absolute inequality but a persistent concentration of disease burden in high SDI countries. High fasting plasma glucose and smoking were identified as the key risk factors for NALC. The burden of NALC among older adults is rising, with significant regional and age disparities. Targeted strategies for screening and controlling risk factors, and equitable healthcare access are essential to mitigate this growing burden.",
-   "journal": "Translational gastroenterology and hepatology",
-   "year": "2026",
-   "authors": [
-    "Xue-Qi Yang",
-    "Xin-Jing Yang",
-    "Yuan-Yuan Zhang",
-    "Bai-Yun Wu",
-    "Jing Zuo",
-    "Yu-Chen Fan"
-   ],
-   "doi": "10.21037/tgh-2026-0144",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43143676/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43145790/"
   }
  ],
- "lastUpdated": "2026-12-07T03:15:44.419052+00:00",
+ "lastUpdated": "2026-12-07T12:23:21.168622+00:00",
  "fields": [
   "cardiology",
   "immunotherapy",

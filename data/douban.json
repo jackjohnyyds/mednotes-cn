@@ -83,7 +83,7 @@
   {
    "name": "教汉语",
    "type": "书籍",
-   "rating": "8.9",
+   "rating": "9",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/38574468/",
    "source": "https://book.douban.com/subject/38574468/"
@@ -129,5 +129,5 @@
    "source": "https://book.douban.com/subject/38561909/"
   }
  ],
- "lastUpdated": "2026-12-07T03:15:38.264232+00:00"
+ "lastUpdated": "2026-12-07T12:23:20.182046+00:00"
 }

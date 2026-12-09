@@ -83,51 +83,51 @@
   {
    "name": "北风吹响羊骨头",
    "type": "书籍",
-   "rating": "9.2",
+   "rating": "9.1",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/38676228/",
    "source": "https://book.douban.com/subject/38676228/"
   },
   {
-   "name": "语言为镜",
-   "type": "书籍",
-   "rating": "9.3",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38672038/",
-   "source": "https://book.douban.com/subject/38672038/"
-  },
-  {
-   "name": "With One Voice",
+   "name": "十种卡夫卡",
    "type": "书籍",
    "rating": "",
-   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38423673/",
-   "source": "https://book.douban.com/subject/38423673/"
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38910525/",
+   "source": "https://book.douban.com/subject/38910525/"
   },
   {
-   "name": "流动的世界",
+   "name": "世上的那些美好",
    "type": "书籍",
    "rating": "",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38586432/",
-   "source": "https://book.douban.com/subject/38586432/"
+   "doubanLink": "https://book.douban.com/subject/38213821/",
+   "source": "https://book.douban.com/subject/38213821/"
   },
   {
-   "name": "森林人",
-   "type": "书籍",
-   "rating": "7.8",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39004005/",
-   "source": "https://book.douban.com/subject/39004005/"
-  },
-  {
-   "name": "激进正统派",
+   "name": "捍卫历史",
    "type": "书籍",
    "rating": "",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38571724/",
-   "source": "https://book.douban.com/subject/38571724/"
+   "doubanLink": "https://book.douban.com/subject/37869097/",
+   "source": "https://book.douban.com/subject/37869097/"
+  },
+  {
+   "name": "恒河花海",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38557288/",
+   "source": "https://book.douban.com/subject/38557288/"
+  },
+  {
+   "name": "霍杜巴尔",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38992551/",
+   "source": "https://book.douban.com/subject/38992551/"
   }
  ],
- "lastUpdated": "2026-12-09T03:22:21.150277+00:00"
+ "lastUpdated": "2026-12-09T15:44:07.514674+00:00"
 }

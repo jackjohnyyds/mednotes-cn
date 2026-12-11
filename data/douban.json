@@ -9,6 +9,14 @@
    "source": "https://movie.douban.com/subject/38643086/"
   },
   {
+   "name": "附带伤亡",
+   "type": "电影",
+   "rating": "8.4",
+   "comment": "影片通过内部人士的匿名证词，展示以军AI作战体系如何预先计算平民伤亡，并将生命视作可承受的“附带伤害”。杀戮被简化为屏幕…",
+   "doubanLink": "https://movie.douban.com/subject/38617828/",
+   "source": "https://movie.douban.com/subject/38617828/"
+  },
+  {
    "name": "峡湾",
    "type": "电影",
    "rating": "8.0",
@@ -17,28 +25,28 @@
    "source": "https://movie.douban.com/subject/37168181/"
   },
   {
+   "name": "古宅老友记：巴顿庄园鬼上身",
+   "type": "电影",
+   "rating": "8.7",
+   "comment": "巴顿庄园的一众鬼魂本和人类主人过着平静的闹鬼日常，一场意外的附身事件彻底打破平静，鬼魂们陷入身份错乱的窘境，还引来了外界…",
+   "doubanLink": "https://movie.douban.com/subject/37199698/",
+   "source": "https://movie.douban.com/subject/37199698/"
+  },
+  {
+   "name": "泥面人",
+   "type": "电影",
+   "rating": "7.6",
+   "comment": "随着科学野心剥夺了他的身份与人性，好莱坞新星马特·哈根逐渐沦为一个充满复仇之念的恐怖怪物。</p><p><img src…",
+   "doubanLink": "https://movie.douban.com/subject/37154591/",
+   "source": "https://movie.douban.com/subject/37154591/"
+  },
+  {
    "name": "故土",
    "type": "电影",
    "rating": "7.6",
    "comment": "1949年夏天，正值冷战高峰期，父女俩驾驶着一辆黑色别克车，从美国控制的法兰克福出发，穿越满目疮痍的德国，前往苏联控制的…",
    "doubanLink": "https://movie.douban.com/subject/37487816/",
    "source": "https://movie.douban.com/subject/37487816/"
-  },
-  {
-   "name": "童话继姐妹",
-   "type": "电影",
-   "rating": "7.7",
-   "comment": "因被指责在皇家舞会上制造了魔法恶作剧，继姐莉莉丝将亲姐姐变成了青蛙。她必须与灰姑娘和一只巨魔联手，拯救王国，并证明反派也…",
-   "doubanLink": "https://movie.douban.com/subject/37383586/",
-   "source": "https://movie.douban.com/subject/37383586/"
-  },
-  {
-   "name": "多萝西",
-   "type": "电影",
-   "rating": "8.0",
-   "comment": "在一个由种姓制度、暴力和有毒的男性气概所塑造的世界里，两位好友在泰米尔纳德邦的乡村中形影不离地长大，多萝西的到来彻底改变…",
-   "doubanLink": "https://movie.douban.com/subject/38586131/",
-   "source": "https://movie.douban.com/subject/38586131/"
   },
   {
    "name": "编个丈夫",
@@ -57,77 +65,69 @@
    "source": "https://movie.douban.com/subject/37305697/"
   },
   {
-   "name": "马斯克",
-   "type": "电影",
-   "rating": "7.0",
-   "comment": "梳理埃隆·马斯克数十年的人生轨迹，从早年创业碰壁到打造特斯拉、SpaceX 两大商业帝国，再到收购推特引发的行业震荡。<…",
-   "doubanLink": "https://movie.douban.com/subject/36404279/",
-   "source": "https://movie.douban.com/subject/36404279/"
-  },
-  {
-   "name": "请勿打扰",
+   "name": "地图谜案",
    "type": "书籍",
-   "rating": "7.9",
+   "rating": "7.8",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38615559/",
-   "source": "https://book.douban.com/subject/38615559/"
+   "doubanLink": "https://book.douban.com/subject/38532617/",
+   "source": "https://book.douban.com/subject/38532617/"
   },
   {
-   "name": "身体与命运",
+   "name": "严密监视的列车",
    "type": "书籍",
-   "rating": "8.5",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38991222/",
-   "source": "https://book.douban.com/subject/38991222/"
-  },
-  {
-   "name": "完美的碎片",
-   "type": "书籍",
-   "rating": "8.5",
+   "rating": "8.2",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38597178/",
-   "source": "https://book.douban.com/subject/38597178/"
+   "doubanLink": "https://book.douban.com/subject/38608108/",
+   "source": "https://book.douban.com/subject/38608108/"
   },
   {
-   "name": "暗涌",
+   "name": "必须保卫现实",
    "type": "书籍",
-   "rating": "9.6",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39011887/",
-   "source": "https://book.douban.com/subject/39011887/"
-  },
-  {
-   "name": "余下的，便是我的余生",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38591488/",
-   "source": "https://book.douban.com/subject/38591488/"
-  },
-  {
-   "name": "看不见的伤痕",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38361645/",
-   "source": "https://book.douban.com/subject/38361645/"
-  },
-  {
-   "name": "马格利特的思想实验室",
-   "type": "书籍",
-   "rating": "9.8",
+   "rating": "8.2",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38993261/",
-   "source": "https://book.douban.com/subject/38993261/"
+   "doubanLink": "https://book.douban.com/subject/38676227/",
+   "source": "https://book.douban.com/subject/38676227/"
   },
   {
-   "name": "我的树荫",
+   "name": "日瓦戈医生",
+   "type": "书籍",
+   "rating": "9",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38414854/",
+   "source": "https://book.douban.com/subject/38414854/"
+  },
+  {
+   "name": "与古为新录",
    "type": "书籍",
    "rating": "",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38535437/",
-   "source": "https://book.douban.com/subject/38535437/"
+   "doubanLink": "https://book.douban.com/subject/39018226/",
+   "source": "https://book.douban.com/subject/39018226/"
+  },
+  {
+   "name": "世界诞生之日",
+   "type": "书籍",
+   "rating": "9.2",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38552193/",
+   "source": "https://book.douban.com/subject/38552193/"
+  },
+  {
+   "name": "离地生根",
+   "type": "书籍",
+   "rating": "8.9",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38408074/",
+   "source": "https://book.douban.com/subject/38408074/"
+  },
+  {
+   "name": "蘑菇梦谭",
+   "type": "书籍",
+   "rating": "9.4",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38552212/",
+   "source": "https://book.douban.com/subject/38552212/"
   }
  ],
- "lastUpdated": "2026-12-11T03:15:45.314647+00:00"
+ "lastUpdated": "2026-12-11T18:52:20.843107+00:00"
 }

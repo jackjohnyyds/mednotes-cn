@@ -3,7 +3,7 @@
   {
    "name": "一切如你所见",
    "type": "电影",
-   "rating": "8.5",
+   "rating": "8.4",
    "comment": "距离入狱服刑还有34天，血液检测公司Theranos创始人伊丽莎白·霍姆斯邀请摄制组走进自己的生活，允许他们记录她的一举…",
    "doubanLink": "https://movie.douban.com/subject/38643086/",
    "source": "https://movie.douban.com/subject/38643086/"
@@ -65,6 +65,54 @@
    "source": "https://movie.douban.com/subject/37305697/"
   },
   {
+   "name": "带孔F的初恋祭",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38593545/",
+   "source": "https://book.douban.com/subject/38593545/"
+  },
+  {
+   "name": "自由交流",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38589755/",
+   "source": "https://book.douban.com/subject/38589755/"
+  },
+  {
+   "name": "爱的话语是想象界的话语",
+   "type": "书籍",
+   "rating": "9.8",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38674765/",
+   "source": "https://book.douban.com/subject/38674765/"
+  },
+  {
+   "name": "向上的流动",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38941278/",
+   "source": "https://book.douban.com/subject/38941278/"
+  },
+  {
+   "name": "一生一敦煌",
+   "type": "书籍",
+   "rating": "9.4",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38938095/",
+   "source": "https://book.douban.com/subject/38938095/"
+  },
+  {
+   "name": "过平原",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39011892/",
+   "source": "https://book.douban.com/subject/39011892/"
+  },
+  {
    "name": "地图谜案",
    "type": "书籍",
    "rating": "7.8",
@@ -73,61 +121,13 @@
    "source": "https://book.douban.com/subject/38532617/"
   },
   {
-   "name": "严密监视的列车",
-   "type": "书籍",
-   "rating": "8.2",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38608108/",
-   "source": "https://book.douban.com/subject/38608108/"
-  },
-  {
-   "name": "必须保卫现实",
-   "type": "书籍",
-   "rating": "8.2",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38676227/",
-   "source": "https://book.douban.com/subject/38676227/"
-  },
-  {
-   "name": "日瓦戈医生",
-   "type": "书籍",
-   "rating": "9",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38414854/",
-   "source": "https://book.douban.com/subject/38414854/"
-  },
-  {
-   "name": "与古为新录",
+   "name": "发现与推理",
    "type": "书籍",
    "rating": "",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39018226/",
-   "source": "https://book.douban.com/subject/39018226/"
-  },
-  {
-   "name": "世界诞生之日",
-   "type": "书籍",
-   "rating": "9.2",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38552193/",
-   "source": "https://book.douban.com/subject/38552193/"
-  },
-  {
-   "name": "离地生根",
-   "type": "书籍",
-   "rating": "8.9",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38408074/",
-   "source": "https://book.douban.com/subject/38408074/"
-  },
-  {
-   "name": "蘑菇梦谭",
-   "type": "书籍",
-   "rating": "9.4",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38552212/",
-   "source": "https://book.douban.com/subject/38552212/"
+   "doubanLink": "https://book.douban.com/subject/38615290/",
+   "source": "https://book.douban.com/subject/38615290/"
   }
  ],
- "lastUpdated": "2026-12-12T03:15:58.173291+00:00"
+ "lastUpdated": "2026-12-12T17:31:46.549555+00:00"
 }

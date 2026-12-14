@@ -65,20 +65,12 @@
    "source": "https://movie.douban.com/subject/37305697/"
   },
   {
-   "name": "语言为镜",
+   "name": "中等偏上的脸",
    "type": "书籍",
-   "rating": "9.1",
+   "rating": "7.7",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38672038/",
-   "source": "https://book.douban.com/subject/38672038/"
-  },
-  {
-   "name": "父权制的起源",
-   "type": "书籍",
-   "rating": "8.3",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39003126/",
-   "source": "https://book.douban.com/subject/39003126/"
+   "doubanLink": "https://book.douban.com/subject/38936012/",
+   "source": "https://book.douban.com/subject/38936012/"
   },
   {
    "name": "中国县级党政体制研究",
@@ -89,45 +81,53 @@
    "source": "https://book.douban.com/subject/39011559/"
   },
   {
-   "name": "在河畔",
-   "type": "书籍",
-   "rating": "8.9",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38561740/",
-   "source": "https://book.douban.com/subject/38561740/"
-  },
-  {
-   "name": "现实的社会建构",
+   "name": "一个“做题家”的出走",
    "type": "书籍",
    "rating": "",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38381126/",
-   "source": "https://book.douban.com/subject/38381126/"
+   "doubanLink": "https://book.douban.com/subject/39074772/",
+   "source": "https://book.douban.com/subject/39074772/"
   },
   {
-   "name": "北风吹响羊骨头",
+   "name": "注定徒劳的工作",
    "type": "书籍",
-   "rating": "9",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38676228/",
-   "source": "https://book.douban.com/subject/38676228/"
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38641078/",
+   "source": "https://book.douban.com/subject/38641078/"
   },
   {
-   "name": "同意制度",
+   "name": "《论语》的形成",
    "type": "书籍",
-   "rating": "7.6",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38672359/",
-   "source": "https://book.douban.com/subject/38672359/"
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39006245/",
+   "source": "https://book.douban.com/subject/39006245/"
   },
   {
-   "name": "我偏爱生活的例外",
+   "name": "月相书",
    "type": "书籍",
-   "rating": "8.6",
+   "rating": "7.7",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38686393/",
-   "source": "https://book.douban.com/subject/38686393/"
+   "doubanLink": "https://book.douban.com/subject/38923692/",
+   "source": "https://book.douban.com/subject/38923692/"
+  },
+  {
+   "name": "余下的，便是我的余生",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38591488/",
+   "source": "https://book.douban.com/subject/38591488/"
+  },
+  {
+   "name": "被污染的食物",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38605155/",
+   "source": "https://book.douban.com/subject/38605155/"
   }
  ],
- "lastUpdated": "2026-12-13T16:52:02.638567+00:00"
+ "lastUpdated": "2026-12-14T18:12:43.736883+00:00"
 }

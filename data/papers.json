@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "pmid": "43181047",
+   "title": "Prognostic Significance of Left Ventricular Global Longitudinal Strain According to Left Ventricular Ejection Fraction Phenotype in Septic Patients: A Prospective Observational Cohort Study.",
+   "abstract": "BackgroundIn sepsis, left ventricular ejection fraction (LVEF) is load dependent, and preserved or hyperdynamic LVEF may not exclude myocardial dysfunction. We prospectively evaluated the association of left ventricular global longitudinal strain (GLS) with 28-day and 90-day mortality and explored whether this association differed across LVEF phenotypes.MethodsThis prospective, single-center cohort included 125 adults meeting Sepsis-3 criteria and without recognized pre-existing cardiac disease. Transthoracic and speckle-tracking echocardiography were performed within 24&#x2005;h of intensive care unit admission. The primary and secondary endpoints were 28-day and 90-day all-cause mortality, respectively. Cox regression evaluated mortality associations and continuous GLS-by-LVEF phenotype interactions, and the AUROC assessed discrimination.ResultsThe mean age was 62.7 years, and the 28-day and 90-day mortality rates were 24.8% (31/125) and 31.2% (39/125), respectively. Non-survivors showed less negative GLS values than survivors (-17.2% versus -19.3%, p &#x2009;=&#x2009;0.045). However, GLS was not independently associated with mortality in the overall cohort after adjustment for clinical variables. Patients were categorized as having depressed, intermediate, or hyperdynamic LVEF. Formal interaction testing indicated that the association between continuous GLS and mortality differed across LVEF phenotypes for both 28-day mortality (adjusted interaction p &#x2009;=&#x2009;0.023) and 90-day mortality (adjusted interaction p &#x2009;=&#x2009;0.021). In adjusted interaction models, each 1-percentage-point increase in GLS (a less negative value) was associated with higher 28-day mortality (HR, 1.51; 95% CI, 1.08-2.12) and 90-day mortality (HR, 1.42; 95% CI, 1.11-1.82) in the hyperdynamic group. GLS also showed good discrimination in this group (AUROC, 0.865 and 0.851, respectively).ConclusionsGLS was not independently associated with mortality in the overall cohort. Its association with mortality varied across LVEF phenotypes and was strongest in the hyperdynamic subgroup. Given the post hoc design and limited number of events, these findings remain hypothesis-generating and require external validation.",
+   "journal": "Journal of intensive care medicine",
+   "year": "2026",
+   "authors": [
+    "Jin Zhang",
+    "Tian Xie",
+    "Ni Wang",
+    "Fan Sun",
+    "Fengmei Guo",
+    "Jing Zhu"
+   ],
+   "doi": "10.1177/08850666261516429",
+   "field": "cardiology",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43181047/"
+  },
+  {
+   "pmid": "43181044",
+   "title": "Norwood Timing in Neonates with Hypoplastic Left Heart Syndrome: Impact on In-Hospital Outcomes.",
+   "abstract": "BackgroundThe optimal timing of the Norwood procedure in neonates with hypoplastic left heart syndrome (HLHS) remains uncertain.MethodsWe analyzed the Pediatric Health Information System (PHIS) database (2016-2025) for term neonates who survived to undergo the Norwood procedure within 30 days of age. Patients were stratified by operative age (0-2, 3-6, 7-14, and 15-30 days). Mixed-effects logistic regression and restricted cubic splines assessed associations between operative age and outcomes. Hybrid palliation was examined separately.ResultsOf 2718 neonates, 53.7% (1459/2718) underwent surgery at 3-6 days. Overall in-hospital mortality was 10% (272/2718), with no difference across groups. On multivariable analysis, age was not associated with mortality or composite adverse outcome (death, transplant, postoperative extracorporeal membrane oxygenation [ECMO], cardiac arrest). Spline analysis demonstrated a U-shaped mortality trend with the nadir at 3-6 days (nonlinear P &#x2009;=&#x2009;0.25). In low birth weight (BW) neonates (n&#x2009;=&#x2009;177), a J-shaped relationship was observed with lowest risk at 5-7 days and a steep increase beyond 10 days (nonlinear P &#x2009;=&#x2009;0.054). Mortality predictors included preoperative ECMO, balloon atrial septostomy, low BW, and genetic syndrome. Surgery beyond 15 days was associated with higher sepsis, tracheostomy rates, and cost. Hybrid palliation increased from 12.7% in 2016 to 23.5% in 2025. Hybrid patients had greater baseline complexity and mortality.ConclusionNorwood timing was not associated with mortality. Spline analysis may suggest a favorable window at 3-6 days. In low BW neonates, delaying surgery beyond 10 days did not improve outcomes. Patient-specific factors were the primary determinants of outcome.",
+   "journal": "World journal for pediatric & congenital heart surgery",
+   "year": "2026",
+   "authors": [
+    "Mohamed F Elsisy",
+    "Fred Z Lam",
+    "Elizabeth H Stephens",
+    "Joseph R Starnes",
+    "David A Parra"
+   ],
+   "doi": "10.1177/21501351261507037",
+   "field": "cardiology",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43181044/"
+  },
+  {
    "pmid": "43180945",
    "title": "Anticoagulation and atrial fibrillation surveillance after successful cavotricuspid isthmus ablation: from empirical practice to risk-adapted management.",
    "abstract": "Cavotricuspid isthmus (CTI) ablation abolishes typical atrial flutter in more than 90% of patients, but whether it also eliminates the associated thromboembolic risk is unknown. No randomized trial has tested an anticoagulation strategy after successful ablation, and practice ranges from routine discontinuation to indefinite treatment in otherwise similar patients. Based on a structured PubMed search (inception to September 2026, updated with targeted searches in November 2026) and reference-list screening, this narrative review examines thromboembolic risk in typical flutter, stroke and anticoagulation after ablation, the incidence of atrial fibrillation (AF) according to monitoring intensity, bleeding risk, and randomized evidence from adjacent populations. Reported AF incidence after ablation (about 12% to 85%) reflects monitoring intensity, populations, follow-up and AF definitions. Uncertainty is sustained by three conflations: AF probability versus stroke risk should AF occur; undetected versus absent AF; and elimination of the arrhythmia versus its substrate. We propose a hypothesis-generating, four-dimensional assessment, to be combined with bleeding risk and patient preferences, and identify the central open question: whether monitoring-guided withdrawal of anticoagulation is as safe as continued anticoagulation.",
@@ -66,39 +101,38 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43180859/"
   },
   {
-   "pmid": "43180848",
-   "title": "Pulsed Field Ablation-Associated Complications in Atrial Fibrillation: Mechanisms, Risks, and Management-A Narrative Review.",
-   "abstract": "Pulsed field ablation (PFA) is an emerging nonthermal modality for atrial fibrillation (AF) catheter ablation, featuring tissue selectivity and lower risk of severe collateral damage relative to conventional thermal ablation. However, its nonthermal mechanism is associated with a distinct profile of procedure-related adverse events, and significant uncertainties persist regarding their population incidence, underlying pathophysiologic pathways, modifiable risk determinants, and long-term clinical consequences. Existing safety evidence is dispersed across preclinical experiments, prospective cohorts, and large-scale registries, and a focused synthesis is needed to guide clinical practice. This narrative review integrates clinical and preclinical evidence on five major PFA-associated complications - intravascular hemolysis and acute kidney injury, coronary artery spasm, conduction system disturbances and vagal reflexes, phrenic nerve injury, and asymptomatic cerebral microembolism - summarizing their proposed pathogenesis, reported incidence, putative risk factors, preventive strategies, and prognostic implications. Available evidence indicates that most PFA-associated adverse events are transient and self-limited, with permanent sequelae being rare in published cohorts. Established modifiable risk factors include extensive ablation beyond pulmonary vein isolation, high total pulse delivery, and suboptimal catheter-tissue contact, whereas several pathophysiologic mechanisms and subgroup risk profiles remain proposed and incompletely validated. Clinically, careful anatomical targeting, optimized tissue apposition, and protocolized periprocedural supportive care form the current evidence-based framework for risk mitigation. Further well-powered randomized controlled trials and long-term follow-up cohorts are warranted to refine risk stratification, validate preventive strategies, and characterize long-term outcomes, particularly in vulnerable patient populations.",
-   "journal": "Therapeutics and clinical risk management",
+   "pmid": "43181051",
+   "title": "Antimicrobial stewardship in oncology patients: Current practices, challenges, and future directions.",
+   "abstract": "ObjectiveInfection is a major cause of morbidity and mortality in cancer patients. Increased use of broad-spectrum antimicrobials has made antimicrobial stewardship (AMS) increasingly important in oncology. This review aims to summarize the current evidence on AMS in oncology, including the drivers of antimicrobial use, outcomes of stewardship interventions, barriers to its implementation, and future strategies.Data SourcesPubMed/MEDLINE and Google Scholar were searched for English-language articles published up to August 2026 using combinations of the terms antimicrobial stewardship, oncology, cancer, febrile neutropenia, antifungal stewardship, antimicrobial resistance and hematopoietic stem cell transplantation. Randomized trials, observational studies, systematic reviews and meta-analyses were included, together with current guidelines from Infectious Diseases Society of America (IDSA), American Society of Clinical Oncology (ASCO), European Society for Medical Oncology (ESMO), European Conference on Infections in Leukemia (ECIL) and the Infectious Diseases Working Party of the German Society of Hematology and Medical Oncology.Data SummaryCancer patients are vulnerable to infection because of their disease-related immunosuppression and the effects of chemotherapy, radiotherapy, hematopoietic stem cell transplantation and immunotherapy. In addition, frequent use of broad-spectrum antimicrobials increases the risk of resistance, toxicity, microbiome disruption and Clostridioides difficile infection. Febrile neutropenia is the principal driver of antimicrobial use. Prompt use of empirical therapy followed by reassessment and timely de-escalation is central to stewardship. Well-implemented interventions reduce antimicrobial consumption, carbapenem exposure, antifungal overuse and treatment costs without adversely affecting mortality or other clinical outcomes. Rapid diagnostics, oncology-specific antibiograms, biomarker-guided therapy and antifungal stewardship are improving prescribing precision in high-risk patients. However, some barriers limit implementation. They include prolonged neutropenia, low microbiological yield, multidrug-resistant organism colonization and drug-drug interactions with anticancer therapy.ConclusionsAMS is safe and effective in oncology settings. Extending the stewardship to outpatient settings, integrating with infection prevention, and adopting precision dosing, artificial intelligence-supported decision systems may further optimize antimicrobial use in cancer care.",
+   "journal": "Journal of oncology pharmacy practice : official publication of the International Society of Oncology Pharmacy Practitioners",
    "year": "2026",
    "authors": [
-    "Yezhou Qian",
-    "Hao Zhang",
-    "Qi Yao"
+    "Ankita Gupta",
+    "Parul Chopra"
    ],
-   "doi": "10.2147/TCRM.S646461",
-   "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43180848/"
+   "doi": "10.1177/10781552261515067",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43181051/"
   },
   {
-   "pmid": "43180818",
-   "title": "Peripheral Hematologic Responses Following Rotational Atherectomy and Intravascular Lithotripsy in Patients Undergoing Percutaneous Coronary Intervention for Calcified Coronary Lesions: A Prospective Randomized Study.",
-   "abstract": "Rotational atherectomy and intravascular lithotripsy are the two principal plaque-modification strategies to facilitate optimal stent expansion. Although both techniques result in similar procedural success, their systemic hematologic effects have not been comparatively investigated. We aim to compare the peripheral hematologic responses following rotational atherectomy and intravascular lithotripsy in patients undergoing percutaneous coronary intervention for severely calcified coronary lesions. In this prospective open randomized study, 60 patients with calcified de novo coronary lesions were randomly assigned to treatment with rotational atherectomy (n = 30) or intravascular lithotripsy (n = 30). Peripheral venous blood samples were obtained 6-12&#xa0;hours after percutaneous coronary intervention and analyzed using Wright-Giemsa staining. Additionally, conventional hematologic parameters, morphologic assessment including erythrocyte fragmentation (schistocytes), neutrophil morphology, platelet morphology, leukocyte abnormalities were compared between groups. Giant platelets characterized by marked enlargement relative to surrounding platelets together with abundant coarse cytoplasmic granulation was defined as rota cell. The mean age of the total 60 patients was 67.6&#xb1;7.3 years. 23.3% of the patients had diabetes mellitus. Hypersegmented neutrophils were significantly more frequent following rotational atherectomy than intravascular lithotripsy (60.0% vs 30.0%; P=0.037). Rota cell, giant platelet morphology, was identified more frequently in the rotational atherectomy group (66.7% vs 26.7%; P=0.004). Post-procedural white blood cell count, platelet count, and mean platelet volume were significantly higher following RA. Compared with intravascular lithotripsy, rotational atherectomy was associated with significantly higher peripheral hematologic alterations characterized by erythrocyte fragmentation, neutrophil morphological changes, and findings consistent with enhanced platelet activation. The identification of the Rota cell represents a novel morphologic observation following rotational plaque modification.",
-   "journal": "International journal of general medicine",
+   "pmid": "43180989",
+   "title": "Revisiting pericytes: from isolation and characterization to their multidimensional roles in the diseased vascular microenvironment.",
+   "abstract": "Pericytes are mural cells closely associated with the microvasculature and play important roles in endothelial regulation, vascular stability, barrier function, angiogenesis, and tissue remodeling. Increasing evidence further suggests that pericytes actively participate in the remodeling of disease-associated vascular microenvironments. However, interpretation of pericyte biology remains complicated by the lack of standardized isolation and culture methods, the absence of a single pericyte-specific marker, and substantial heterogeneity across tissues, vascular segments, developmental stages, and pathological conditions. In this review, based on our research field and understanding, we critically summarize pericyte research from three interconnected perspectives: methodology, biology, and disease mechanisms. We first compare five commonly used approaches for pericyte isolation and enrichment, including enzymatic digestion followed by selective culture, microvessel explant culture, magnetic-activated cell sorting, multiparameter fluorescence-activated cell sorting, and reporter- or lineage-tracing-assisted isolation, with particular attention to their procedures, applicability, limitations, and potential sources of bias. We then discuss an integrated strategy for pericyte identification based on microvascular localization, combinations of positive markers, exclusion of endothelial, vascular smooth muscle, and fibroblast populations, and complementary functional or single-cell transcriptomic validation where appropriate. We further examine pericyte heterogeneity in relation to vascular hierarchy, tissue context, transcriptional state, and disease-associated responses. Finally, we review the involvement of pericytes in neurological, ocular, metabolic microvascular, renal, fibrotic, cardiopulmonary vascular, and neoplastic diseases. By linking methodological considerations with pericyte heterogeneity and disease context, this review aims to facilitate interpretation of discrepant findings across studies and to highlight methodological and conceptual issues that should be considered in future pericyte research.",
+   "journal": "Angiogenesis",
    "year": "2026",
    "authors": [
-    "Zeynep Seyma Turinay Ertop",
-    "Ersin Sar&#x131;&#xe7;am",
-    "Cigdem Koca",
-    "Fehmi Ka&#xe7;maz",
-    "Selin Merih Urlu",
-    "Ramazan Astan",
-    "Murat Can Guney",
-    "Erdo&#x11f;an Ilkay"
+    "Junrui Xu",
+    "Xianzhong He",
+    "Qing Ge",
+    "Zhenwen Li",
+    "Xiang Cao",
+    "Jiaxiang Xiao",
+    "Zhangding Wang",
+    "Qiang Wang"
    ],
-   "doi": "10.2147/IJGM.S655643",
-   "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43180818/"
+   "doi": "10.1007/s10456-026-10107-y",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43180989/"
   },
   {
    "pmid": "43180964",
@@ -150,41 +184,6 @@
    "doi": "10.2147/JBM.S647353",
    "field": "immunotherapy",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43180837/"
-  },
-  {
-   "pmid": "43180824",
-   "title": "Nanomaterial-Enabled Targeting of Methylation-Associated Pathways in Glioma: From Functional Gene Regulation to Emerging Epigenetic and Epitranscriptomic Reprogramming.",
-   "abstract": "Glioma therapy remains limited by the blood-brain barrier, diffuse invasion, molecular heterogeneity, and resistance to temozolomide, radiotherapy, and immunotherapy. DNA and RNA methylation have emerged as important regulators of these therapeutic barriers. MGMT promoter methylation and MGMT expression influence temozolomide sensitivity, whereas RNA methylation regulators, including METTL3, ALKBH5, FTO, YTHDC1, YTHDF1, and NSUN2, control glioma stemness, invasion, angiogenesis, mitochondrial dynamics, radioresistance, immune signaling, and ferroptosis. Nanomaterials provide a promising strategy to translate these methylation-related vulnerabilities into precision therapy by improving brain delivery, protecting nucleic acid cargo, enabling tumor-targeted release, and supporting rational drug combinations. Importantly, most current nanotherapeutic strategies functionally regulate methylation-associated targets through gene silencing or inhibitory cargo delivery rather than directly reprogramming DNA or RNA methylation states. Current evidence is strongest for MGMT-centered nanotherapy, especially siMGMT-based reversal of temozolomide resistance. In contrast, nanomaterial-based targeting of RNA methylation remains at an earlier stage, although exosome-like systems, framework nucleic acid nanoparticles, and long noncoding RNA (lncRNA)-targeting nanoplatforms suggest feasible routes for therapeutic modulation of RNA methylation-associated pathways. This review summarizes recent advances in nanomaterial-enabled targeting of methylation-associated pathways in glioma, distinguishes functional regulation of epigenetic targets from direct epigenetic or epitranscriptomic state reprogramming, and discusses future directions involving biomarker-guided patient stratification, spatially controlled delivery, combination therapy, and programmable modulation of RNA methylation-associated pathways. Glioblastoma is an aggressive brain tumor that remains difficult to treat because many therapies cannot effectively reach the brain and tumor cells can develop resistance. Recent studies have shown that chemical modifications of DNA and RNA, known as methylation, influence tumor growth, treatment resistance, and the behavior of tumor cells. Nanomaterials are tiny delivery systems that can help transport therapeutic molecules into brain tumors and improve treatment precision. In this review, we summarize how nanomaterials are being explored to target methylation-related pathways in glioma, including MGMT-associated resistance to temozolomide and emerging RNA methylation regulators involved in tumor stemness, invasion, and therapy resistance. We also discuss current limitations, including the gap between laboratory discoveries and clinical application. Understanding how nanotechnology and methylation biology can be combined may provide new strategies for personalized treatment of glioma patients. Highlights.",
-   "journal": "International journal of nanomedicine",
-   "year": "2026",
-   "authors": [
-    "Bochi Zhu",
-    "Xijing Mao",
-    "Xiyu Gong",
-    "Yunfeng Li"
-   ],
-   "doi": "10.2147/IJN.S648945",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43180824/"
-  },
-  {
-   "pmid": "43180810",
-   "title": "TKI and ICI Therapies in Hepatocellular Carcinoma: Mechanisms, Resistance, and Translation in the Era of TKI-ICI and Dual ICI Regimens.",
-   "abstract": "Hepatocellular carcinoma (HCC) remains the third leading cause of cancer-related mortality worldwide, with most patients diagnosed at intermediate or advanced stages unsuitable for curative interventions. The systemic therapeutic paradigm has undergone a revolutionary shift-from single-agent tyrosine kinase inhibitors (TKIs) to two distinct combination classes: TKI plus immune checkpoint inhibitor (ICI) combinations and dual immune checkpoint blockade. Landmark Phase III trials, including IMbrave150, HIMALAYA, CARES-310, and CheckMate 9DW, have demonstrated that atezolizumab plus bevacizumab, durvalumab plus tremelimumab, camrelizumab plus apatinib, and nivolumab plus ipilimumab achieve superior overall survival (OS) compared with sorafenib or lenvatinib, thereby establishing the current first-line standard of care for unresectable HCC. Additionally, the long-term updated analysis of the IMbrave050 trial demonstrated that the early recurrence-free survival (RFS) benefit of adjuvant atezolizumab plus bevacizumab was not sustained, leading to its non-recommendation as routine adjuvant therapy. Nevertheless, substantial clinical challenges persist. These include widespread primary/acquired resistance, elevated risks of hepatotoxicity, gastrointestinal bleeding, and immune-related adverse events (irAEs) associated with combination regimens, and lack of clinically validated predictive biomarkers for patient stratification and treatment monitoring. This review systematically summarizes the core molecular targets, immunosuppressive tumor microenvironment (TME) characteristics, including etiology-specific features that influence ICI responsiveness, clinical efficacy profiles, and safety data of TKI and ICI monotherapy and combination regimens for advanced HCC. We further elaborate on intrinsic and acquired resistance mechanisms, specifically distinguishing tumor-intrinsic from microenvironment-driven events. Moreover, emerging translational strategies are comprehensively discussed, covering nanoparticle drug delivery systems, adoptive cell immunotherapy, and bispecific T-cell engagers (TCEs). This review focuses on clinically actionable insights, aiming to provide a theoretical reference for clinical decision-making, treatment sequencing, biomarker-guided diagnostics, and future basic and clinical research to improve long-term prognosis for HCC patients.",
-   "journal": "Journal of hepatocellular carcinoma",
-   "year": "2026",
-   "authors": [
-    "Bei Xie",
-    "Haohua Deng",
-    "Baoyuan Tang",
-    "Jinmei Zhu",
-    "Xingyuan Ma",
-    "Lei Ma",
-    "Linjing Li"
-   ],
-   "doi": "10.2147/JHC.S649582",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43180810/"
   },
   {
    "pmid": "43180916",
@@ -270,6 +269,23 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43180664/"
   },
   {
+   "pmid": "43181095",
+   "title": "Association between Glycemic Status and Prognosis in Patients with Pancreatic Adenocarcinoma: A Cohort Analysis.",
+   "abstract": "Pancreatic cancer remains one of the deadliest malignancies and is frequently associated with disturbances in glucose metabolism. However, the prognostic impact of glycemic status remains incompletely understood. This study aimed to evaluate the overall survival (OS) according to glycemic status in patients with pancreatic adenocarcinoma. We conducted a retrospective cohort study of patients with histologically confirmed pancreatic adenocarcinoma who were evaluated between October 2018 and November 2024 at a tertiary referral center. Patients were classified as non-diabetic, prediabetic, or diabetic. OS was analyzed using log-rank tests, Kaplan-Meier curves, and Cox proportional hazards regression models. A total of 177 patients were included, of whom 41.2% had diabetes and 41.8% had prediabetes, respectively. Median OS in the overall cohort was 8 months, 4 months in patients with metastatic disease, and - 25 months in patients with resected tumors. Glycemic status was not significantly associated with OS in the overall cohort (p=0.154). In the metastatic subgroup, glycemic status was significantly associated with survival (diabetes - median OS 3 months vs prediabetes 6 months vs no diabetes 4 months, p=0.022). Regarding prognostic factors in our cohort, multivariable Cox regression revealed that surgical resection (vs. no resection; HR=0.226, 95%CI: 0.116-0.443) and ECOG performance status (0 vs 3; HR=8.236, 95%CI: 2.752-24.652) were independently associated with OS. Survival in pancreatic adenocarcinoma remains poor, particularly in metastatic disease. Surgical resection and ECOG performance status were major independent prognostic factors, while the prognostic role of diabetes warrants further investigation in larger studies.",
+   "journal": "Journal of gastrointestinal and liver diseases : JGLD",
+   "year": "2026",
+   "authors": [
+    "Maria Bucur",
+    "Stefania Bunduc",
+    "Oana-Georgiana Dumitrescu",
+    "Alexandra Marinescu",
+    "Cristian Gheorghe"
+   ],
+   "doi": "10.15403/jgld-7337",
+   "field": "Liver cancer",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43181095/"
+  },
+  {
    "pmid": "43180893",
    "title": "Adjuvant Therapy of Huaier Granule in Hepatocellular Carcinoma Patients After Curative Resection in China: A Lifetime-Horizon Economic Evaluation.",
    "abstract": "Primary liver cancer is a leading cause of cancer death in China. Adjuvant Huaier granule after curative resection for hepatocellular carcinoma (HCC) has been reported to improve overall survival, but it also increases treatment costs. We assessed the long-term cost-effectiveness of adjuvant Huaier granule after curative resection for HCC from the perspective of the Chinese health-care system. A Markov model with four health states (event-free survival, treatment failure, post-progression, and death) was developed, using clinical data from a multicentre, randomised, controlled Phase 4 trial, to estimate incremental costs per quality-adjusted life-year (QALY) gained for adjuvant Huaier granule vs surgery alone over 30 years. Costs were inflated to 2025 values using the Chinese Consumer Price Index and are reported in 2025 US dollars; costs and outcomes were discounted at 4.5% per year. One-way and probabilistic sensitivity analyses were performed. Compared to surgery strategy, the surgery plus Huaier granule strategy has gained 2.25 life-years and 1.70 QALYs (12.90 vs 10.65 life-years; 9.13 vs 7.44 QALYs) at an incremental cost of $9,047.93 (2025 US dollars), giving an incremental cost-effectiveness ratio of $5,337.54 per QALY over 30 years, about one-fifth of the Chinese willingness-to-pay threshold. The result was robust in one-way and probabilistic sensitivity analyses. From the perspective of the Chinese health-care system, adjuvant Huaier granule after curative resection for HCC was cost-effective compared with surgery alone over a lifetime horizon. It may therefore be considered as a cost-effective option for these patients, especially of Barcelona Clinic Liver Cancer stage A, and could inform reimbursement decisions in China.",
@@ -323,35 +339,9 @@
    "doi": "10.1155/anu/7284066",
    "field": "Liver cancer",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43180648/"
-  },
-  {
-   "pmid": "43180457",
-   "title": "KLHL6 drives colorectal cancer liver metastasis through ubiquitin-mediated degradation of MBD2 that triggers CLDN4 activation.",
-   "abstract": "Liver metastasis is the leading cause of death among patients with colorectal cancer (CRC) and remains a major clinical challenge because durable therapeutic options are limited. Metastatic progression depends on extensive transcriptional plasticity, yet how epigenetically silenced prometastatic genes are reactivated remains unclear. We performed integrative analyses of bulk RNA sequencing from a CRC liver metastasis (CRLM) mouse model and single-cell RNA sequencing datasets from human CRC samples to identify metastasis-associated candidates. The expression pattern and clinical significance of Kelch-like protein 6 (KLHL6) were assessed in public datasets and independent clinical cohorts. Functional roles of KLHL6 were investigated using gain- and loss-of-function assays in vitro and liver metastasis models in vivo. The underlying mechanism was explored through RNA sequencing, chromatin immunoprecipitation, luciferase reporter assays, pyrosequencing, whole-genome bisulfite sequencing, co-immunoprecipitation, GST pull-down, surface plasmon resonance, cycloheximide chase, and ubiquitination analyses. Therapeutic efficacy was evaluated using lipid nanoparticle-mediated siRNA delivery targeting KLHL6, alone or in combination with anti-PD-1 therapy. KLHL6 was identified as a metastasis-associated gene that was upregulated in CRLM and related with poor prognosis. Functionally, KLHL6 promotes CRC cell migration, invasion, and liver metastasis in an E3 ligase-dependent manner. Mechanistically, KLHL6 directly interacts with the DNA methylation reader MBD2 and induces its proteasomal degradation by mediating K27-linked polyubiquitination at MBD2 lysine 185, thereby relieving methylation-dependent transcriptional repression. This leads to activation of the tight junction protein CLDN4, which drives metastatic progression. Genetic and functional rescue experiments establish the KLHL6/MBD2/CLDN4 axis as a critical regulator of metastasis both in vitro and in vivo. Systemic delivery of KLHL6 siRNA suppresses liver metastasis, prolongs survival and shows enhanced antitumor activity when combined with PD-1 blockade in mice. We identify a previously unrecognized KLHL6/MBD2/CLDN4 regulatory axis that drives CRLM. Our findings reveal that proteostasis-driven destabilization of epigenetic repressors enables metastatic transcriptional plasticity, uncovering a mechanistic link between the ubiquitin system and DNA methylation-dependent gene regulation in CRC.",
-   "journal": "Journal of experimental & clinical cancer research : CR",
-   "year": "2026",
-   "authors": [
-    "Wenwen Chen",
-    "Xiaoyun Yang",
-    "Guochun Lou",
-    "Shenglong Xia",
-    "Qiwei Ge",
-    "Jingyu Chen",
-    "Ning Ding",
-    "Zhenghua Lin",
-    "Caihua Wang",
-    "Jin Ren",
-    "Yanting Wang",
-    "Meng Xue",
-    "Jun Ye",
-    "Liangjing Wang"
-   ],
-   "doi": "10.1186/s13046-026-03871-8",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43180457/"
   }
  ],
- "lastUpdated": "2026-12-13T16:51:57.569035+00:00",
+ "lastUpdated": "2026-12-14T03:17:51.855895+00:00",
  "fields": [
   "cardiology",
   "immunotherapy",

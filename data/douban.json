@@ -91,7 +91,7 @@
   {
    "name": "向上的流动",
    "type": "书籍",
-   "rating": "",
+   "rating": "8.7",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/38941278/",
    "source": "https://book.douban.com/subject/38941278/"
@@ -129,5 +129,5 @@
    "source": "https://book.douban.com/subject/39005512/"
   }
  ],
- "lastUpdated": "2026-12-15T22:24:40.836471+00:00"
+ "lastUpdated": "2026-12-16T03:15:55.831919+00:00"
 }

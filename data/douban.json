@@ -67,7 +67,7 @@
   {
    "name": "在河畔",
    "type": "书籍",
-   "rating": "8.9",
+   "rating": "8.4",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/38561740/",
    "source": "https://book.douban.com/subject/38561740/"
@@ -75,7 +75,7 @@
   {
    "name": "越界",
    "type": "书籍",
-   "rating": "8.4",
+   "rating": "7.8",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/38615078/",
    "source": "https://book.douban.com/subject/38615078/"
@@ -129,5 +129,5 @@
    "source": "https://book.douban.com/subject/39005512/"
   }
  ],
- "lastUpdated": "2026-12-16T03:15:55.831919+00:00"
+ "lastUpdated": "2026-12-16T13:50:40.639072+00:00"
 }

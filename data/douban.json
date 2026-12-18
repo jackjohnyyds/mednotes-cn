@@ -35,7 +35,7 @@
   {
    "name": "泥面人",
    "type": "电影",
-   "rating": "7.6",
+   "rating": "7.5",
    "comment": "随着科学野心剥夺了他的身份与人性，好莱坞新星马特·哈根逐渐沦为一个充满复仇之念的恐怖怪物。</p><p><img src…",
    "doubanLink": "https://movie.douban.com/subject/37154591/",
    "source": "https://movie.douban.com/subject/37154591/"
@@ -65,20 +65,36 @@
    "source": "https://movie.douban.com/subject/37305697/"
   },
   {
+   "name": "在河畔",
+   "type": "书籍",
+   "rating": "8.4",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38561740/",
+   "source": "https://book.douban.com/subject/38561740/"
+  },
+  {
+   "name": "约翰·契弗日记",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38480545/",
+   "source": "https://book.douban.com/subject/38480545/"
+  },
+  {
+   "name": "西方神秘学传统",
+   "type": "书籍",
+   "rating": "8.8",
+   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38535483/",
+   "source": "https://book.douban.com/subject/38535483/"
+  },
+  {
    "name": "世界诞生之日",
    "type": "书籍",
    "rating": "9.1",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/38552193/",
    "source": "https://book.douban.com/subject/38552193/"
-  },
-  {
-   "name": "G.W.F.黑格尔",
-   "type": "书籍",
-   "rating": "8.5",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38673122/",
-   "source": "https://book.douban.com/subject/38673122/"
   },
   {
    "name": "完美的碎片",
@@ -89,45 +105,29 @@
    "source": "https://book.douban.com/subject/38597178/"
   },
   {
-   "name": "流动的草原",
+   "name": "生于女人",
+   "type": "书籍",
+   "rating": "8.6",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38617182/",
+   "source": "https://book.douban.com/subject/38617182/"
+  },
+  {
+   "name": "中法西绎",
    "type": "书籍",
    "rating": "",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38936014/",
-   "source": "https://book.douban.com/subject/38936014/"
+   "doubanLink": "https://book.douban.com/subject/39020211/",
+   "source": "https://book.douban.com/subject/39020211/"
   },
   {
-   "name": "树木",
+   "name": "情有可原",
    "type": "书籍",
-   "rating": "",
+   "rating": "8.2",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38213817/",
-   "source": "https://book.douban.com/subject/38213817/"
-  },
-  {
-   "name": "疯人院纪事",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38994734/",
-   "source": "https://book.douban.com/subject/38994734/"
-  },
-  {
-   "name": "故土",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39016345/",
-   "source": "https://book.douban.com/subject/39016345/"
-  },
-  {
-   "name": "奋斗、爱与玩乐",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39092835/",
-   "source": "https://book.douban.com/subject/39092835/"
+   "doubanLink": "https://book.douban.com/subject/37938905/",
+   "source": "https://book.douban.com/subject/37938905/"
   }
  ],
- "lastUpdated": "2026-12-17T09:03:01.503393+00:00"
+ "lastUpdated": "2026-12-18T03:15:49.825533+00:00"
 }

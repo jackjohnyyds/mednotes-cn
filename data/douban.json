@@ -1,68 +1,68 @@
 {
  "items": [
   {
+   "name": "以他人之名",
+   "type": "电影",
+   "rating": "8.4",
+   "comment": "</p><p><img src=\"https://img9.doubanio.com/view/photo/m_rati…",
+   "doubanLink": "https://movie.douban.com/subject/37854570/",
+   "source": "https://movie.douban.com/subject/37854570/"
+  },
+  {
    "name": "一切如你所见",
    "type": "电影",
    "rating": "8.4",
-   "comment": "距离入狱服刑还有34天，血液检测公司Theranos创始人伊丽莎白·霍姆斯邀请摄制组走进自己的生活，允许他们记录她的一举…",
+   "comment": "</p><p><img src=\"https://img9.doubanio.com/view/photo/m_rati…",
    "doubanLink": "https://movie.douban.com/subject/38643086/",
    "source": "https://movie.douban.com/subject/38643086/"
-  },
-  {
-   "name": "附带伤亡",
-   "type": "电影",
-   "rating": "8.4",
-   "comment": "影片通过内部人士的匿名证词，展示以军AI作战体系如何预先计算平民伤亡，并将生命视作可承受的“附带伤害”。杀戮被简化为屏幕…",
-   "doubanLink": "https://movie.douban.com/subject/38617828/",
-   "source": "https://movie.douban.com/subject/38617828/"
-  },
-  {
-   "name": "峡湾",
-   "type": "电影",
-   "rating": "8.0",
-   "comment": "故事聚焦于格奥尔基一家，讲述这家人从罗马尼亚搬迁至挪威一座偏远小村庄后，本与邻居相处融洽，却意外陷入一桩令人不安的指控。…",
-   "doubanLink": "https://movie.douban.com/subject/37168181/",
-   "source": "https://movie.douban.com/subject/37168181/"
   },
   {
    "name": "古宅老友记：巴顿庄园鬼上身",
    "type": "电影",
    "rating": "8.5",
-   "comment": "巴顿庄园的一众鬼魂本和人类主人过着平静的闹鬼日常，一场意外的附身事件彻底打破平静，鬼魂们陷入身份错乱的窘境，还引来了外界…",
+   "comment": "</p><p><img src=\"https://img3.doubanio.com/view/photo/m_rati…",
    "doubanLink": "https://movie.douban.com/subject/37199698/",
    "source": "https://movie.douban.com/subject/37199698/"
+  },
+  {
+   "name": "峡湾",
+   "type": "电影",
+   "rating": "8.0",
+   "comment": "</p><p><img src=\"https://img9.doubanio.com/view/photo/m_rati…",
+   "doubanLink": "https://movie.douban.com/subject/37168181/",
+   "source": "https://movie.douban.com/subject/37168181/"
+  },
+  {
+   "name": "附带伤亡",
+   "type": "电影",
+   "rating": "8.4",
+   "comment": "</p><p><img src=\"https://img3.doubanio.com/view/photo/m_rati…",
+   "doubanLink": "https://movie.douban.com/subject/38617828/",
+   "source": "https://movie.douban.com/subject/38617828/"
   },
   {
    "name": "泥面人",
    "type": "电影",
    "rating": "7.5",
-   "comment": "随着科学野心剥夺了他的身份与人性，好莱坞新星马特·哈根逐渐沦为一个充满复仇之念的恐怖怪物。</p><p><img src…",
+   "comment": "</p><p><img src=\"https://img2.doubanio.com/view/photo/m_rati…",
    "doubanLink": "https://movie.douban.com/subject/37154591/",
    "source": "https://movie.douban.com/subject/37154591/"
+  },
+  {
+   "name": "错觉而已",
+   "type": "电影",
+   "rating": "7.8",
+   "comment": "</p><p><img src=\"https://img3.doubanio.com/view/photo/m_rati…",
+   "doubanLink": "https://movie.douban.com/subject/37296217/",
+   "source": "https://movie.douban.com/subject/37296217/"
   },
   {
    "name": "故土",
    "type": "电影",
    "rating": "7.6",
-   "comment": "1949年夏天，正值冷战高峰期，父女俩驾驶着一辆黑色别克车，从美国控制的法兰克福出发，穿越满目疮痍的德国，前往苏联控制的…",
+   "comment": "</p><p><img src=\"https://img9.doubanio.com/view/photo/m_rati…",
    "doubanLink": "https://movie.douban.com/subject/37487816/",
    "source": "https://movie.douban.com/subject/37487816/"
-  },
-  {
-   "name": "编个丈夫",
-   "type": "电影",
-   "rating": "7.4",
-   "comment": "海边小镇上的一个打渔女委托篮匠大师用柳条编了一个丈夫，这段离经叛道的爱情在保守的小镇里引起了怒火、嫉妒和轩然大波。</p…",
-   "doubanLink": "https://movie.douban.com/subject/36618556/",
-   "source": "https://movie.douban.com/subject/36618556/"
-  },
-  {
-   "name": "蚊子杯：最后一役",
-   "type": "电影",
-   "rating": "7.3",
-   "comment": "珍珠港事件后，四名大学橄榄球明星加入了海军陆战队。在出征冲绳之前，他们与传奇球员们共同参加了一场历史性的比赛——对许多人…",
-   "doubanLink": "https://movie.douban.com/subject/37305697/",
-   "source": "https://movie.douban.com/subject/37305697/"
   },
   {
    "name": "在河畔",
@@ -89,45 +89,45 @@
    "source": "https://book.douban.com/subject/38535483/"
   },
   {
-   "name": "世界诞生之日",
-   "type": "书籍",
-   "rating": "9.1",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38552193/",
-   "source": "https://book.douban.com/subject/38552193/"
-  },
-  {
-   "name": "完美的碎片",
-   "type": "书籍",
-   "rating": "8.5",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38597178/",
-   "source": "https://book.douban.com/subject/38597178/"
-  },
-  {
-   "name": "生于女人",
-   "type": "书籍",
-   "rating": "8.6",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38617182/",
-   "source": "https://book.douban.com/subject/38617182/"
-  },
-  {
-   "name": "中法西绎",
+   "name": "鲸歌",
    "type": "书籍",
    "rating": "",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39020211/",
-   "source": "https://book.douban.com/subject/39020211/"
+   "doubanLink": "https://book.douban.com/subject/39040614/",
+   "source": "https://book.douban.com/subject/39040614/"
   },
   {
-   "name": "情有可原",
+   "name": "布鲁塞尔一家人",
    "type": "书籍",
-   "rating": "8.2",
+   "rating": "9.6",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/37938905/",
-   "source": "https://book.douban.com/subject/37938905/"
+   "doubanLink": "https://book.douban.com/subject/38612553/",
+   "source": "https://book.douban.com/subject/38612553/"
+  },
+  {
+   "name": "被噤声的音乐",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/37835737/",
+   "source": "https://book.douban.com/subject/37835737/"
+  },
+  {
+   "name": "if的悲剧",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/37818807/",
+   "source": "https://book.douban.com/subject/37818807/"
+  },
+  {
+   "name": "野棕榈",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39049745/",
+   "source": "https://book.douban.com/subject/39049745/"
   }
  ],
- "lastUpdated": "2026-12-18T03:15:49.825533+00:00"
+ "lastUpdated": "2026-12-18T08:59:29.867628+00:00"
 }

@@ -51,7 +51,7 @@
   {
    "name": "错觉而已",
    "type": "电影",
-   "rating": "7.7",
+   "rating": "7.8",
    "comment": "</p><p><img src=\"https://img3.doubanio.com/view/photo/m_rati…",
    "doubanLink": "https://movie.douban.com/subject/37296217/",
    "source": "https://movie.douban.com/subject/37296217/"
@@ -67,7 +67,7 @@
   {
    "name": "天生胆小鬼",
    "type": "书籍",
-   "rating": "8.9",
+   "rating": "8.4",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/38925872/",
    "source": "https://book.douban.com/subject/38925872/"
@@ -83,7 +83,7 @@
   {
    "name": "我在电诈园区当卧底",
    "type": "书籍",
-   "rating": "8.7",
+   "rating": "8.6",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/39001999/",
    "source": "https://book.douban.com/subject/39001999/"
@@ -99,7 +99,7 @@
   {
    "name": "北风吹响羊骨头",
    "type": "书籍",
-   "rating": "8.9",
+   "rating": "8.8",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/38676228/",
    "source": "https://book.douban.com/subject/38676228/"
@@ -115,7 +115,7 @@
   {
    "name": "不完美母女",
    "type": "书籍",
-   "rating": "9.3",
+   "rating": "8.4",
    "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/39007807/",
    "source": "https://book.douban.com/subject/39007807/"
@@ -129,5 +129,5 @@
    "source": "https://book.douban.com/subject/38672038/"
   }
  ],
- "lastUpdated": "2026-12-19T03:15:28.560294+00:00"
+ "lastUpdated": "2026-12-19T08:47:24.063556+00:00"
 }

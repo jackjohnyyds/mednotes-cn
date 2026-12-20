@@ -65,36 +65,60 @@
    "source": "https://movie.douban.com/subject/37487816/"
   },
   {
-   "name": "天生胆小鬼",
+   "name": "你的来信是我的历险",
    "type": "书籍",
-   "rating": "8.4",
+   "rating": "8.1",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38925872/",
-   "source": "https://book.douban.com/subject/38925872/"
+   "doubanLink": "https://book.douban.com/subject/38672019/",
+   "source": "https://book.douban.com/subject/38672019/"
   },
   {
-   "name": "在河畔",
-   "type": "书籍",
-   "rating": "8.4",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38561740/",
-   "source": "https://book.douban.com/subject/38561740/"
-  },
-  {
-   "name": "我在电诈园区当卧底",
+   "name": "西方神秘学传统",
    "type": "书籍",
    "rating": "8.6",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39001999/",
-   "source": "https://book.douban.com/subject/39001999/"
+   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38535483/",
+   "source": "https://book.douban.com/subject/38535483/"
   },
   {
-   "name": "蘑菇梦谭",
+   "name": "未见坂",
+   "type": "书籍",
+   "rating": "8.8",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38212423/",
+   "source": "https://book.douban.com/subject/38212423/"
+  },
+  {
+   "name": "失败",
    "type": "书籍",
    "rating": "8.4",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38913518/",
+   "source": "https://book.douban.com/subject/38913518/"
+  },
+  {
+   "name": "地图谜案",
+   "type": "书籍",
+   "rating": "7.7",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38552212/",
-   "source": "https://book.douban.com/subject/38552212/"
+   "doubanLink": "https://book.douban.com/subject/38532617/",
+   "source": "https://book.douban.com/subject/38532617/"
+  },
+  {
+   "name": "楚弓计划",
+   "type": "书籍",
+   "rating": "7.7",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/37308184/",
+   "source": "https://book.douban.com/subject/37308184/"
+  },
+  {
+   "name": "解殖現代性",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39023157/",
+   "source": "https://book.douban.com/subject/39023157/"
   },
   {
    "name": "北风吹响羊骨头",
@@ -103,31 +127,7 @@
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/38676228/",
    "source": "https://book.douban.com/subject/38676228/"
-  },
-  {
-   "name": "威尼斯的石头",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/37470541/",
-   "source": "https://book.douban.com/subject/37470541/"
-  },
-  {
-   "name": "不完美母女",
-   "type": "书籍",
-   "rating": "8.4",
-   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39007807/",
-   "source": "https://book.douban.com/subject/39007807/"
-  },
-  {
-   "name": "语言为镜",
-   "type": "书籍",
-   "rating": "8.4",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38672038/",
-   "source": "https://book.douban.com/subject/38672038/"
   }
  ],
- "lastUpdated": "2026-12-19T08:47:24.063556+00:00"
+ "lastUpdated": "2026-12-20T03:15:39.331144+00:00"
 }

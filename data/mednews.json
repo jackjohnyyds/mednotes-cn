@@ -1,99 +1,35 @@
 {
  "items": [
   {
-   "title": "专家提醒：儿童冬季食养 应当结合健康需求",
-   "link": "https://jiankang.cctv.com/2026/12/18/ARTIhCtrU3hATPLDhAQtu1Nd261218.shtml",
-   "time": "Fri, 18 Dec 2026 08:01:01 GMT",
-   "source": "央视网健康",
-   "summary": "2026年12月17日，国家中医药管理局召开健康中国中医药健康促进主题发布会之“冬季保健与食养药膳”专题发布会。 会上，北京中医药大学东直门医院教授刘振权介绍，儿童和成人不一样，我们中医讲，小儿脏腑娇嫩，属于稚阴稚阳之体。应当结合儿童的健康需求选择冬季食养。比如山药小米粥，可以健脾养胃，适合食欲差、容易积食的孩子；百合…",
-   "english": false
-  },
-  {
-   "title": "阿尔茨海默病病理阳性未必走向痴呆",
-   "link": "https://jiankang.cctv.com/2026/12/18/ARTI63heQLTwwj7dxjRW3AcW261218.shtml",
-   "time": "Fri, 18 Dec 2026 08:00:53 GMT",
-   "source": "央视网健康",
-   "summary": "本报北京电（记者陈静文）临床上长期存在一个现象：两位患者脑内病理水平相近，一位很快出现痴呆症状，另一位多年后仍能买菜算账、独立生活。医学界把后一种能力称为“认知韧性”，即大脑在已有病理改变时仍能相对维持认知功能的能力。 我国研究者对此有了新的解释——日前，首都医科大学宣武医院贾建平教授团队，从脑脊液中的6164种蛋白里…",
-   "english": false
-  },
-  {
-   "title": "冬季进补讲究“虚则补之”",
-   "link": "https://jiankang.cctv.com/2026/12/18/ARTIRznBwAL40S1pZ6WgiIqP261218.shtml",
-   "time": "Fri, 18 Dec 2026 08:00:46 GMT",
-   "source": "央视网健康",
-   "summary": "本报讯 （记者 段梦兰）12月17日，国家中医药局召开健康中国中医药健康促进主题发布会之“冬季保健与食养药膳”专题发布会，介绍中医养生保健的基本知识和注意事项。 从中医角度看，冬令进补是调养身体的好方式，有助于顾护阳气、蓄养精气。北京中医药大学东直门医院教授刘振权介绍，冬季进补的核心原则是“虚则补之”。“进补不等于人人…",
-   "english": false
-  },
-  {
-   "title": "抗炎没有“超级食品”",
-   "link": "https://jiankang.cctv.com/2026/12/18/ARTIARHrE8SvCVBs8e393Ljt261218.shtml",
-   "time": "Fri, 18 Dec 2026 08:00:34 GMT",
-   "source": "央视网健康",
-   "summary": "网上流传的“抗炎饮食清单”“抗糖食物”“抗衰老食物”，这些说法靠谱吗？ 在国家卫生健康委近日举行的新闻发布会上，北京协和医院主任医师于康表示，要科学、理性地看待这类说法，没有某种或某几种食物是所谓神奇的“超级食品”。 “食物确实可以对人体的炎症水平、血糖血脂等代谢指标产生一定影响，但饮食对人体健康的影响取决于整体饮食构…",
-   "english": false
-  },
-  {
-   "title": "如何看待人类与AI的心理情绪互动？",
-   "link": "https://jiankang.cctv.com/2026/12/18/ARTIbYLD6ePsKu9M9IycQGCI261218.shtml",
-   "time": "Fri, 18 Dec 2026 08:00:21 GMT",
-   "source": "央视网健康",
-   "summary": "",
-   "english": false
-  },
-  {
-   "title": "健康热度词 “暖气病”",
-   "link": "https://jiankang.cctv.com/2026/12/18/ARTIEHJpoC9ERzuk4Jk5EGEs261218.shtml",
-   "time": "Fri, 18 Dec 2026 08:00:08 GMT",
-   "source": "央视网健康",
-   "summary": "",
-   "english": false
-  },
-  {
-   "title": "健康热度词 冰雪运动",
-   "link": "https://jiankang.cctv.com/2026/12/17/ARTIV4LAEP8NUXbHOyTIEoIl261217.shtml",
-   "time": "Thu, 17 Dec 2026 07:45:40 GMT",
-   "source": "央视网健康",
-   "summary": "",
-   "english": false
-  },
-  {
-   "title": "我国设置三所医院为国家高原病医学中心",
-   "link": "https://jiankang.cctv.com/2026/12/17/ARTInzFZgYlSbHYbVXq5l8N4261217.shtml",
-   "time": "Thu, 17 Dec 2026 07:45:34 GMT",
-   "source": "央视网健康",
-   "summary": "新华社北京12月16日电（记者彭韵佳）记者12月16日从国家卫生健康委获悉，为进一步完善国家高原病防治体系，提高高原病领域医疗卫生服务能力，四川大学华西医院、西藏自治区人民医院、青海省人民医院设置为国家高原病医学中心。 根据要求，各国家高原病医学中心要建立紧密有效的协同工作机制，立足实际发挥多学科和人才综合优势、高原现…",
-   "english": false
-  },
-  {
-   "title": "张新华：AI情感陪伴重在理解“人”",
-   "link": "http://health.people.com.cn/n1/2026/1221/c14739-40854997.html",
-   "time": "Mon, 21 Dec 2026 01:30:00 GMT",
-   "source": "人民网健康",
-   "summary": "12月18日，在2026人民健康大会上，心言集团联合创始人、联席总裁、首席战略官张新华围绕“AI情感陪伴”这一话题分享了观点，他认为AI情感陪伴真正的难点不在技术本身，而在对“人”的理解；情感陪伴不只是健康服务的一项补充，还是贯穿身心健康全流程的“底层土壤”。 家庭场景对情感陪伴产品的安全性、隐私保护以及内容年龄适宜性…",
-   "english": false
-  },
-  {
-   "title": "专家学者热议：推动体重管理融入全生命周期健康服务体系",
-   "link": "http://health.people.com.cn/n1/2026/1221/c14739-40854985.html",
-   "time": "Mon, 21 Dec 2026 01:20:00 GMT",
-   "source": "人民网健康",
-   "summary": "从“体重管理年”三年行动持续推进，到各级医疗机构陆续开设体重管理门诊、组建体重管理中心，体重管理正在从一句健康倡导，变成一个可落地、可复制的服务模式。12月18日，2026人民健康大会在北京举行，在“科学管理体重 共建健康未来”专场交流中，专家学者围绕体重管理服务的落地路径、公众认知纠偏、多学科协作模式构建等核心议题展…",
-   "english": false
-  },
-  {
    "title": "数智赋能健康服务 技术向善惠及医患民生",
-   "link": "http://health.people.com.cn/n1/2026/1221/c14739-40854977.html",
-   "time": "Mon, 21 Dec 2026 01:15:00 GMT",
+   "link": "http://health.people.com.cn/n1/2026/1221/c14739-40855167.html",
+   "time": "Mon, 21 Dec 2026 08:46:00 GMT",
    "source": "人民网健康",
-   "summary": "由人民健康主办的2026人民健康大会近日在北京举办。在互动交流环节，与会嘉宾围绕“数智赋能健康服务”主题展开交流。来自行业协会、区域健康数据管理部门、医疗机构、科技企业的多位专家，聚焦数据治理、临床落地、伦理边界等现实课题，探寻数智技术落地健康服务的可行路径，助力全民健康数智化建设。 现场嘉宾分享实践经验。 《国民健康…",
+   "summary": "原标题：数智赋能健康服务 技术向善惠及医患民生 由人民健康主办的2026人民健康大会近日在北京举办。在互动交流环节，与会嘉宾围绕“数智赋能健康服务”主题展开交流。来自行业协会、区域健康数据管理部门、医疗机构、科技企业的多位专家，聚焦数据治理、临床落地、伦理边界等现实课题，探寻数智技术落地健康服务的可行路径，助力全民健康…",
    "english": false
   },
   {
-   "title": "美年健康俞熔：以AI与大数据丰富健康管理 夯实主动健康产业根基",
-   "link": "http://health.people.com.cn/n1/2026/1221/c14739-40854972.html",
-   "time": "Mon, 21 Dec 2026 01:13:00 GMT",
+   "title": "仁和药业两处种植基地通过GAP延伸检查",
+   "link": "http://health.people.com.cn/n1/2026/1221/c14739-40855166.html",
+   "time": "Mon, 21 Dec 2026 08:44:00 GMT",
    "source": "人民网健康",
-   "summary": "12月18日，在由人民健康主办的2026人民健康大会“关注职工健康，推进健康企业建设”主题交流上，美年健康集团创始人、董事长俞熔分享了观点。他认为，数智化、AI与大数据正在丰富健康管理行业的底层逻辑，健康体检行业正在完成从被动疾病筛查向主动健康干预的转型。 美年健康集团创始人、董事长俞熔分享观点。 “医疗健康已经成为人…",
+   "summary": "原标题：仁和药业两处种植基地通过GAP延伸检查 近日，仁和药业股份有限公司旗下江西药都仁和制药有限公司共建的大青叶、大黄两味中药材GAP基地顺利通过GAP延伸检查。两处基地合计2559亩，为仁和药业构建起“道地药材—GAP规范管理—制剂生产”的可追溯全链条，以源头管控夯实品质根基。 中药材GAP由国家药监局制定，对产地…",
+   "english": false
+  },
+  {
+   "title": "三鹤六堡茶暨广西名特优农产品品鉴活动在京举行",
+   "link": "http://health.people.com.cn/n1/2026/1221/c14739-40855162.html",
+   "time": "Mon, 21 Dec 2026 08:36:00 GMT",
+   "source": "人民网健康",
+   "summary": "原标题：三鹤六堡茶暨广西名特优农产品品鉴活动在京举行 12月18日，以“茶船古道·桂品留香”为主题的三鹤六堡茶暨广西名特优农产品品鉴活动在北京举办。本次活动以六堡茶为媒、以桂品为桥，融六堡茶文化品鉴与广西名特优农产品推介于一体，旨在进一步拓宽“桂品出乡”及“茶船古道新丝路”的传播路径，推动更多广西优质农产品走进北方市场…",
+   "english": false
+  },
+  {
+   "title": "坚持长期体重管理 业界分享临床实践案例",
+   "link": "http://health.people.com.cn/n1/2026/1221/c14739-40855048.html",
+   "time": "Mon, 21 Dec 2026 02:20:00 GMT",
+   "source": "人民网健康",
+   "summary": "体重异常与高血压、糖尿病、血脂异常等多种慢性病密切相关，科学规范的体重管理是慢性病防治关口前移的重要环节之一。近日，2026人民健康大会“科学管理体重 共建健康未来”专场交流在北京开展。来自临床一线的专家学者，结合各自岗位实践，介绍体重管理在医院统筹、专科建设、场景延伸和门诊干预中的探索与做法。 “体重管理不是某一个学…",
    "english": false
   },
   {
@@ -158,6 +94,54 @@
    "time": "Mon, 24 Aug 2020 16:44:16 Z",
    "source": "WHO 新闻",
    "summary": "Nine CEPI-supported candidate vaccines are part of the COVAX initiative, with a further nine candidates under evaluation, and procurement conversations on-going…",
+   "english": true
+  },
+  {
+   "title": "China detains 60 people in diseased pork scandal",
+   "link": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+   "time": "Mon, 21 Dec 2026 05:06:46 GMT",
+   "source": "BBC Health",
+   "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+   "english": true
+  },
+  {
+   "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+   "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+   "time": "Sat, 19 Dec 2026 10:21:20 GMT",
+   "source": "BBC Health",
+   "summary": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+   "english": true
+  },
+  {
+   "title": "'My vape is always in my hand'",
+   "link": "https://www.bbc.co.uk/news/videos/crwy445pv089o?at_medium=RSS&at_campaign=rss",
+   "time": "Sat, 19 Dec 2026 06:26:25 GMT",
+   "source": "BBC Health",
+   "summary": "Charley took up vaping four years ago, in an effort to stop smoking in social situations. Now she says she's addicted to her vape.",
+   "english": true
+  },
+  {
+   "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
+   "time": "Fri, 18 Dec 2026 10:22:03 GMT",
+   "source": "BBC Health",
+   "summary": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
+   "english": true
+  },
+  {
+   "title": "Flu warning ahead of Christmas parties",
+   "link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
+   "time": "Thu, 17 Dec 2026 13:38:04 GMT",
+   "source": "BBC Health",
+   "summary": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned…",
+   "english": true
+  },
+  {
+   "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+   "link": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
+   "time": "Thu, 17 Dec 2026 03:09:13 GMT",
+   "source": "BBC Health",
+   "summary": "O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments.",
    "english": true
   }
  ],
@@ -230,126 +214,30 @@
   ],
   "drug": [
    {
-    "title": "3期临床成功，FDA却拒批这款单抗，为什么？",
-    "link": "https://news.yaozh.com/archive/49643.html",
-    "source": "药智新闻",
+    "title": "北京中医药大学东直门医院教授刘振权介绍，冬季进补的核心原则是“虚则补之”。",
+    "link": "https://jiankang.cctv.com/2026/12/18/ARTIRznBwAL40S1pZ6WgiIqP261218.shtml",
+    "source": "央视网健康",
     "time": "",
     "summary": "",
     "english": false
    },
    {
-    "title": "又一款独家进口药停售",
-    "link": "https://news.yaozh.com/archive/49633.html",
-    "source": "药智新闻",
+    "title": "原研药回到公立医院了！但医保只按集采价报，多出来的钱，你愿意付吗？",
+    "link": "https://news.39.net/shx/261208/e6xq5z0.html",
+    "source": "39健康网",
     "time": "",
     "summary": "",
     "english": false
    },
    {
-    "title": "从抗炎到修复：多发性硬化新药研发的下一个十年",
-    "link": "https://news.yaozh.com/archive/49648.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "7款药物披露3期进展",
-    "link": "https://news.yaozh.com/archive/49623.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "中药资源评估怎么写才不被发补？药材这一关很重要",
-    "link": "https://news.yaozh.com/archive/49638.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "牵手6家MNC后，这家新锐再获大单！",
-    "link": "https://news.yaozh.com/archive/49624.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "唯一中药！康缘药业参蒲颗粒获评“中国价值新药优秀案例”",
-    "link": "https://news.yaozh.com/archive/49631.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "100%的6个月PFS率背后，KH815有何不同？",
-    "link": "https://news.yaozh.com/archive/49613.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "3·15丨中国药品质量不合格报告",
-    "link": "https://news.yaozh.com/archive/47440.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "3·15丨中成药质量不合格报告",
-    "link": "https://news.yaozh.com/archive/47460.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "3·15丨中药材质量不合格报告",
-    "link": "https://news.yaozh.com/archive/47481.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "2027北京国际医疗器械展览会",
-    "link": "https://news.yaozh.com/meeting/detail/2054",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "2027深圳国际健康与营养保健品展",
-    "link": "https://news.yaozh.com/meeting/detail/2053",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "| 药智新闻",
-    "link": "https://news.yaozh.com/?=yaozh",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "| 药智大讲堂",
-    "link": "https://edu.yaozh.com/",
-    "source": "药智新闻",
+    "title": "史上最严监管真的来了，一大批中药注射液将被淘汰",
+    "link": "https://news.39.net/shx/261211/d9xqqyt.html",
+    "source": "39健康网",
     "time": "",
     "summary": "",
     "english": false
    }
   ]
  },
- "lastUpdated": "2026-12-21T03:15:46.671542+00:00"
+ "lastUpdated": "2026-12-21T09:54:47.492577+00:00"
 }

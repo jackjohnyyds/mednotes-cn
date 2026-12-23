@@ -75,7 +75,7 @@
   {
    "name": "一个年轻人决定回到县城",
    "type": "书籍",
-   "rating": "7.3",
+   "rating": "7.5",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/38238716/",
    "source": "https://book.douban.com/subject/38238716/"
@@ -83,51 +83,51 @@
   {
    "name": "捍卫历史",
    "type": "书籍",
-   "rating": "8.9",
+   "rating": "8.8",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/37869097/",
    "source": "https://book.douban.com/subject/37869097/"
   },
   {
-   "name": "if的悲剧",
+   "name": "张岱大传",
    "type": "书籍",
    "rating": "",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/37818807/",
-   "source": "https://book.douban.com/subject/37818807/"
+   "doubanLink": "https://book.douban.com/subject/39048204/",
+   "source": "https://book.douban.com/subject/39048204/"
   },
   {
-   "name": "诗性的人",
+   "name": "心之死",
+   "type": "书籍",
+   "rating": "9.4",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38676231/",
+   "source": "https://book.douban.com/subject/38676231/"
+  },
+  {
+   "name": "东方快车谋杀案",
    "type": "书籍",
    "rating": "",
-   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38189688/",
-   "source": "https://book.douban.com/subject/38189688/"
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38686829/",
+   "source": "https://book.douban.com/subject/38686829/"
   },
   {
-   "name": "失败",
+   "name": "意义时代",
    "type": "书籍",
-   "rating": "7.6",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38913518/",
-   "source": "https://book.douban.com/subject/38913518/"
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39147893/",
+   "source": "https://book.douban.com/subject/39147893/"
   },
   {
-   "name": "歧途",
+   "name": "敲堡垒",
    "type": "书籍",
-   "rating": "8.4",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/37938903/",
-   "source": "https://book.douban.com/subject/37938903/"
-  },
-  {
-   "name": "向上的流动",
-   "type": "书籍",
-   "rating": "7.7",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38941278/",
-   "source": "https://book.douban.com/subject/38941278/"
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39015262/",
+   "source": "https://book.douban.com/subject/39015262/"
   }
  ],
- "lastUpdated": "2026-12-23T03:15:28.287640+00:00"
+ "lastUpdated": "2026-12-23T09:22:24.102565+00:00"
 }

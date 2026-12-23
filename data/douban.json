@@ -3,7 +3,7 @@
   {
    "name": "以他人之名",
    "type": "电影",
-   "rating": "8.5",
+   "rating": "8.4",
    "comment": "</p><p><img src=\"https://img9.doubanio.com/view/photo/m_rati…",
    "doubanLink": "https://movie.douban.com/subject/37854570/",
    "source": "https://movie.douban.com/subject/37854570/"
@@ -19,7 +19,7 @@
   {
    "name": "古宅老友记：巴顿庄园鬼上身",
    "type": "电影",
-   "rating": "8.5",
+   "rating": "8.4",
    "comment": "</p><p><img src=\"https://img3.doubanio.com/view/photo/m_rati…",
    "doubanLink": "https://movie.douban.com/subject/37199698/",
    "source": "https://movie.douban.com/subject/37199698/"
@@ -65,69 +65,69 @@
    "source": "https://movie.douban.com/subject/37487816/"
   },
   {
-   "name": "中等偏上的脸",
+   "name": "某种物质的爱",
+   "type": "书籍",
+   "rating": "8.1",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38238934/",
+   "source": "https://book.douban.com/subject/38238934/"
+  },
+  {
+   "name": "一个年轻人决定回到县城",
+   "type": "书籍",
+   "rating": "7.3",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38238716/",
+   "source": "https://book.douban.com/subject/38238716/"
+  },
+  {
+   "name": "捍卫历史",
+   "type": "书籍",
+   "rating": "8.9",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/37869097/",
+   "source": "https://book.douban.com/subject/37869097/"
+  },
+  {
+   "name": "if的悲剧",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/37818807/",
+   "source": "https://book.douban.com/subject/37818807/"
+  },
+  {
+   "name": "诗性的人",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38189688/",
+   "source": "https://book.douban.com/subject/38189688/"
+  },
+  {
+   "name": "失败",
+   "type": "书籍",
+   "rating": "7.6",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38913518/",
+   "source": "https://book.douban.com/subject/38913518/"
+  },
+  {
+   "name": "歧途",
+   "type": "书籍",
+   "rating": "8.4",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/37938903/",
+   "source": "https://book.douban.com/subject/37938903/"
+  },
+  {
+   "name": "向上的流动",
    "type": "书籍",
    "rating": "7.7",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38936012/",
-   "source": "https://book.douban.com/subject/38936012/"
-  },
-  {
-   "name": "语言为镜",
-   "type": "书籍",
-   "rating": "8.3",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38672038/",
-   "source": "https://book.douban.com/subject/38672038/"
-  },
-  {
-   "name": "杜甫的历史图景：战乱",
-   "type": "书籍",
-   "rating": "9.3",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39004007/",
-   "source": "https://book.douban.com/subject/39004007/"
-  },
-  {
-   "name": "疫气与黄水仙",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39008608/",
-   "source": "https://book.douban.com/subject/39008608/"
-  },
-  {
-   "name": "地火奔突",
-   "type": "书籍",
-   "rating": "9.8",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39005851/",
-   "source": "https://book.douban.com/subject/39005851/"
-  },
-  {
-   "name": "虚构的边际",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38560417/",
-   "source": "https://book.douban.com/subject/38560417/"
-  },
-  {
-   "name": "艾希曼在耶路撒冷",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39012021/",
-   "source": "https://book.douban.com/subject/39012021/"
-  },
-  {
-   "name": "红唇黑齿",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38990644/",
-   "source": "https://book.douban.com/subject/38990644/"
+   "doubanLink": "https://book.douban.com/subject/38941278/",
+   "source": "https://book.douban.com/subject/38941278/"
   }
  ],
- "lastUpdated": "2026-12-22T09:42:13.891681+00:00"
+ "lastUpdated": "2026-12-23T03:15:28.287640+00:00"
 }

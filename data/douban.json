@@ -3,7 +3,7 @@
   {
    "name": "以他人之名",
    "type": "电影",
-   "rating": "8.4",
+   "rating": "8.5",
    "comment": "</p><p><img src=\"https://img9.doubanio.com/view/photo/m_rati…",
    "doubanLink": "https://movie.douban.com/subject/37854570/",
    "source": "https://movie.douban.com/subject/37854570/"
@@ -65,69 +65,69 @@
    "source": "https://movie.douban.com/subject/37487816/"
   },
   {
-   "name": "未见坂",
+   "name": "如果痛苦是重力",
    "type": "书籍",
-   "rating": "8.7",
+   "rating": "8.9",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38614781/",
+   "source": "https://book.douban.com/subject/38614781/"
+  },
+  {
+   "name": "一个年轻人决定回到县城",
+   "type": "书籍",
+   "rating": "7.4",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38212423/",
-   "source": "https://book.douban.com/subject/38212423/"
+   "doubanLink": "https://book.douban.com/subject/38238716/",
+   "source": "https://book.douban.com/subject/38238716/"
   },
   {
-   "name": "爱的话语是想象界的话语",
+   "name": "地图谜案",
    "type": "书籍",
-   "rating": "9.7",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38674765/",
-   "source": "https://book.douban.com/subject/38674765/"
-  },
-  {
-   "name": "自由交流",
-   "type": "书籍",
-   "rating": "8.4",
-   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38589755/",
-   "source": "https://book.douban.com/subject/38589755/"
-  },
-  {
-   "name": "好女孩的谋杀调查报告",
-   "type": "书籍",
-   "rating": "8.6",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/37866617/",
-   "source": "https://book.douban.com/subject/37866617/"
-  },
-  {
-   "name": "批判与危机",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/37834101/",
-   "source": "https://book.douban.com/subject/37834101/"
-  },
-  {
-   "name": "“忠” 观念研究",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39038380/",
-   "source": "https://book.douban.com/subject/39038380/"
-  },
-  {
-   "name": "走过黎明",
-   "type": "书籍",
-   "rating": "",
+   "rating": "7.7",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38935543/",
-   "source": "https://book.douban.com/subject/38935543/"
+   "doubanLink": "https://book.douban.com/subject/38532617/",
+   "source": "https://book.douban.com/subject/38532617/"
   },
   {
-   "name": "晋经学史",
+   "name": "胡桃木农场笔记",
+   "type": "书籍",
+   "rating": "9.2",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38926072/",
+   "source": "https://book.douban.com/subject/38926072/"
+  },
+  {
+   "name": "宛如苦橙",
    "type": "书籍",
    "rating": "",
    "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/37234807/",
-   "source": "https://book.douban.com/subject/37234807/"
+   "doubanLink": "https://book.douban.com/subject/38995360/",
+   "source": "https://book.douban.com/subject/38995360/"
+  },
+  {
+   "name": "作家论",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38936841/",
+   "source": "https://book.douban.com/subject/38936841/"
+  },
+  {
+   "name": "提奥多罗斯",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38546023/",
+   "source": "https://book.douban.com/subject/38546023/"
+  },
+  {
+   "name": "吾友冬日可爱",
+   "type": "书籍",
+   "rating": "8.9",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38641040/",
+   "source": "https://book.douban.com/subject/38641040/"
   }
  ],
- "lastUpdated": "2026-12-24T09:38:55.677959+00:00"
+ "lastUpdated": "2026-12-25T03:15:46.548221+00:00"
 }

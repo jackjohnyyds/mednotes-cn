@@ -1,393 +1,383 @@
 {
  "items": [
   {
-   "pmid": "43233511",
-   "title": "Nurse-Led Remote Hypertension Monitoring and Medication Titration (HYPERCARE): Protocol for a Randomized Controlled Trial.",
-   "abstract": "Arterial hypertension is a leading global cause of premature mortality and a major risk factor for cardiovascular diseases. Nearly 25% of Canadian adults have hypertension, and up to 90% will develop hypertension over their lifetime. Despite effective therapies, hypertension remains frequently underrecognized, undertreated, and poorly controlled. A key contributor to inadequate control is therapeutic inertia, whereby antihypertensive medications are not initiated or intensified in a timely manner. Remote blood pressure (BP) monitoring combined with structured care pathways may enable earlier identification of uncontrolled BP and more timely medication titration. Nurse-led telemonitoring programs that incorporate transmitted home BP measurements and protocolized treatment algorithms may represent a scalable strategy to improve hypertension control. The primary objective is to determine whether a nurse-led remote hypertension monitoring and management program (HYPERCARE [Hypertension Care] program) improves ambulatory systolic BP compared with enhanced usual care. We will conduct a single-center, prospective, open-label, concealed-allocation, blinded-end point, superiority randomized controlled trial. One hundred adults with uncontrolled hypertension receiving care through outpatient cardiology clinics at the University of Ottawa Heart Institute will be enrolled and randomized (1:1 ratio) to either (1) the HYPERCARE program, consisting of an interactive home BP monitoring platform, automated transmission of BP readings, daily nurse review, and protocolized antihypertensive medication initiation or titration every 2 weeks using predefined medical directives, or (2) enhanced usual care, consisting of standardized hypertension education, access to a home BP monitor, and routine management by usual cardiovascular health care providers. The primary outcome is the mean 24-hour ambulatory systolic BP at 3 months, with the between-group treatment effect estimated using analysis of covariance adjusted for baseline ambulatory systolic BP. Secondary outcomes include achievement of BP targets, antihypertensive medication changes, patient-reported satisfaction, health care utilization, and feasibility and implementation measures. A 6-month ambulatory BP assessment will evaluate maintenance of intervention effects. Study findings will be disseminated through peer-reviewed publications and scientific conferences following completion of analyses. The study was approved by the Ottawa Health Sciences Network Research Ethics Board in February 2022. Recruitment was completed in July 2025. A total of 100 participants were randomized to the HYPERCARE intervention or enhanced usual care. Three-month follow-up assessments were completed in January 2026, and 6-month follow-up assessments were completed in July 2026. Formal outcome analyses are planned to begin in November 2026. Study findings are expected to be submitted for publication in January 2027. The HYPERCARE trial will evaluate the feasibility and preliminary effectiveness of a nurse-led remote hypertension monitoring and medication titration program integrated into routine cardiology care. If successful, this scalable model may improve BP control, enhance patient engagement, reduce therapeutic inertia, and inform broader implementation of remote hypertension management programs within Canadian health care systems.",
-   "journal": "JMIR research protocols",
-   "year": "2026",
-   "authors": [
-    "Javad Heshmati",
-    "Ashley Baldwin",
-    "Laura Duchesne",
-    "Evyanne Quirouette",
-    "Elizabeth Chan",
-    "Melih Basar",
-    "George Wells",
-    "Andrew Pipe",
-    "Kerri-Anne Mullen",
-    "Thais Coutinho",
-    "Hassan Mir"
-   ],
-   "doi": "10.2196/101106",
-   "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43233511/"
-  },
-  {
-   "pmid": "43233501",
-   "title": "Improving Patient-Centered and Socially Differentiated Health Care After Heart Transplantation Using a Digital Tool: Protocol for the Development, Feasibility Testing, and Evaluation of the mHTX APP Program.",
-   "abstract": "Recent studies in heart transplant recipients have documented that socioeconomic disadvantages and multimorbidity lead to higher use of health care services, poorer prognosis, a higher prevalence of nonadherence to pharmacotherapies, and reduced labor market participation. Heart transplant recipients and their relatives report that health care services are insufficiently patient-centered and poorly coordinated, emphasizing the importance of better-integrated and efficient health care. This study aims to develop a digital patient-centered and socially differentiated program designed to improve care coordination, adherence, and quality of care among heart transplant recipients and evaluate its feasibility, implementation, and effectiveness. This protocol describes the design and evaluation of a new digital patient-centered and socially differentiated program after heart transplantation (HTX) in Denmark. The new mHTX APP Program will contribute to improved effectiveness and efficacy of recommended multidisciplinary health care management. We will use a participatory approach to design and evaluate multicomponent interventions through the meaningful involvement of heart transplant recipients, their relatives, and health care professionals. Our national study is divided into 3 work packages (WPs): WP1, a design phase involving the development of the mobile health app, the patient-reported outcomes, and the case manager function; WP2, a feasibility study with 25 recipients and process evaluation within 1 month; and WP3, a randomized controlled trial including 200 recipients followed for 1 year. Effectiveness will be measured by cross-sectional health care use, health care costs, and adverse events, while efficacy will be assessed through adherence to pharmacotherapies, labor market participation, and quality of care. Data will be extracted from app login records, surveys, interviews, and national registries and linked through a unique personal identification number. Funding for the project was awarded by the Independent Research Fund Denmark in October 2024. The design phase (WP1) was initiated in 2025 and includes participatory co-design activities involving heart transplant recipients, their relatives, health care professionals, and other stakeholders. Recruitment for the feasibility study (WP2) was completed between May and June 2025. Findings from the feasibility study informed subsequent refinement of the intervention. Recruitment for the randomized controlled trial (WP3) commenced in September 2025, and follow-up assessments will continue until October 2027. Data analyses and dissemination of the main study findings are anticipated in 2028. The mHTX APP Program was developed to address challenges related to multimorbidity, socioeconomic inequities, and fragmented care after HTX through a patient-centered and socially differentiated approach. If demonstrated to be feasible and effective, the intervention may improve care coordination, patient involvement, adherence, and quality of care while supporting more equitable health care delivery.",
-   "journal": "JMIR research protocols",
-   "year": "2026",
-   "authors": [
-    "Rikke Elmose Mols",
-    "Kasper Rossing",
-    "Anna Str&#xf6;mberg",
-    "Tor Skibsted Clemmensen",
-    "Brian B L&#xf8;gstrup",
-    "Mette J&#xf6;nsson",
-    "Birgith Grove",
-    "Klaus Juul",
-    "Erzs&#xe9;bet Horv&#xe1;th-Puh&#xf3;",
-    "Ida Elisabeth H&#xf8;jskov",
-    "Hans Eiskj&#xe6;r"
-   ],
-   "doi": "10.2196/97721",
-   "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43233501/"
-  },
-  {
-   "pmid": "43234739",
-   "title": "Editorial: Simplifying strategy: Drug coated balloons for bifurcation PCI.",
-   "abstract": "",
-   "journal": "Cardiovascular revascularization medicine : including molecular interventions",
-   "year": "2026",
-   "authors": [
-    "Tanveer Rab"
-   ],
-   "doi": "10.1016/j.carrev.2026.12.001",
-   "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43234739/"
-  },
-  {
-   "pmid": "43234731",
-   "title": "Mitochondrial Ca 2+ signaling and cristae: an integrated network.",
-   "abstract": "Mitochondrial cristae are invaginations of the inner membrane that optimize oxidative phosphorylation and regulate metabolite exchange, apoptosis, and calcium signaling. Although cristae architecture and mitochondrial calcium handling have traditionally been studied separately, increasing evidence suggests they are intertwined. Here, we review how proteins affecting mitochondrial calcium handling, including mitochondrial calcium uptake 1, transmembrane BAX inhibitor motif containing 5, leucine zipper-EF-hand-containing transmembrane protein 1, mitochondrial sodium-calcium exchanger and transmembrane protein 65, influence cristae organization through three interconnected mechanisms: ion transport, interactions with regulators of cristae architecture, and proteolytic remodeling. For several of these proteins, the transported ion is still disputed, and we argue that part of their effect on cristae reflects monovalent cation and volume homeostasis rather than calcium transport itself. We discuss which effects are direct, which are secondary, and the implications for human disease.",
-   "journal": "Trends in cell biology",
-   "year": "2026",
-   "authors": [
-    "Iga Wasilewska",
-    "Ashraf Y Rangrez",
-    "Benjamin Gottschalk",
-    "Wolfgang F Graier",
-    "John W Elrod",
-    "Axel Methner"
-   ],
-   "doi": "10.1016/j.tcb.2026.11.006",
-   "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43234731/"
-  },
-  {
-   "pmid": "43234639",
-   "title": "From point to line: reshaping the perception and classification of cardiac diseases.",
-   "abstract": "",
-   "journal": "European journal of internal medicine",
-   "year": "2026",
-   "authors": [
-    "Andrea Rubboli",
-    "Dominick J Angiolillo",
-    "Pierre F Sabouret",
-    "Dan Atar"
-   ],
-   "doi": "10.1016/j.ejim.2026.107350",
-   "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43234639/"
-  },
-  {
-   "pmid": "43234777",
-   "title": "Early mortality in stage IV lung adenocarcinoma: A real-world Taiwanese cohort.",
-   "abstract": "Lung adenocarcinoma (LUAD) is one of the leading causes of death. The introduction of novel therapies in reducing early mortality remains unclear. We aim to identify the prognostic factors associated with early mortality in the era of targeted therapy and immunotherapy. Patients who were first diagnosed with stage IV LUAD between 2019 and 2021 were retrospectively included in this study. After excluding patients who did not receive any anti-cancer treatment, we compared variables including age, gender, ECOG performance status, BMI, smoking status, cancer stage, genetic mutations, PD-L1 expression, and treatment strategies between those who died within first three months of diagnosis and those who survived longer. A total of 781 patients were included in this study, with 7.8% died within three months, defined as early mortality. The early mortality rate was significantly higher in patients older than 65 years (OR 2.64, 95% CI 1.29-5.42, p = 0.008), ECOG &#x2265;2 (OR 5.54, 95% CI 2.99-10.2, p < 0.001), T4 stage (OR 3.31; 95% CI 1.11-9.91, p = 0.032), and without EGFR or ALK mutations (OR 2.24, 95% CI 1.25-4.00, p = 0.007). There was a trend toward higher three-month mortality in underweight patients (BMI<18.5&#x2009;kg/m 2), but this was not statistically significant. Among patients with wild-type LUAD, immunotherapy, whether administrated alone or combined with chemotherapy, did not improve the early mortality. The level of PD-L1 expression was not associated with the early mortality rate. Our findings show that elder age, poor performance status, T4 stage and absence of driver mutations having higher mortality within three months of diagnosis. The impact of PD-L1 expression and immunotherapy are not significant. This information may guide clinicians to early introduce the multidisciplinary intervention to improve the quality of life in patients at risk of early death.",
-   "journal": "Journal of the Chinese Medical Association : JCMA",
-   "year": "2026",
-   "authors": [
-    "Yu-Ting Lin",
-    "Ying-Ting Liao",
-    "Hsu-Ching Huang",
-    "Yen-Han Tseng",
-    "Chi-Lu Chiang",
-    "Yung-Hung Luo",
-    "Yuh-Min Chen",
-    "Chia-I Shen"
-   ],
-   "doi": "10.1097/JCMA.0000000000001460",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43234777/"
-  },
-  {
-   "pmid": "43234771",
-   "title": "Corrigendum to '349P Impact of the immunotherapy era on survival in lung adenocarcinoma patients with liver metastases': [ESMO Open. Volume 11, Supplement 3, April 2026, 106661].",
-   "abstract": "",
-   "journal": "ESMO open",
-   "year": "2026",
-   "authors": [
-    "M A A Ali",
-    "Y R Rotan",
-    "M M Salma",
-    "I N Elragaby",
-    "H A Eldib",
-    "M S H E Farag"
-   ],
-   "doi": "10.1016/j.esmoop.2026.108662",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43234771/"
-  },
-  {
-   "pmid": "43234729",
-   "title": "Evolving Management of Early-Stage dMMR/MSI-H Colon Cancer: Canadian Consensus Recommendations.",
-   "abstract": "MMR/MSI status has become central to the management of non-metastatic colon cancer, with implications extending from initial molecular assessment to perioperative treatment and recurrence prevention. Rapidly emerging data on neoadjuvant and adjuvant immune checkpoint inhibition, ctDNA-guided risk assessment, structured exercise, and biomarker-directed acetylsalicylic acid have expanded the therapeutic landscape while creating clinical questions not yet fully addressed by existing guidance. This Canadian multidisciplinary expert consensus provides 11 evidence-informed recommendations spanning molecular testing, surgery, perioperative systemic therapy, ctDNA, and strategies to reduce recurrence. The recommendations define current standards of care, identify settings where emerging evidence can reasonably inform practice, and highlight areas where management should remain individualized or within clinical trials.",
-   "journal": "Clinical colorectal cancer",
-   "year": "2026",
-   "authors": [
-    "Sharlene Gill",
-    "Eric Chen",
-    "Rachel Goodwin",
-    "Petr Kavan",
-    "Jason Park",
-    "Brandon S Sheffield",
-    "Stephanie Snow",
-    "Patricia A Tang",
-    "Joao Paulo Solar Vasconcelos"
-   ],
-   "doi": "10.1016/j.clcc.2026.11.004",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43234729/"
-  },
-  {
-   "pmid": "43234702",
-   "title": "Innate T-cell engineering: design, delivery, and therapy.",
-   "abstract": "Innate T cells, including &#x3b3;&#x3b4; T cells, mucosal-associated invariant T, and invariant natural killer T cells, combine rapid effector function with human leukocyte antigen-independent recognition, making them attractive candidates for broadly applicable immunotherapies. However, clinical translation has been limited by insufficient persistence and lack of precise control over activation. In recent years, advances in genetic engineering, including clustered regularly interspaced short palindromic repeats (CRISPR)-based editing, synthetic receptors, and programmable circuits, alongside innovations in biomaterials for targeted delivery, have begun to address these barriers. Platforms such as lipid nanoparticles, polymeric scaffolds, and cell-associated materials enable spatiotemporal control of activation and facilitate both ex vivo manufacturing and in situ programming. In this review, we examine emerging strategies for designing, delivering, and translating engineered innate T cells and highlight key opportunities to advance next-generation immunotherapies.",
-   "journal": "Trends in pharmacological sciences",
-   "year": "2026",
-   "authors": [
-    "Haochen Nan",
-    "Yuning Chen",
-    "Yichen Zhu",
-    "Yan-Ruide Li",
-    "Lili Yang"
-   ],
-   "doi": "10.1016/j.tips.2026.11.012",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43234702/"
-  },
-  {
-   "pmid": "43234701",
-   "title": "Emerging complexity of human pancreatic in vitro models.",
-   "abstract": "Although human in vitro models are becoming increasingly important for studying pancreatic development and disease, incomplete cellular maturation, limited cellular heterogeneity, and absent interorgan communication have constrained their physiological relevance and predictive value. Recent advances are addressing these limitations through strategies that promote and monitor &#x3b2;-cell maturation, generate heterogeneous endocrine and exocrine pancreatic cell populations, and recreate stromal, immune, and vascular microenvironments. In this review, we examine emerging human pancreatic in vitro models incorporating these features to investigate islet function and developmental and disease-related niches, model immunotherapy responses, and capture systemic metabolic and interorgan crosstalk. We also discuss how benchmarking against native human pancreas tissue can help evaluate the physiological relevance of these models. Together, these approaches help bridge the gap between reductionist cultures and in vivo physiology.",
-   "journal": "Trends in pharmacological sciences",
-   "year": "2026",
-   "authors": [
-    "Saga Bolund",
-    "Hans Clevers",
-    "Amanda Andersson-Rolf"
-   ],
-   "doi": "10.1016/j.tips.2026.11.007",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43234701/"
-  },
-  {
-   "pmid": "43233500",
-   "title": "Effect of a Mobile Cervical Cancer Screening Unit on Screening Completeness Among Women Living With HIV in a Semirural Area of Cameroon: Protocol for a Stepped-Wedge Cluster-Randomized Trial (OptiTri-EM Study).",
-   "abstract": "Cervical cancer (CC) remains a leading cause of cancer-related deaths among women in sub-Saharan Africa, especially among women living with HIV. Effective prevention strategies, such as human papillomavirus vaccination and screening, do exist, but implementation remains insufficient, particularly in remote areas where women face substantial barriers along the CC screening cascade. There is an urgent need for implementation research to identify effective screening strategies adapted to local contexts. This study aims to evaluate the implementation of a \"mobile unit\" and to compare its effectiveness with a \"centralized\" approach based at a reference center in delivering CC screening to women living with HIV in primary health units in Cameroon. This is a stepped-wedge cluster-randomized trial following a type 2 hybrid design, with a dual focus on intervention effectiveness and implementation outcomes. The primary effectiveness outcome is completion of all screening steps within 120 days. The implementation outcomes include the acceptability, adoption, feasibility, and sustainability of the intervention. The study will be conducted in 6 HIV clinics in the Western region of Cameroon over 8 periods of 10 weeks. Each clinic will begin by implementing the centralized CC screening strategy (standard of care) in which samples are processed in a reference laboratory and human papillomavirus-positive women are referred to a regional hospital for triage and treatment. The clinics will be switched at a random point in time to the intervention screening strategy, in which testing, triage, and treatment are provided on-site by a mobile unit. Mixed methods will be used to assess the screening implementation and to document the experience of the women and will be integrated following a convergent design. This study is funded by the Initiative and the ANRS-MIE (French National Agency for Research on AIDS and Viral Hepatitis and Emerging Infectious Diseases [Agence Nationale de Recherche sur le Sida et les H&#xe9;patites Virales, Maladies Infectieuses &#xc9;mergentes]). The trial has received approval from the National Ethics Committee of Cameroon, the International Agency for Research on Cancer (IARC) Ethics Committee, and the French Data Protection Authority (Commission Nationale de l'Informatique et des Libert&#xe9;s [CNIL]). As of manuscript submission, the baseline formative research has been completed, implementation strategies have been co-designed, and recruitment is underway. Dissemination in civil society and among decision-makers will be through workshops and policy briefs. Enrollment was completed in August 2026, and participant follow-up will be performed until to August 2027. This study aims to inform decision-makers about one possible screening strategy and thereby contribute to the elimination of CC. Its hybrid design allows for a comprehensive evaluation of the implementation processes and outcomes, alongside effectiveness outcomes.",
-   "journal": "JMIR research protocols",
-   "year": "2026",
-   "authors": [
-    "Jo&#xeb;lle Sobngwi",
-    "Andr&#xe9;-Pascal Goura",
-    "Mathieu Castry",
-    "Marie-Louise Ndongo",
-    "Gilles W Tankeu Happi",
-    "Farida Selmouni",
-    "Rita Clemence Daha Mekougeum",
-    "Keitly Mensah",
-    "Elise N&#xe9;d&#xe9;lec",
-    "Pierre DeBeaudrap"
-   ],
-   "doi": "10.2196/107874",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43233500/"
-  },
-  {
-   "pmid": "43234372",
-   "title": "Identifying populations at high risk for hepatocellular carcinoma in an era of declining viral hepatitis.",
-   "abstract": "The decline in viral hepatitis in countries such as Japan has changed the etiological distribution of hepatocellular carcinoma (HCC). Metabolic dysfunction-associated steatotic liver disease (MASLD) and alcohol-related liver disease account for an increasing proportion of cases. Patients with these conditions may receive regular medical care without advanced liver fibrosis being identified. Recent cohort studies have identified subgroups with MASLD whose HCC incidence may justify surveillance, but proposed thresholds vary and direct evidence of benefit in noncirrhotic populations remains limited. Drawing on epidemiological studies, clinical guidelines, and experience with hepatitis control in Japan, this article examines how chronic liver disease can be identified through existing health services. Detection of liver disease, fibrosis assessment, and eligibility for HCC surveillance are separate decisions. Routine laboratory data in diabetes clinics and primary care may prompt an initial fibrosis assessment, with further testing or specialist evaluation when indicated. Referral completion and follow-up require explicit clinical responsibility. Such an approach should complement, rather than replace, established surveillance for patients with cirrhosis and eligible patients with viral hepatitis. Evaluation should include detection of advanced fibrosis, appropriate participation in surveillance, stage at cancer diagnosis, treatment, costs, and harms. The choice of surveillance population and modality must reflect local epidemiology, available resources, and the likelihood that early diagnosis will benefit the patient.",
-   "journal": "Bioscience trends",
-   "year": "2026",
-   "authors": [
-    "Wei Tang"
-   ],
-   "doi": "10.5582/bst.2026.01330",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43234372/"
-  },
-  {
-   "pmid": "43234270",
-   "title": "A Vero cell-derived inactivated genotype 4 hepatitis E virus vaccine elicits protective humoral and cellular immunity in mice.",
-   "abstract": "Although a recombinant hepatitis E virus (HEV) vaccine is licensed, an inactivated whole-virion vaccine with the full antigenic structure is still needed. We produced an inactivated HEV (inHEV) vaccine from a swine-derived genotype 4 strain (KM01) in Vero cells and evaluated its immunogenicity and protection in mice. KM01 was passaged 17 times in Vero cells, purified and formaldehyde-inactivated; inactivation was confirmed in A549 cells. BALB/c mice received three intramuscular doses (30-240 &#x3bc;g) with aluminium hydroxide; humoral, neutralizing and Th1/Th2 responses were measured, and mice were challenged intravenously with live HEV. Protection was assessed by viral RNA, antigen, virus re-isolation and histology. Vaccination induced dose-dependent HEV-specific IgG and, at 240 &#x3bc;g, neutralizing antibodies (50% focus reduction neutralization titre, FRNT&#x2085;&#x2080;&#x202f;=&#x202f;1:512). Both CD4&#x207a;IFN-&#x3b3;&#x207a; (Th1) and CD4&#x207a;IL-4&#x207a; (Th2) cells increased, with a Th2 shift at the higher doses. The 120 and 240 &#x3bc;g doses gave complete protection, with no viral RNA, antigen or re-isolatable virus and no HEV-associated lesions; 30 and 60 &#x3bc;g were partially protective. A Vero cell-derived inactivated genotype 4 HEV vaccine is immunogenic and fully protective in mice and warrants further preclinical evaluation, including in non-human primates, before clinical development.",
-   "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
-   "year": "2026",
-   "authors": [
-    "Yuan Wang",
-    "Wanqiu Zhao",
-    "Chenchen Yang",
-    "Hua Qin",
-    "Yunlong Li",
-    "Wenhai Yu",
-    "Daqiao Wei",
-    "Fen Huang"
-   ],
-   "doi": "10.1016/j.ijid.2026.109327",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43234270/"
-  },
-  {
-   "pmid": "43234097",
-   "title": "Rewiring Small-RNA Genome Surveillance: The Emerging PIWI-piRNA Axis in HBV-Associated Hepatocarcinogenesis.",
-   "abstract": "Chronic hepatitis B virus (HBV) infection promotes hepatocellular carcinoma (HCC) through persistent inflammation, viral DNA integration and altered host regulation. PIWI-interacting RNAs (piRNAs) have attracted interest because they control transposable elements and gene expression in germ cells. Their contribution to HBV-associated HCC, however, remains uncertain. This review examines canonical piRNA biology, reported hepatic piRNA signatures and proposed links between HBV infection and PIWI pathway activity. We consider how integration, HBV X protein (HBx) and inflammatory signaling might alter small RNA production or function. Evidence from liver tissue, cell models and circulating extracellular vesicles supports further investigation, but sequence annotation alone does not establish PIWI-dependent activity. Several proposed oncogenic mechanisms are extrapolated from germline systems or other cancers and require testing in infected hepatocytes. We discuss infection-permissive hepatocyte cultures, liver organoids and HBx-transgenic mice as complementary experimental systems. Comparisons with hepatitis C virus and other oncogenic viruses further illustrate the need to distinguish PIWI expression from functional piRNA evidence. Circulating piRNA candidates may have diagnostic or prognostic value, while therapeutic approaches remain preclinical. Progress depends on biochemical confirmation of PIWI binding, controlled perturbation and rescue experiments, and independent validation in well-characterized HBV cohorts. The review identifies testable mechanisms and practical priorities for evaluating the proposed HBV-piRNA axis in liver cancer.",
-   "journal": "Annals of hepatology",
-   "year": "2026",
-   "authors": [
-    "Rujin Zhao",
-    "Xuying Chen",
-    "Yong Zhu",
-    "Yingke Xu",
-    "Xiaoshun Shen"
-   ],
-   "doi": "10.1016/j.aohep.2026.102510",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43234097/"
-  },
-  {
-   "pmid": "43233964",
-   "title": "Circadian disruption drives metabolic dysfunction-associated steatotic liver disease through a gut microbiota-bile acid-incretin axis.",
-   "abstract": "Circadian disruption is increasingly linked to metabolic dysfunction-associated steatotic liver disease (MASLD), yet the underlying mechanisms remain unclear. Here, we identify the gut microbiota as a causal mediator of circadian disruption-induced MASLD. Mechanistically, circadian disruption promotes Lepagella muris expansion, leading to bile salt hydrolase (BSH)-mediated depletion of the bile acid tauroursodeoxycholic acid (TUDCA). TUDCA competitively binds fatty acid-binding protein 5 (FABP5) in enteroendocrine cells. Its loss enables FABP5 to excessively sequester fatty acids, attenuating free fatty acid receptor-dependent secretion of the incretin hormones glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1). This dampened secretion triggers excessive intestinal lipid absorption, thereby driving hepatic steatosis. These microbial and metabolic signatures are recapitulated in rotating-shift workers and acute jet-lagged volunteers. Targeting this axis via BSH inhibition, TUDCA supplementation, or enhancement of incretin signaling ameliorates circadian disruption-induced MASLD in mice. These findings unveil a microbiota-metabolite-hormone axis linking circadian disruption to MASLD and highlight microbiome-informed strategies for disease prevention and treatment.",
-   "journal": "Cell host & microbe",
-   "year": "2026",
-   "authors": [
-    "Dekai Zheng",
-    "Zhixin Fang",
-    "Xuelian Gao",
-    "Changhao Cheng",
-    "Xun Wang",
-    "Ting Zhang",
-    "Xiaowu Bai",
-    "Tao Zuo",
-    "Yinghong Zhu",
-    "Xianhui Qin",
-    "Kangsen Yang",
-    "Xianglian Cai",
-    "Yuchuan Chen",
-    "Routing Wang",
-    "Ziyan Wang",
-    "Sheng Shen",
-    "Zhixian Lan",
-    "Huapeng Lin",
-    "Jun Yu",
-    "Jian Sun"
-   ],
-   "doi": "10.1016/j.chom.2026.11.015",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43233964/"
-  },
-  {
-   "pmid": "43234745",
-   "title": "Whole-Body Optoacoustic Tomography Unveils Shape-Directed Organ Targeting Dynamics of Gold Nanostars.",
-   "abstract": "Seedless gold nanostars (AuNS) are anisotropic plasmonic nanoparticles whose morphology can be tuned using Good's buffer-mediated synthesis, enabling strong near-infrared extinction for optoacoustic (photoacoustic) imaging and photothermal therapy. However, their rapid organ accumulation kinetics as well as intrinsic heterogeneity in size and anisotropy make their whole-body dynamics difficult to accurately predict or visualize using conventional in vivo imaging approaches. Hence, their end point biodistribution is commonly assessed by post-mortem ex vivo elemental analysis, which does not capture real-time organ tropism and trafficking dynamics. Here, we introduce whole-body single-sweep volumetric optoacoustic tomography (sSVOT) for high-resolution timelapse monitoring of early dynamic organ trafficking of three PEGylated AuNS formulations with distinct morphological profiles after intravenous administration. Compact, more isotropic AuNS displayed up to 3-fold faster accumulation kinetics in liver and spleen, and preferentially localized in the liver at the study end point. In contrast, AuNS with larger sizes and more anisotropic architectures showed slower organ deposition kinetics and preferential spleen localization. These findings demonstrate that the combined impact of hydrodynamic size, anisotropy, and morphological heterogeneity governs both the extent and kinetics of AuNS accumulation in the reticuloendothelial system. Importantly, this work establishes whole-body sSVOT as a powerful noninvasive approach for resolving real-time trafficking dynamics of AuNS, with broad applicability to other plasmonic nanoconstructs and theranostic agents, uncovering morphology engineering as a potential strategy toward organ-specific tuning of nanoparticle tropism.",
+   "pmid": "43239833",
+   "title": "A Pathologically Adaptive Conductive Microneedle Patch for Simultaneous Revascularization and Electrophysiological Restoration in Myocardial Infarction Therapy.",
+   "abstract": "The postinfarct myocardium is marked by microvascular collapse, excessive extracellular matrix (ECM) degradation, and electrical uncoupling. However, existing therapies rarely target these interconnected pathological changes in a comprehensive and adaptive way. Here, a pathologically adaptive conductive microneedle patch, termed GPD/Mcl-QK, is presented for integrated electrophysiological support and microenvironment-responsive therapeutic delivery. The patch comprises a conductive gelatin/polypyrrole/dopamine hydrogel substrate and penetrating microneedle tips loaded with engineered SH-Mcl-QK peptide. Through the combined effects of adhesive interfacial interactions and microneedle-mediated mechanical anchoring, the conductive hydrogel establishes stable integration with the epicardium and facilitates electrical coupling across the infarcted region. Meanwhile, elevated matrix metalloproteinase (MMP)-2/9 activity in ischemic myocardium triggers localized cleavage of the MMP-cleavable linker (Mcl) at the microneedle tips, enabling on-demand release of the vascular endothelial growth factor-mimetic peptide QK, with the potential to partially modulate localized ECM remodeling. In rats with myocardial infarction (MI), the GPD/Mcl-QK MN patch significantly promotes neovascularization, mitigates adverse ventricular remodeling, restores electrical conduction, and reduces susceptibility to arrhythmia. Collectively, this pathologically adaptive conductive microneedle patch enables coordinated vascular and electrical repair of infarcted myocardium through synergistic bioelectrical and biochemical regulation, providing an integrated bioengineering approach for cardiac repair.",
    "journal": "ACS nano",
    "year": "2026",
    "authors": [
-    "Rui Zhang",
-    "Xos&#xe9; Lu&#xed;s De&#xe1;n-Ben",
-    "Roman A Barmin",
-    "Georgios Mavrakis",
-    "Eva Remlova",
-    "Shataneek Banerjee",
-    "Sandeep Kumar Kalva",
-    "Sven Thor&#xf6;e-Boveleth",
-    "Dmitry N Chigrin",
-    "Eva Miriam Buhl",
-    "Anqi Guo",
-    "Niklas Lothmann",
-    "Bea Becker",
-    "Jens K&#xf6;hler",
-    "Fabian Kiessling",
-    "Twan Lammers",
-    "Roger M Pallares",
-    "Daniel Razansky"
+    "Jing Hong",
+    "Cihang Guo",
+    "Zhen Zhou",
+    "Tong Zhang",
+    "Yongkang Zhang",
+    "Keqiong Deng",
+    "Di Fan",
+    "Zhibing Lu",
+    "Wei-Hai Chen",
+    "Huanhuan Cai"
    ],
-   "doi": "10.1021/acsnano.6c19744",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43234745/"
+   "doi": "10.1021/acsnano.6c13946",
+   "field": "cardiology",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239833/"
   },
   {
-   "pmid": "43234180",
-   "title": "Context-Dependent Roles of CDK7 in Colon and Prostate Cancers: From Proliferation and Transcriptional Control to Tumor Progression and Therapeutic Challenges.",
-   "abstract": "Cyclin-dependent kinase 7 (CDK7) has emerged as an important regulator of cancer biology through its dual control of cell-cycle progression and RNA polymerase II (RNAPII)-dependent transcription. Acting within the CDK-activating kinase (CAK) complex and transcription factor IIH (TFIIH), CDK7 links proliferative signaling to transcriptional programs that support tumor-cell survival, adaptation, and disease progression. Increasing evidence indicates that the biological significance of CDK7 differs substantially between colon cancer (CC) and prostate cancer (PCa). In CC, CDK7 contributes to cell-cycle activation, oncogenic transcription, and primary tumor growth, while additional studies implicate its activity in cell-fate regulation, therapeutic response, and immune modulation. A single study has further suggested that CDK7 suppression may enhance epithelial-mesenchymal transition (EMT)-associated phenotypes and experimental liver colonization through the PKD1-Snail axis; however, the limited number of models and the use of an experimental colonization system restrict the generalizability of this observation. In PCa, CDK7 is closely linked to androgen receptor (AR)-dependent transcription through regulation of receptor cycling and Mediator complex subunit 1 (MED1) phosphorylation, with the strongest functional dependence observed in AR-active castration-resistant prostate cancer (CRPC). Human-tissue and transcriptomic analyses have associated CDK7 expression and pathway-related markers with advanced disease and biochemical recurrence, although total CDK7 expression alone has not demonstrated consistent prognostic or predictive value. These findings collectively characterize CDK7 as a context-dependent regulator rather than a uniformly acting oncogenic driver. This review synthesizes current evidence on the biological functions, disease-specific mechanisms, expression patterns, therapeutic implications, and resistance mechanisms of CDK7 in CC and PCa and discusses the potential of biomarker-guided CDK7 targeting in molecularly defined disease states.",
-   "journal": "The international journal of biochemistry & cell biology",
+   "pmid": "43239818",
+   "title": "PARTICIPATION IN EMERGENCY WORKS AT THE CHORNOBYL NPP AS THE RISK FACTOR FOR HYPERTENSIVE AND CORONARY HEART DISEASES ONSET.",
+   "abstract": "of this study was to analyse what factors influence the development of hypertensive (HHD) and ischemic heart diseases (IHD) considering the participation in emergency works (PEW) at the Chornobyl accident as one of the risk factors. There were 672 male emergency workers (EW) of the Chornobyl accident and 232 male unexposed persons (CG) under long-term medical supervision. Persons of groups had no signs of cardiovascular pathology or serious comorbid diseases before the Chornobyl accident. HHD and IHD were diagnosed or verified based on existing recommendations of American College of Cardiology and American Heart Association, European Society of Hypertension and European Society of Cardiology. Analysis of the cumulative morbidity on HHD and IHD using the Kaplan-Meier method showed that in EW these diseases developed at a younger age and at an earlier date after the Chornobyl accident if compared to CG. Using of Cox regression showed HHD development was significantly influenced by the fact of PEW, the patient's age at the time of the accident, total cholesterol content and the presence of IHD that preceded HHD. IHD onset was significantly influenced by four factors: PEW, age at the time of the accident, HHD preceded IHD and body mass index. PEW had the most powerful influence on HHD and IHD onset increasing the hazard ratio in 4.09 and 1.70 times respectively. The results of our analysis showed that PEW increased the risk of HHD and IHD development, which are realized over time and in combination together with other non-radiation risk factors. &#x41c;&#x435;&#x442;&#x430; &#x434;&#x43e;&#x441;&#x43b;&#x456;&#x434;&#x436;&#x435;&#x43d;&#x43d;&#x44f; &#x2013; &#x43f;&#x440;&#x43e;&#x430;&#x43d;&#x430;&#x43b;&#x456;&#x437;&#x443;&#x432;&#x430;&#x442;&#x438; &#x444;&#x430;&#x43a;&#x442;&#x43e;&#x440;&#x438;, &#x449;&#x43e; &#x432;&#x43f;&#x43b;&#x438;&#x432;&#x430;&#x44e;&#x442;&#x44c; &#x43d;&#x430; &#x440;&#x43e;&#x437;&#x432;&#x438;&#x442;&#x43e;&#x43a; &#x433;&#x456;&#x43f;&#x435;&#x440;&#x442;&#x43e;&#x43d;&#x456;&#x447;&#x43d;&#x43e;&#x457; &#x445;&#x432;&#x43e;&#x440;&#x43e;&#x431;&#x438; (&#x413;&#x425;) &#x442;&#x430; &#x456;&#x448;&#x435;&#x43c;&#x456;&#x447;&#x43d;&#x43e;&#x457; &#x445;&#x432;&#x43e;&#x440;&#x43e;&#x431;&#x438; &#x441;&#x435;&#x440;&#x446;&#x44f; (&#x406;&#x425;&#x421;), &#x440;&#x43e;&#x437;&#x433;&#x43b;&#x44f;&#x434;&#x430;&#x44e;&#x447;&#x438; &#x443;&#x447;&#x430;&#x441;&#x442;&#x44c; &#x432; &#x440;&#x43e;&#x431;&#x43e;&#x442;&#x430;&#x445; &#x437; &#x43b;&#x456;&#x43a;&#x432;&#x456;&#x434;&#x430;&#x446;&#x456;&#x457; &#x43d;&#x430;&#x441;&#x43b;&#x456;&#x434;&#x43a;&#x456;&#x432; &#x430;&#x432;&#x430;&#x440;&#x456;&#x457; (&#x41b;&#x41d;&#x410;) &#x43d;&#x430; &#x427;&#x43e;&#x440;&#x43d;&#x43e;&#x431;&#x438;&#x43b;&#x44c;&#x441;&#x44c;&#x43a;&#x456;&#x439; &#x410;&#x415;&#x421; &#x44f;&#x43a; &#x43e;&#x434;&#x438;&#x43d; &#x456;&#x437; &#x444;&#x430;&#x43a;&#x442;&#x43e;&#x440;&#x456;&#x432; &#x440;&#x438;&#x437;&#x438;&#x43a;&#x443;. &#x41c;&#x430;&#x442;&#x435;&#x440;&#x456;&#x430;&#x43b; &#x456; &#x43c;&#x435;&#x442;&#x43e;&#x434;&#x438;. &#x41f;&#x456;&#x434; &#x442;&#x440;&#x438;&#x432;&#x430;&#x43b;&#x438;&#x43c; &#x43c;&#x435;&#x434;&#x438;&#x447;&#x43d;&#x438;&#x43c; &#x441;&#x43f;&#x43e;&#x441;&#x442;&#x435;&#x440;&#x435;&#x436;&#x435;&#x43d;&#x43d;&#x44f;&#x43c; &#x43f;&#x435;&#x440;&#x435;&#x431;&#x443;&#x432;&#x430;&#x43b;&#x438; 672 &#x447;&#x43e;&#x43b;&#x43e;&#x432;&#x456;&#x43a;&#x438; &#x2013; &#x443;&#x447;&#x430;&#x441;&#x43d;&#x438;&#x43a;&#x438; &#x43b;&#x456;&#x43a;&#x432;&#x456;&#x434;&#x430;&#x446;&#x456;&#x457; &#x43d;&#x430;&#x441;&#x43b;&#x456;&#x434;&#x43a;&#x456;&#x432; &#x430;&#x432;&#x430;&#x440;&#x456;&#x457; &#x43d;&#x430; &#x427;&#x43e;&#x440;&#x43d;&#x43e;&#x431;&#x438;&#x43b;&#x44c;&#x441;&#x44c;&#x43a;&#x456;&#x439; &#x410;&#x415;&#x421; (&#x423;&#x41b;&#x41d;&#x410;) &#x442;&#x430; 232 &#x447;&#x43e;&#x43b;&#x43e;&#x432;&#x456;&#x43a;&#x438;, &#x44f;&#x43a;&#x456; &#x43d;&#x435; &#x437;&#x430;&#x437;&#x43d;&#x430;&#x43b;&#x438; &#x432;&#x43f;&#x43b;&#x438;&#x432;&#x443; &#x440;&#x430;&#x434;&#x456;&#x430;&#x446;&#x456;&#x457; (&#x43a;&#x43e;&#x43d;&#x442;&#x440;&#x43e;&#x43b;&#x44c;&#x43d;&#x430; &#x433;&#x440;&#x443;&#x43f;&#x430; &#x2013; &#x41a;&#x413;). &#x414;&#x43e; &#x43c;&#x43e;&#x43c;&#x435;&#x43d;&#x442;&#x443; &#x430;&#x432;&#x430;&#x440;&#x456;&#x457; &#x43d;&#x430; &#x427;&#x410;&#x415;&#x421; &#x432; &#x43e;&#x441;&#x456;&#x431; &#x43e;&#x431;&#x43e;&#x445; &#x433;&#x440;&#x443;&#x43f; &#x43d;&#x435; &#x431;&#x443;&#x43b;&#x43e; &#x43e;&#x437;&#x43d;&#x430;&#x43a; &#x441;&#x435;&#x440;&#x446;&#x435;&#x432;&#x43e;-&#x441;&#x443;&#x434;&#x438;&#x43d;&#x43d;&#x43e;&#x457; &#x43f;&#x430;&#x442;&#x43e;&#x43b;&#x43e;&#x433;&#x456;&#x457; &#x430;&#x431;&#x43e; &#x442;&#x44f;&#x436;&#x43a;&#x438;&#x445; &#x441;&#x443;&#x43f;&#x443;&#x442;&#x43d;&#x456;&#x445; &#x437;&#x430;&#x445;&#x432;&#x43e;&#x440;&#x44e;&#x432;&#x430;&#x43d;&#x44c;. &#x414;&#x456;&#x430;&#x433;&#x43d;&#x43e;&#x437; &#x413;&#x425; &#x442;&#x430; &#x406;&#x425;&#x421; &#x432;&#x441;&#x442;&#x430;&#x43d;&#x43e;&#x432;&#x43b;&#x44e;&#x432;&#x430;&#x43b;&#x438; &#x430;&#x431;&#x43e; &#x43f;&#x456;&#x434;&#x442;&#x432;&#x435;&#x440;&#x434;&#x436;&#x443;&#x432;&#x430;&#x43b;&#x438; &#x432;&#x456;&#x434;&#x43f;&#x43e;&#x432;&#x456;&#x434;&#x43d;&#x43e; &#x434;&#x43e; &#x447;&#x438;&#x43d;&#x43d;&#x438;&#x445; &#x440;&#x435;&#x43a;&#x43e;&#x43c;&#x435;&#x43d;&#x434;&#x430;&#x446;&#x456;&#x439; &#x410;&#x43c;&#x435;&#x440;&#x438;&#x43a;&#x430;&#x43d;&#x441;&#x44c;&#x43a;&#x43e;&#x457; &#x43a;&#x43e;&#x43b;&#x435;&#x433;&#x456;&#x457; &#x43a;&#x430;&#x440;&#x434;&#x456;&#x43e;&#x43b;&#x43e;&#x433;&#x456;&#x432;, &#x410;&#x43c;&#x435;&#x440;&#x438;&#x43a;&#x430;&#x43d;&#x441;&#x44c;&#x43a;&#x43e;&#x457; &#x430;&#x441;&#x43e;&#x446;&#x456;&#x430;&#x446;&#x456;&#x457; &#x441;&#x435;&#x440;&#x446;&#x44f;, &#x404;&#x432;&#x440;&#x43e;&#x43f;&#x435;&#x439;&#x441;&#x44c;&#x43a;&#x43e;&#x433;&#x43e; &#x442;&#x43e;&#x432;&#x430;&#x440;&#x438;&#x441;&#x442;&#x432;&#x430; &#x437; &#x433;&#x456;&#x43f;&#x435;&#x440;&#x442;&#x435;&#x43d;&#x437;&#x456;&#x457; &#x442;&#x430; &#x404;&#x432;&#x440;&#x43e;&#x43f;&#x435;&#x439;&#x441;&#x44c;&#x43a;&#x43e;&#x433;&#x43e; &#x442;&#x43e;&#x432;&#x430;&#x440;&#x438;&#x441;&#x442;&#x432;&#x430; &#x43a;&#x430;&#x440;&#x434;&#x456;&#x43e;&#x43b;&#x43e;&#x433;&#x456;&#x432;. &#x420;&#x435;&#x437;&#x443;&#x43b;&#x44c;&#x442;&#x430;&#x442;&#x438;. &#x410;&#x43d;&#x430;&#x43b;&#x456;&#x437; &#x43a;&#x443;&#x43c;&#x443;&#x43b;&#x44f;&#x442;&#x438;&#x432;&#x43d;&#x43e;&#x457; &#x437;&#x430;&#x445;&#x432;&#x43e;&#x440;&#x44e;&#x432;&#x430;&#x43d;&#x43e;&#x441;&#x442;&#x456; &#x43d;&#x430; &#x413;&#x425; &#x442;&#x430; &#x406;&#x425;&#x421; &#x437;&#x430; &#x43c;&#x435;&#x442;&#x43e;&#x434;&#x43e;&#x43c; &#x41a;&#x430;&#x43f;&#x43b;&#x430;&#x43d;&#x430;&#x2013;&#x41c;&#x435;&#x439;&#x435;&#x440;&#x430; &#x43f;&#x43e;&#x43a;&#x430;&#x437;&#x430;&#x432;, &#x449;&#x43e; &#x432; &#x433;&#x440;&#x443;&#x43f;&#x456; &#x423;&#x41b;&#x41d;&#x410; &#x446;&#x456; &#x437;&#x430;&#x445;&#x432;&#x43e;&#x440;&#x44e;&#x432;&#x430;&#x43d;&#x43d;&#x44f; &#x440;&#x43e;&#x437;&#x432;&#x438;&#x432;&#x430;&#x43b;&#x438;&#x441;&#x44f; &#x432; &#x43c;&#x43e;&#x43b;&#x43e;&#x434;&#x448;&#x43e;&#x43c;&#x443; &#x432;&#x456;&#x446;&#x456; &#x442;&#x430; &#x432; &#x431;&#x456;&#x43b;&#x44c;&#x448; &#x440;&#x430;&#x43d;&#x43d;&#x456; &#x442;&#x435;&#x440;&#x43c;&#x456;&#x43d;&#x438; &#x43f;&#x456;&#x441;&#x43b;&#x44f; &#x430;&#x432;&#x430;&#x440;&#x456;&#x457; &#x43d;&#x430; &#x427;&#x410;&#x415;&#x421; &#x43f;&#x43e;&#x440;&#x456;&#x432;&#x43d;&#x44f;&#x43d;&#x43e; &#x437; &#x43a;&#x43e;&#x43d;&#x442;&#x440;&#x43e;&#x43b;&#x44c;&#x43d;&#x43e;&#x44e; &#x433;&#x440;&#x443;&#x43f;&#x43e;&#x44e;. &#x417;&#x430;&#x441;&#x442;&#x43e;&#x441;&#x443;&#x432;&#x430;&#x43d;&#x43d;&#x44f; &#x440;&#x435;&#x433;&#x440;&#x435;&#x441;&#x456;&#x457; &#x41a;&#x43e;&#x43a;&#x441;&#x430; &#x43f;&#x440;&#x43e;&#x434;&#x435;&#x43c;&#x43e;&#x43d;&#x441;&#x442;&#x440;&#x443;&#x432;&#x430;&#x43b;&#x43e;, &#x449;&#x43e; &#x43d;&#x430; &#x440;&#x43e;&#x437;&#x432;&#x438;&#x442;&#x43e;&#x43a; &#x413;&#x425; &#x441;&#x442;&#x430;&#x442;&#x438;&#x441;&#x442;&#x438;&#x447;&#x43d;&#x43e; &#x437;&#x43d;&#x430;&#x447;&#x443;&#x449;&#x435; &#x432;&#x43f;&#x43b;&#x438;&#x432;&#x430;&#x43b;&#x438; &#x442;&#x430;&#x43a;&#x456; &#x447;&#x438;&#x43d;&#x43d;&#x438;&#x43a;&#x438;: &#x443;&#x447;&#x430;&#x441;&#x442;&#x44c; &#x432; &#x41b;&#x41d;&#x410;, &#x432;&#x456;&#x43a; &#x43f;&#x430;&#x446;&#x456;&#x454;&#x43d;&#x442;&#x430; &#x43d;&#x430; &#x43c;&#x43e;&#x43c;&#x435;&#x43d;&#x442; &#x430;&#x432;&#x430;&#x440;&#x456;&#x457;, &#x437;&#x430;&#x433;&#x430;&#x43b;&#x44c;&#x43d;&#x438;&#x439; &#x440;&#x456;&#x432;&#x435;&#x43d;&#x44c; &#x445;&#x43e;&#x43b;&#x435;&#x441;&#x442;&#x435;&#x440;&#x438;&#x43d;&#x443; &#x432; &#x43a;&#x440;&#x43e;&#x432;&#x456; &#x442;&#x430; &#x43d;&#x430;&#x44f;&#x432;&#x43d;&#x456;&#x441;&#x442;&#x44c; &#x406;&#x425;&#x421;, &#x449;&#x43e; &#x43f;&#x435;&#x440;&#x435;&#x434;&#x443;&#x432;&#x430;&#x43b;&#x430; &#x440;&#x43e;&#x437;&#x432;&#x438;&#x442;&#x43a;&#x443; &#x413;&#x425;. &#x41d;&#x430; &#x432;&#x438;&#x43d;&#x438;&#x43a;&#x43d;&#x435;&#x43d;&#x43d;&#x44f; &#x406;&#x425;&#x421; &#x441;&#x442;&#x430;&#x442;&#x438;&#x441;&#x442;&#x438;&#x447;&#x43d;&#x43e; &#x437;&#x43d;&#x430;&#x447;&#x443;&#x449;&#x435; &#x432;&#x43f;&#x43b;&#x438;&#x432;&#x430;&#x43b;&#x438; &#x447;&#x43e;&#x442;&#x438;&#x440;&#x438; &#x444;&#x430;&#x43a;&#x442;&#x43e;&#x440;&#x438;: &#x443;&#x447;&#x430;&#x441;&#x442;&#x44c; &#x432; &#x41b;&#x41d;&#x410;, &#x432;&#x456;&#x43a; &#x43d;&#x430; &#x43c;&#x43e;&#x43c;&#x435;&#x43d;&#x442; &#x430;&#x432;&#x430;&#x440;&#x456;&#x457;, &#x43d;&#x430;&#x44f;&#x432;&#x43d;&#x456;&#x441;&#x442;&#x44c; &#x413;&#x425; (&#x449;&#x43e; &#x43f;&#x435;&#x440;&#x435;&#x434;&#x443;&#x432;&#x430;&#x43b;&#x430; &#x406;&#x425;&#x421;) &#x442;&#x430; &#x456;&#x43d;&#x434;&#x435;&#x43a;&#x441; &#x43c;&#x430;&#x441;&#x438; &#x442;&#x456;&#x43b;&#x430;. &#x423;&#x447;&#x430;&#x441;&#x442;&#x44c; &#x432; &#x41b;&#x41d;&#x410; &#x43c;&#x430;&#x43b;&#x430; &#x43d;&#x430;&#x439;&#x431;&#x456;&#x43b;&#x44c;&#x448; &#x432;&#x438;&#x440;&#x430;&#x436;&#x435;&#x43d;&#x438;&#x439; &#x432;&#x43f;&#x43b;&#x438;&#x432; &#x43d;&#x430; &#x440;&#x43e;&#x437;&#x432;&#x438;&#x442;&#x43e;&#x43a; &#x413;&#x425;&#x421; &#x442;&#x430; &#x406;&#x425;&#x421;, &#x43f;&#x456;&#x434;&#x432;&#x438;&#x449;&#x443;&#x44e;&#x447;&#x438; &#x441;&#x43f;&#x456;&#x432;&#x432;&#x456;&#x434;&#x43d;&#x43e;&#x448;&#x435;&#x43d;&#x43d;&#x44f; &#x440;&#x438;&#x437;&#x438;&#x43a;&#x443; &#x443; 4,09 &#x442;&#x430; 1,70 &#x440;&#x430;&#x437;&#x430; &#x432;&#x456;&#x434;&#x43f;&#x43e;&#x432;&#x456;&#x434;&#x43d;&#x43e;. &#x412;&#x438;&#x441;&#x43d;&#x43e;&#x432;&#x43e;&#x43a;. &#x420;&#x435;&#x437;&#x443;&#x43b;&#x44c;&#x442;&#x430;&#x442;&#x438; &#x43d;&#x430;&#x448;&#x43e;&#x433;&#x43e; &#x430;&#x43d;&#x430;&#x43b;&#x456;&#x437;&#x443; &#x441;&#x432;&#x456;&#x434;&#x447;&#x430;&#x442;&#x44c;, &#x449;&#x43e; &#x443;&#x447;&#x430;&#x441;&#x442;&#x44c; &#x432; &#x41b;&#x41d;&#x410; &#x43f;&#x456;&#x434;&#x432;&#x438;&#x449;&#x443;&#x454; &#x440;&#x438;&#x437;&#x438;&#x43a; &#x440;&#x43e;&#x437;&#x432;&#x438;&#x442;&#x43a;&#x443; &#x413;&#x425; &#x442;&#x430; &#x406;&#x425;&#x421;; &#x446;&#x435;&#x439; &#x440;&#x438;&#x437;&#x438;&#x43a; &#x440;&#x435;&#x430;&#x43b;&#x456;&#x437;&#x443;&#x454;&#x442;&#x44c;&#x441;&#x44f; &#x437; &#x447;&#x430;&#x441;&#x43e;&#x43c; &#x443; &#x43f;&#x43e;&#x454;&#x434;&#x43d;&#x430;&#x43d;&#x43d;&#x456; &#x437; &#x456;&#x43d;&#x448;&#x438;&#x43c;&#x438; (&#x43d;&#x435;&#x440;&#x430;&#x434;&#x456;&#x430;&#x446;&#x456;&#x439;&#x43d;&#x438;&#x43c;&#x438;) &#x444;&#x430;&#x43a;&#x442;&#x43e;&#x440;&#x430;&#x43c;&#x438; &#x440;&#x438;&#x437;&#x438;&#x43a;&#x443;.",
+   "journal": "Problemy radiatsiinoi medytsyny ta radiobiolohii",
    "year": "2026",
    "authors": [
-    "Tareq Nayef AlRamadneh",
-    "Moamin Mohammad Khdir",
-    "G PadmaPriya",
-    "Jitendra Narayan Senapati",
-    "Salony Mittal",
-    "Deepika Kapoor",
-    "Asan Frhan Awad",
-    "Doniyor Umarov"
+    "D A Belyi",
+    "O M Nastina",
+    "N V Kursina",
+    "G V Sydorenko",
+    "O D Bazyka",
+    "D A Bazyka"
    ],
-   "doi": "10.1016/j.biocel.2026.107098",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43234180/"
+   "doi": "10.33145/2304-8336-2026-31-244-254",
+   "field": "cardiology",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239818/"
   },
   {
-   "pmid": "43234139",
-   "title": "Trophoblast-Specific Microsomal Triglyceride Transfer Protein Is Not Required for Fetal Development in Mice.",
-   "abstract": "Microsomal triglyceride transfer protein (MTP) facilitates the assembly of apolipoprotein B (apoB)-containing lipoproteins and plays essential roles in intestinal lipid absorption and hepatic lipid redistribution. Global ablation of the Mttp gene causes embryonic lethality in mice. MTP is expressed in placental trophoblasts, which assemble and secrete apoB-containing lipoproteins; however, the role of trophoblast MTP in fetal development remains unclear. To address this question, we generated trophoblast-specific Mttp knockout (Tr-Mttp -/- ) mice by crossing Mttp fl/fl lmice with mice expressing Cre recombinase under the control of trophoblast-specific regulatory sequences from the human Cyp19a1 gene. Trophoblast-specific Mttp ablation was confirmed by in situ hybridization, quantitative PCR, and immunoblotting. MTP mRNA expression in the yolk sac and embryo, and maternal liver was unaffected. Trophoblast-specific MTP ablation did not alter placental apoB expression, embryo development, litter size, sex distribution, or postnatal growth. These findings indicate that trophoblast MTP is not essential for fetal development in mice.",
-   "journal": "Journal of lipid research",
+   "pmid": "43239788",
+   "title": "NLRP3 co-activates IRF3 through an inflammasome-independent mechanism to facilitate antiviral innate immunity.",
+   "abstract": "The NOD-like receptor protein 3 (NLRP3) is the core sensor of the NLRP3 inflammasome, a central driver of inflammatory responses. Here, we report a non-canonical role for NLRP3 as a transcriptional co-activator of interferon regulatory factor 3 (IRF3), thereby enhancing antiviral immunity independently of inflammasome assembly. Mechanistically, NLRP3 binds to IRF3, disrupting its autoinhibitory conformation to facilitate phosphorylation and nuclear translocation. NLRP3 translocates to the nucleus, where it co-occupies the Ifnb promoter with IRF3, and boosts type I interferon (IFN-I) production, revealing an NLRP3-assisted priming step in the IRF3 activation cascade. Nlrp3 deficiency impairs IFN-I responses and exacerbates disease in models of viral infection. These findings extend the paradigm of NLRP3 as a nuclear transcriptional co-factor to antiviral innate immunity via IRF3. The mechanistic segregation of this function from inflammasome activity redefines NLRP3 as a versatile immune regulator and supports selectively targeting this co-activation function in IFN-I-driven diseases.",
+   "journal": "Cell reports",
    "year": "2026",
    "authors": [
-    "Atrayee Chattopadhyay",
-    "Youn-Kyung Kim",
-    "Bhargavi Gangula",
-    "Gustavo Leone",
-    "Loredana Quadro",
-    "M Mahmood Hussain"
+    "Wenbo Liang",
+    "Wei Wang",
+    "Rong Xu",
+    "Qi Li",
+    "Ying Qin",
+    "Yue Fu",
+    "Chengjiang Gao",
+    "Chunyuan Zhao",
+    "Hui Song",
+    "Wei Zhao"
    ],
-   "doi": "10.1016/j.jlr.2026.101237",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43234139/"
+   "doi": "10.1016/j.celrep.2026.118542",
+   "field": "cardiology",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239788/"
   },
   {
-   "pmid": "43234138",
-   "title": "TNF-&#x3b1; Couples Intestinal Lipid Accumulation to Ferroptotic Injury in Crohn's Disease.",
-   "abstract": "Inflammatory bowel disease (IBD) involves epithelial metabolic dysfunction alongside immune dysregulation, yet how inflammation disrupts lipid homeostasis and promotes ferroptosis remains unclear. Here, we integrated postprandial metabolic profiling of patients with Crohn's disease (CD) before and after anti-TNF therapy with lipidomic and functional analyses. Anti-TNF therapy enhanced postprandial chylomicron triglyceride (TG) export. Lipidomics revealed increased TG and phospholipid enrichment in circulating chylomicrons after treatment, whereas ileal CD lesions exhibited TG and polyunsaturated fatty acid (PUFA) accumulation. Mechanistically, TNF-&#x3b1; induced lipid droplet accumulation, PUFA remodeling, mitochondrial superoxide production, and lipid peroxidation in intestinal epithelial cells (IECs), increasing susceptibility to ferroptosis. In small intestinal organoids derived from APOB KikGR reporter mice, TNF-&#x3b1; reduced APOB expression alongside lipid accumulation. Moreover, pharmacological inhibition of microsomal triglyceride transfer protein with lomitapide recapitulated TNF-&#x3b1;-induced lipid accumulation and increased ferroptosis susceptibility, supporting a functional link between impaired lipid export and ferroptotic vulnerability. Integrative analyses further identified a TNF-&#x3b1;-associated ferroptosis regulatory network involving SELENOP, CHAC1, and ISG20, whose expression was suppressed by TNF-&#x3b1; and partially restored following anti-TNF therapy. Collectively, these findings uncover an inflammation-lipid export-ferroptosis axis linking TNF-&#x3b1;-mediated impairment of intestinal lipid transport to epithelial lipid accumulation and ferroptotic vulnerability. They further suggest that anti-TNF therapy may protect epithelial homeostasis beyond immunosuppression, highlighting lipid export and ferroptosis regulation as potential therapeutic targets in CD.",
-   "journal": "Journal of lipid research",
+   "pmid": "43239684",
+   "title": "Heart Failure - A Binary Classification For Clinical Clarity.",
+   "abstract": "The 2026 European Society of Cardiology guidelines simplify heart failure classification into two phenotypes: heart failure with reduced ejection fraction (HFrEF; left ventricular ejection fraction [LVEF] <50%) and heart failure with preserved ejection fraction (HFpEF; LVEF &#x2265;50%). This Viewpoint examines the evolution, evidential basis and clinical implications of this change. While the revised classification offers a welcome practical framework for care, drug-specific evidence, clinical heterogeneity and longitudinal assessment remain central. Its value should be evaluated through treatment uptake, optimisation, persistence and patient outcomes in clinical practice.",
+   "journal": "ESC heart failure",
    "year": "2026",
    "authors": [
-    "Yu Gu",
-    "Huanya Yang",
-    "Wei Dan",
-    "Jiaqi Wu",
-    "Xiao Tong",
-    "Yingli Jia",
-    "Jingyi Gong",
-    "Jindian Xu",
-    "Weiwei Chen",
-    "Mengxia Hu",
-    "Mengying Du",
-    "Jianwen Mao",
-    "Hua-Hua Liu",
-    "Mingxia Gao",
-    "Hao Wu",
-    "Huilin Yu",
-    "Xingxing Kong",
-    "Li-Hao Huang"
+    "Henry Oluwasefunmi Savage",
+    "Archana Ganapathy",
+    "Samantha Langley",
+    "Peter Watters",
+    "Andrew Chisom Madu",
+    "Jason N Dungu",
+    "Anthony D Dimarco"
    ],
-   "doi": "10.1016/j.jlr.2026.101236",
+   "doi": "10.1093/eschf/xvag317",
+   "field": "cardiology",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239684/"
+  },
+  {
+   "pmid": "43239639",
+   "title": "The therapeutic potential of Magnolol in preeclampsia based on bioinformatics, network pharmacology, and machine learning analyses.",
+   "abstract": "To investigate the potential role and molecular mechanisms of Magnolol, a natural compound, in preeclampsia&#xa0;(PE). This study consisted of two distinct parts. First, integrated bioinformatics, network pharmacology, and machine learning were employed to identify the targets of Magnolol in PE. The binding affinity of Magnolol with the core target was further verified through molecular docking and molecular dynamics simulation. Second, in&#xa0;vitro experiments were conducted using a hypoxia/reoxygenation (H/R) cellular injury model on human placental trophoblast cells to validate the computational predictions. The effects of Magnolol and its core target were evaluated through Cell Counting Kit-8 (CCK-8) assays, western blot analysis, flow cytometry, quantitative reverse transcription polymerase chain reaction (qRT-PCR), and oxidative stress marker&#xa0;kits. In the in silico analysis, 37 overlapping targets of Magnolol and PE were identified, enriched in PI3K-Akt and MAPK signaling pathways. Machine learning screened ADAMTS5 as the core candidate target with significant upregulation in PE samples. Molecular docking showed stable Magnolol-ADAMTS5 binding (affinity=-7.5&#x202f;kcal/mol), further validated by molecular dynamics simulation. In the in&#xa0;vitro validation, Magnolol reversed H/R-induced viability decline and ADAMTS5 upregulation in HTR-8/SVneo cells. It also inhibited H/R-triggered apoptosis, elevated IL-6, TNF-&#x3b1; and MDA levels, and restored reduced SOD and GSH-Px activities; ADAMTS5 overexpression markedly abrogated these protective effects. This study reveals that Magnolol mitigates H/R injury in placental trophoblast cells by targeting ADAMTS5 to suppress inflammatory responses and oxidative stress, providing new theoretical support for Magnolol as a potential therapeutic agent for&#xa0;PE.",
+   "journal": "Journal of perinatal medicine",
+   "year": "2026",
+   "authors": [
+    "Rong Chen",
+    "Jin Yu",
+    "Linjun Wang",
+    "Xin Song",
+    "Zhen Liu"
+   ],
+   "doi": "10.1515/jpm-2026-0276",
+   "field": "cardiology",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239639/"
+  },
+  {
+   "pmid": "43239989",
+   "title": "Membrane-Anchored Aza-BODIPY Photosensitizers via Bioorthogonal Chemistry for Pyroptosis-Inducing Anticancer Photodynamic Therapy.",
+   "abstract": "To overcome the off-target toxicity and poor tumor specificity of conventional photosensitizers (PSs), we designed two aza-BODIPY PSs bearing azide or DBCO groups (AZB-N3 and AZB-DBCO) to explore membrane anchoring via metabolic glycoengineering. Among them, AZB-N3 displayed superior photophysical properties, precise membrane-targeting capability, and potent phototoxicity across multiple cancer cell lines (IC50 < 6.6 nM) upon light irradiation. Mechanistically, membrane-anchored AZB-N3 efficiently triggered pyroptosis, as evidenced by gasdermin D (GSDMD) cleavage, caspase-1 activation, and substantial release of inflammatory cytokines. In vivo, AZB-N3 demonstrated prolonged tumor retention and significant tumor suppression at an intravenous dose of 2 mg/kg upon low-dose light irradiation (27 J/cm2, &#x3bb; = 660 nm), outperforming the clinically used Ce6 and our previously developed BDP 4. Moreover, AZB-N3 elicited a strong antitumor immune response characterized by increased intratumoral infiltration of CD4+ and CD8+ T cells.",
+   "journal": "Journal of medicinal chemistry",
+   "year": "2026",
+   "authors": [
+    "Mei Hu",
+    "Wanyue Li",
+    "Yanqin Liu",
+    "Shasha Wang",
+    "Lijuan Chen",
+    "Rufeng Jia",
+    "Meiyun Wang"
+   ],
+   "doi": "10.1021/acs.jmedchem.6c02952",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239989/"
+  },
+  {
+   "pmid": "43239850",
+   "title": "A pH-Responsive Lentinan/ZIF-8 Nanocomposite for Intranasal Delivery of Ovalbumin and Enhanced Immune Responses.",
+   "abstract": "Developing effective intranasal vaccines requires potent adjuvants capable of overcoming mucosal barriers and triggering robust immune responses. In this study, a lentinan (LNT)/zeolitic imidazolate framework-8 (ZIF-8) nanocomposite loaded with ovalbumin (OVA) was synthesized via a one-pot method. The nanoparticles were characterized by SEM, DLS, zeta potential, FT-IR, and XRD, and pH-dependent antigen release was evaluated in vitro. Intranasal immunization efficacy and biosafety were assessed in mice by measuring antigen-specific antibodies, cytokines, organ indices, and histopathology. The nanocomposite exhibited uniform polyhedral morphology and good dispersibility. LNT and OVA were predominantly loaded via surface adsorption and defect sites without disrupting the ZIF-8 crystal structure, as confirmed by XRD and zeta potential analysis. The system displayed pH-responsive OVA release, with 86.65% released at pH 5.5 versus 26.37% at pH 7.4 over 24 h. Notably, the nanocomposite significantly enhanced OVA-specific IgG, sIgA, and cytokine responses (IL-6, TNF-&#x3b1;, IFN-&#x3b3;), achieving efficacy comparable to Freund's complete adjuvant. No obvious toxicity or tissue damage was observed in major organs. The LNT@ZIF-8 nanocomposite represents a promising pH-responsive platform for intranasal antigen delivery and immune enhancement.",
+   "journal": "Macromolecular bioscience",
+   "year": "2027",
+   "authors": [
+    "Yuanhong Ge",
+    "Yunbo Ge",
+    "Wei Lu",
+    "Qian Liu",
+    "Zihao Wang",
+    "Yating Wang",
+    "Ruihua Guo",
+    "Wenhui Wu",
+    "Min Yang",
+    "Chaoyan Zhang"
+   ],
+   "doi": "10.1002/mabi.70304",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239850/"
+  },
+  {
+   "pmid": "43239847",
+   "title": "A 30-Year-Old Male Pediatrician With Documented Complete Vaccination History and Laboratory-Confirmed Breakthrough Measles With Respiratory Involvement During a Measles Outbreak in Mexico.",
+   "abstract": "BACKGROUND The global resurgence of measles has been accompanied by reports of breakthrough infection in previously immunized individuals, including healthcare personnel. Breakthrough measles can present with attenuated or atypical findings, but the clinical spectrum in fully vaccinated adults remains incompletely characterized. During outbreaks, documenting laboratory-confirmed cases in vaccinated healthcare workers is clinically relevant. CASE REPORT We describe a 30-year-old male pediatrician with a fully vaccinated history for measles, including 2 childhood doses and a measles-rubella booster in 2017, who developed measles after occupational exposure to an unvaccinated 6-year-old patient. Six days after exposure, he developed fever and a cephalocaudal maculopapular rash, followed by progressive systemic and respiratory symptoms, including cough, pharyngitis, and mild pain on breathing. On day 9, a room-air oxygen saturation of 92% prompted brief supplemental oxygen and short inpatient observation. Chest auscultation was normal, and thus chest radiography was not performed. Oxygenation improved rapidly with supportive care. Measles virus RNA was detected by real-time reverse-transcription polymerase chain reaction in a pharyngeal swab. He received supportive care, was hospitalized for 2 days, and recovered fully after 2 weeks of follow-up, with no documented complications or secondary cases among monitored contacts. CONCLUSIONS This case provides a descriptive, laboratory-confirmed example of breakthrough measles in a fully vaccinated healthcare worker during an active outbreak. Although these observations are consistent with partial or waning immunity, the exact mechanism of vaccine failure could not be established because pre-exposure measles serology and viral genotyping were not performed. Serological surveillance or targeted booster strategies for healthcare personnel should be regarded as context-dependent considerations requiring support from broader epidemiologic and serologic evidence.",
+   "journal": "The American journal of case reports",
+   "year": "2026",
+   "authors": [
+    "Mar&#xed;a Julieta C&#xe1;rdenas de Luna",
+    "Mar&#xed;a Fernanda Hern&#xe1;ndez V&#xe1;squez",
+    "Nidia Leon Sicairos",
+    "Adrian Canizalez Roman",
+    "Uriel A Angulo-Zamudio",
+    "Jorge Velazquez-Roman",
+    "Hector Flores-Villase&#xf1;or",
+    "Erika Acosta-Smith",
+    "Julio Enrique Casta&#xf1;eda-Delgado",
+    "Juan Carlos Borrego-Moreno"
+   ],
+   "doi": "10.12659/AJCR.954333",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239847/"
+  },
+  {
+   "pmid": "43239602",
+   "title": "The Immunomodulatory and Angiogenic Properties of Echinococcus spp. Extracellular Vesicles: A Systematic Review Towards Therapeutic Applications.",
+   "abstract": "Background: Human echinococcosis is a neglected zoonotic disease caused by larval stages of Echinococcus species. These parasites release a variety of excretory/secretory products, including Extracellular Vehicles (EVs) that play key roles in host-parasite communication and immune modulation. EVs carry diverse biomolecules capable of altering host immune responses, influencing angiogenesis, and facilitating parasite survival. Therefore, this systematic review was conducted to gathering studies that explain the role of parasite-derived EVs in host immune modulation and pathogenesis during human echinococcosis. Material and Methods: This systematic review was conducted based on the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines in PubMed, ScienceDirect, Web of Science, and Scopus databases along with Google Scholar for supplementary verification. Furthermore, the methodological quality of in vivo studies was assessed using SYRCLE's RoB tool. Results: A total of 511 records were identified through databases. Before screening, 45 duplicate records were removed. The remaining 466 records were screened. Based on publication type, 162 records were excluded, comprising 44 books and book chapters, 115 review articles, and 3 short surveys. A further 262 records were excluded after reviewing their titles and abstracts. This left 42 reports sought for retrieval and assessed for full-text eligibility. Consequently, a total of 16 studies (8 in vivo studies and 11 in vitro studies) met the inclusion criteria and were included in this review. Conclusions: The results demonstrate that these two aspects of tumor-like immunomodulation and the pro-angiogenic signaling properties of Echinococcus EVs may be similar. These similarities could act as the foundation for developing cancer immunotherapies or mitigating the problem of excessive inflammation associated with some cancers by repackaging the potent immunosuppressive complex, allowing for using them as targeted therapies.",
+   "journal": "Tropical medicine and infectious disease",
+   "year": "2026",
+   "authors": [
+    "Bahareh Basirpour",
+    "Shahabeddin Sarvi",
+    "Shirzad Gholami",
+    "Hossein Yousofi Darani",
+    "Mitra Sadeghi",
+    "Somayeh Ahmadi",
+    "Amir Maleksabet",
+    "Bahman Rahimi Esboei",
+    "Saeid Taghiloo",
+    "Seyed Abdollah Hosseini"
+   ],
+   "doi": "10.3390/tropicalmed11120348",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239602/"
+  },
+  {
+   "pmid": "43239583",
+   "title": "Antigen-Specific Tolerogenic Vaccination for Autoimmune Thyroid Diseases: Current Progress and Translational Challenges.",
+   "abstract": "Autoimmune thyroid diseases (AITDs), comprising Graves' disease (GD) and Hashimoto's thyroiditis (HT), are the most prevalent organ-specific autoimmune disorders. Conventional therapies, namely antithyroid drugs, radioiodine, surgery and levothyroxine, restore thyroid hormone levels but do not reset the underlying loss of tolerance, so relapse after drug withdrawal and lifelong replacement remain major clinical burdens. Antigen-specific tolerogenic vaccination offers a disease-modifying alternative: soluble, processing-independent peptides presented by resting antigen-presenting cells without adjuvant re-educate autoreactive CD4+ T cells toward deletion, anergy or regulatory differentiation while sparing protective immunity. This review outlines the rationale of this strategy, the principal thyroid autoantigens and their HLA class II restrictions, and the platforms derived from it. In GD, soluble TSHR-derived apitopes suppressed the induction of pathogenic anti-TSHR responses in humanized models and advanced to a completed first-in-human phase I trial of ATX-GD-59, which is the only clinical evidence for antigen-specific tolerogenic vaccination in AITD to date and showed a favorable short-term safety profile together with exploratory hormonal and serological observations. Cyclic TSHR peptides, tolerogenic dendritic cells, regulatory T-cell products and mucosal delivery remain pre-clinical. We then contrast the divergent translational status of GD and HT, discuss the obstacles limiting clinical implementation, including HLA and epitope coverage, the absence of validated biomarkers of tolerogenesis, formulation constraints and the inflammatory thyroid microenvironment, and outline priorities for next-generation tolerogenic vaccines.",
+   "journal": "Vaccines",
+   "year": "2026",
+   "authors": [
+    "Yang Yu",
+    "Yingshuo Zhong",
+    "Yue Zhao",
+    "Jingjing Liu"
+   ],
+   "doi": "10.3390/vaccines14121098",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239583/"
+  },
+  {
+   "pmid": "43239843",
+   "title": "Risk of hepatocellular carcinoma after HCV eradication: evidence of hidden cirrhosis in a real-world cohort.",
+   "abstract": "Direct-acting antivirals (DAAs) have revolutionized hepatitis C virus (HCV) treatment. However, hepatocellular carcinoma (HCC) risk persists after sustained virological response (SVR), particularly in patients with advanced fibrosis. This retrospective study evaluated HCC incidence and associated risk factors in 451 patients with chronic HCV infection treated with DAAs at a tertiary referral center between 2015 and 2019. Patients achieving SVR underwent longitudinal follow-up. HCC incidence was assessed, and associated risk factors were identified using Cox proportional hazards regression. Relevant literature was retrieved through PubMed. During follow-up, 18 patients (4%) developed HCC, with 66.7% of cases occurring within three years. Cirrhosis was present at baseline in 61.1% of patients who developed HCC. In a simplified exploratory multivariable Cox model, baseline AFP and APRI were associated with subsequent HCC occurrence. Despite viral eradication, residual HCC risk persists. Baseline AFP and APRI may help identify patients requiring closer surveillance. Cirrhosis detected histologically at HCC diagnosis in patients previously classified as non-cirrhotic may indicate either baseline underestimation of advanced fibrosis or subsequent disease progression. These findings highlight the importance of continued risk assessment and surveillance following SVR.",
+   "journal": "Expert review of gastroenterology & hepatology",
+   "year": "2026",
+   "authors": [
+    "Emanuela De Santis",
+    "Stefania Gioia",
+    "Paola Ferrari",
+    "Francesco De Santis",
+    "Adriano De Santis"
+   ],
+   "doi": "10.1080/17474124.2026.2785690",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239843/"
+  },
+  {
+   "pmid": "43239834",
+   "title": "Age Is Just a Number, Height Is the Hazard: Lower Graft Failure With Young Pediatric Donor Kidneys After Accounting for Donor-Recipient Height Mismatch.",
+   "abstract": "For decades, concerns about inferior allograft survival have led to the underutilization of pediatric donor kidneys. We hypothesize that donor-to-recipient height mismatch, rather than donor age itself, accounts for the higher graft-failure risk attributed to young pediatric donors. Using Scientific Registry of Transplant Recipients data (2000-2025), we analyzed 49&#x2009;463 first deceased-donor, kidney-alone transplants with up to 10 y of follow-up. Pediatric donors (<18 y) were compared with young adult donors (18-25 y, Kidney Donor Profile Index <20%, hepatitis C virus antibody negative). The primary outcome was death-censored graft failure using cause-specific Cox models adjusting for delta height (donor minus recipient height, cm). Donors aged 0 to <8 y carried a higher hazard of death-censored graft failure than the reference group, statistically significant for donors aged 4 to <8 y (hazard ratio [HR], 1.18; 95% confidence interval [CI], 1.07-1.30). When delta height was accounted for, kidneys from donors aged 0 to <12 y demonstrated up to a 42% lower hazard relative to the young adult reference (0 to <4 y: HR, 0.58; 95% CI, 0.49-0.68; P&#x2005;<&#x2005;0.001). Each centimeter that the recipient was taller than the donor corresponded to a 0.8% higher hazard of graft failure (HR, 1.008; 95% CI, 1.007-1.010; P&#x2005;<&#x2005;0.001). The perceived inferiority of young pediatric kidneys is largely an artifact of size-related mismatch. Once negative delta height is accounted for, these allografts demonstrated lower graft failure than the highest-quality young adult kidneys. Allocation that considers the inclusion of size matching may increase the utilization and efficiency of these kidneys while shortening dialysis exposure for pediatric and small-stature adult candidates.",
+   "journal": "Transplantation",
+   "year": "2026",
+   "authors": [
+    "Nicholas S Herrera",
+    "Bahar Barani",
+    "Shivani Wadnerkar",
+    "Diane Cibrik"
+   ],
+   "doi": "10.1097/TP.0000000000006012",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239834/"
+  },
+  {
+   "pmid": "43239637",
+   "title": "Liver nirvana: Injury repair and regeneration led by bioengineering.",
+   "abstract": "Liver diseases, including viral hepatitis, liver cirrhosis, and hepatocellular carcinoma, claim the lives of over 2 million people each year, posing a significant global health burden. Although liver transplantation remains the gold standard for end-stage liver disease, its efficacy is limited by donor scarcity, immune rejection, and ischemia-reperfusion injury. Recent breakthroughs in understanding liver regeneration mechanisms and innovations in biomedical engineering have opened transformative therapeutic avenues. This review systematically examines 3 cutting-edge fields in liver repair and highlights how interdisciplinary integration can help overcome both biological and technological barriers. Emerging perspectives include artificial intelligence-driven precision perfusion platforms, adaptive three-dimensional (3D) bioprinting of liver units, and mechanistic insights into inter-organ regenerative crosstalk. This review provides a roadmap for translating the regenerative paradigm into clinical practice.",
+   "journal": "Chinese medical journal",
+   "year": "2026",
+   "authors": [
+    "Rongsen Wang",
+    "Xinyu Yang",
+    "Xiao Tang",
+    "Bowen Wu",
+    "Huigang Li",
+    "Yuhang Li",
+    "Jinyan Chen",
+    "Peiru Zhang",
+    "Wei Shen",
+    "Xudong Yang",
+    "Chenghao Cao",
+    "Xiao Xu",
+    "Di Lu"
+   ],
+   "doi": "10.1097/CM9.0000000000004406",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239637/"
+  },
+  {
+   "pmid": "43239611",
+   "title": "Anti-HCV Positivity, Viraemia and Gaps in RNA Confirmation Among Individuals Tested at a Tertiary Laboratory in Riyadh, Saudi Arabia.",
+   "abstract": "We describe hepatitis C virus (HCV) antibody positivity, viraemia, associated conditions and documented completion of the two-step diagnostic algorithm at a tertiary laboratory in Riyadh, Saudi Arabia. Retrospective cross-sectional study of all individuals with an anti-HCV or HCV RNA result at King Fahad Medical City (KFMC), February 2021-December 2022. Comorbidities were identified from ICD-10 codes and associations estimated by logistic regression. Of 28,465 individuals with an antibody result, 518 (1.82%; 95% CI 1.67-1.98) were anti-HCV positive. Positivity rose from <1% up to 40 years to 9.6% above 80 years (aOR 1.80 per decade; 1.68-1.93) and did not differ by sex after adjustment. Anti-HCV positivity was associated with kidney disease (aOR 13.6; 8.5-21.9), hepatocellular carcinoma (9.1; 4.3-19.1), cirrhosis (5.1; 2.5-10.4) and sickle cell disease (31.3; 11.1-88.2). An RNA test was documented at KFMC for 194 (37.5%) anti-HCV-positive individuals: 55.0% of hospital patients versus 1.8% of primary-care referrals. Of 161 with a definitive result, 22 (13.7%) were viraemic. Anti-HCV positivity was concentrated in older adults and in patients with liver disease, kidney disease and sickle cell disease. Without treatment histories, the low proportion with detectable viraemia cannot be attributed to direct-acting antiviral treatment. Reflex RNA testing of antibody-reactive samples, particularly from primary care, would help close the diagnostic gap.",
+   "journal": "Tropical medicine and infectious disease",
+   "year": "2026",
+   "authors": [
+    "Lama Alzamil",
+    "Layla Faqih",
+    "Esraa Aldawood",
+    "Sarah R Alharbi",
+    "Nada Almughrabi",
+    "Sultan Alhammadi",
+    "Ahmed Alyami"
+   ],
+   "doi": "10.3390/tropicalmed11120357",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239611/"
+  },
+  {
+   "pmid": "43239509",
+   "title": "National and Regional Trends in Childhood Vaccination Coverage in T&#xfc;rkiye, 1985-2025: An Ecological Time Series Study.",
+   "abstract": "Background/Objectives: National averages may conceal regional declines in childhood vaccination. I described trends in administrative coverage published for T&#xfc;rkiye and its regions through 2025. Methods: Coverage of the third diphtheria-pertussis-tetanus dose (DPT3), BCG, third hepatitis B dose (HBV3), first measles-containing dose (MCV1) and pneumococcal conjugate vaccine (PCV) was extracted from Ministry of Health publications. Joinpoint regression with Bonferroni adjustment was applied to the 12 NUTS-1 regions for 2002-2025 and repeated for 2009-2025, 2019-2025 and alternative specifications. Results: In 2025, national coverage was 94% for DPT3, 93% for BCG and 92% for MCV1 and the PCV booster. Regional indicators rose steeply until joinpoints in 2006-2012, years that overlap schedule and reporting changes. Later slopes were mostly negative; in the principal models, six DPT3 or MCV1 declines met the adjusted threshold in 2009-2025, all in Central Anatolia, Western Anatolia and the Black Sea regions, and none in the other windows. MCV1 declines in Central Anatolia and Western Black Sea persisted under every specification. BCG declined in the same regions; all PCV booster slopes were negative, none meeting the threshold. Units reporting at least 95% coverage fell from 80 to 32 of 81 for DPT3 and from 75 to 19 for MCV1 during 2013-2025; the 2018 survey DPT3 estimate was 19 points below the administrative value. Conclusions: Published coverage has plateaued and, in central and Black Sea regions, declined slowly, most consistently for MCV1. Its link to true uptake is uncertain. Active recall in these regions, a national coverage survey and a denominator audit are needed.",
+   "journal": "Vaccines",
+   "year": "2026",
+   "authors": [
+    "Mithat Temizer"
+   ],
+   "doi": "10.3390/vaccines14121023",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239509/"
+  },
+  {
+   "pmid": "43239431",
+   "title": "Aristolochic Acid Did Not Accelerate Liver Carcinoma in Adult Hepatitis B Virus Transgenic Mice.",
+   "abstract": "Aristolochic acid nephropathy (AAN) is interstitial nephropathy combined with bladder and upper tract urothelial carcinomas. Aristolochic acid (AA)-I (AA-I) and AA-II are the primary contributors to AAN. In recent years, there has been intense debate over whether AAs are the major cause of hepatocellular carcinoma (HCC) in China and Asia more broadly. Findings from various institutions are inconsistent and sometimes contradictory, necessitating further experiments to address this issue. In this study, 6~8-week-old male and female hepatitis B virus (HBV) transgenic mice (C57b6L/J) and control wild-type (WT) mice were administered different doses of AA-I (0.1 mg/kg, 1 mg/kg, 10 mg/kg) three times a week for 24 weeks, every other day, followed by a 50-week restoration period. Subsequently, serum and tissue samples from these mice were collected for serum biochemistry analysis, pathological examination, and single-nucleotide polymorphism (SNP) detection. Some mice died during the experimental period, and gallbladder cyst, liver atypical hyperplasia, renal damage, interstitial fibrosis, and stomach tumors were observed in both WT and HBV mice after AA-I treatment; however, differences in the above alterations were not observed between WT and HBV mice. A>T SNP mutation augmentations were observed in the stomach tissue of the HBV mice treated with 10 mg/kg AA-I for 24 weeks. Therefore, we conclude that AA-I does not induce primary liver cancer in adult HBV transgenic mice, and that AA-I seems not to be the driving factor in the initiation of HCC.",
+   "journal": "Toxins",
+   "year": "2026",
+   "authors": [
+    "Lianmei Wang",
+    "Yong Zhao",
+    "Chunying Li",
+    "Yan Yi",
+    "Xiaoxin Gao",
+    "Yuan Wang",
+    "Jingzhuo Tian",
+    "Jing Meng",
+    "Yushi Zhang",
+    "Jiayin Han",
+    "Yuan Yu",
+    "Suyan Liu",
+    "Chen Pan",
+    "Guiqin Li",
+    "Chenyue Liu",
+    "Feng Gao",
+    "Xingwen Wang",
+    "Meiting Liu",
+    "Shuang Cui",
+    "Aihua Liang"
+   ],
+   "doi": "10.3390/toxins18120519",
    "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43234138/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239431/"
+  },
+  {
+   "pmid": "43239384",
+   "title": "Durable Disease Control Exceeding Two Years with Fruquintinib After Progression on Bevacizumab and Ramucirumab in KRAS G12D-Mutant, Microsatellite-Stable Metastatic Colorectal Cancer: A Case Report and Literature Review.",
+   "abstract": "Background and Clinical Significance : Fruquintinib is an oral, highly selective tyrosine kinase inhibitor of vascular endothelial growth factor receptors (VEGFRs)-1, -2 and -3 approved for previously treated metastatic colorectal cancer (mCRC). In the phase 3 FRESCO-2 trial, median progression-free survival (PFS) was 3.7 months. Durable benefit after progression on multiple VEGF-pathway agents has rarely been described; Case Presentation : We report a man with microsatellite-stable (MSS), HER2-negative, KRAS G12D-mutant mCRC involving the liver, peritoneum, abdominal wall and lymph nodes. His disease had progressed through FOLFOX plus bevacizumab with capecitabine-bevacizumab maintenance, capecitabine-irinotecan plus bevacizumab, and approximately 29 months of ramucirumab plus capecitabine. Fourth-line fruquintinib 5 mg (days 1-21 of 28-day cycles) was then started. Serial computed tomography (CT) showed sustained radiographic stability with no new metastatic sites for approximately 24.5 months on treatment. Toxicity was manageable, with grade 2 hand-foot skin reaction as the principal drug-related adverse event. Carcinoembryonic antigen (CEA) rose progressively during treatment despite radiographic stability, whereas tumor-informed circulating tumor DNA (ctDNA) remained at low levels (2.1-10.9 mean tumor molecules/mL). Progression was documented approximately two months after discontinuation, and the patient subsequently achieved further disease control with trifluridine/tipiracil plus bevacizumab. He remains alive approximately 9.5 years after his metastatic diagnosis; Conclusions : Fruquintinib provided disease control several-fold longer than the trial median in a fourth-line, KRAS G12D-mutant patient whose disease had progressed on both a VEGF-A-directed and a VEGFR-2-directed antibody. This is consistent with its broader intracellular blockade of all three VEGF receptors. The case supports considering fruquintinib after prior anti-VEGF therapy and highlights the challenge of interpreting rising CEA during antiangiogenic treatment.",
+   "journal": "Reports (MDPI)",
+   "year": "2026",
+   "authors": [
+    "Abdulrahman Shamieh",
+    "Seif El Beheary",
+    "Roy Mathews",
+    "Abdullah Esmail",
+    "Sarah Alami",
+    "Maen Abdelrahim"
+   ],
+   "doi": "10.3390/reports9040440",
+   "field": "Liver cancer",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239384/"
+  },
+  {
+   "pmid": "43239371",
+   "title": "Long-Term Survival in Claudin 18.2-Positive Metastatic Pancreatic Adenocarcinoma Treated with First-Line Zolbetuximab Plus Gemcitabine and Nab-Paclitaxel: A Case Report and Literature Review.",
+   "abstract": "Background and Clinical Significance : Metastatic pancreatic adenocarcinoma has a poor prognosis. Median overall survival with standard first-line chemotherapy is approximately 8.5-11 months. Claudin 18.2 (CLDN18.2) is a tight-junction protein expressed in a subset of pancreatic adenocarcinomas. Zolbetuximab is a monoclonal antibody directed against CLDN18.2. Case presentation: A 69-year-old female patient presented with progressive abdominal distension. Computed tomography (CT) showed a pancreatic tail lesion, bilateral cystic ovarian masses, peritoneal carcinomatosis and innumerable pulmonary nodules. Endoscopic ultrasound-guided fine-needle aspiration (FNA) of the pancreatic lesion showed adenocarcinoma with mucinous features. Bilateral salpingo-oophorectomy confirmed metastatic well-differentiated mucinous adenocarcinoma of pancreatic origin. The tumor was CLDN18.2-positive, mismatch repair-proficient and BRCA wild-type. Serum CA19-9 was undetectable. The patient received first-line zolbetuximab plus gemcitabine and nab-paclitaxel within a clinical trial. The first restaging CT showed a partial response. Disease control was then maintained for approximately 49 months, and treatment was well tolerated. Trial therapy was stopped after drug-induced liver injury and a malignant biliary stricture. At that time, positron emission tomography showed no fluorodeoxyglucose uptake in the pancreatic and pulmonary lesions. Disease progression occurred after trial therapy was stopped. The patient then received gemcitabine-based chemotherapy, FOLFIRINOX and FOLFIRI. At the last follow-up, 81 months after symptom onset, she was alive. Conclusions: We report prolonged disease control during first-line zolbetuximab plus chemotherapy in a patient with CLDN18.2-positive, low-grade mucinous metastatic pancreatic adenocarcinoma. Surgery, later chemotherapy and indolent tumor biology may also have contributed. Therefore, the effect of zolbetuximab alone cannot be determined.",
+   "journal": "Reports (MDPI)",
+   "year": "2026",
+   "authors": [
+    "Sarah Alami",
+    "Roy Mathews",
+    "Seif El Beheary",
+    "Abdullah Esmail",
+    "Maen Abdelrahim"
+   ],
+   "doi": "10.3390/reports9040427",
+   "field": "Liver cancer",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239371/"
+  },
+  {
+   "pmid": "43239178",
+   "title": "An In Silico Approach in Evaluation of Remodelling of the Sialyltransferase Machinery in Hepatocellular Carcinoma and Its Potential Regulation by miR-335-5p and miR-377-3p.",
+   "abstract": "Background/Objectives : Altered sialylation, driven largely by the dysregulation of sialyltransferases (STs), is a common feature of cancer, yet the sialyltransferase family and its upstream regulation have not been characterised systematically in hepatocellular carcinoma (HCC). Methods : We combined multi-database expression mining, microRNA target prediction, cross-cohort meta-analysis, protein-protein interaction and functional enrichment analysis, and experimental validation to define the ST landscape of HCC and the miRNAs that regulate it. Results: In the TCGA-LIHC cohort, 16 of 20 ST genes were significantly differentially expressed, revealing bidirectional remodelling of sialyltransferase machinery rather than a uniform increase in sialylation. Among the miRNAs predicted to target ST genes, miR-335-5p and miR-377-3p were consistently down-regulated across the TCGA-LIHC and independent GEO datasets, and their down-regulation was confirmed by RT-qPCR in paired HCC and adjacent non-tumour tissues. Integration of experimentally validated interactions and the direction of ST dysregulation identified miR-377-3p- ST6GALNAC5 and miR-335-5p- ST6GALNAC4 as the most plausible candidate regulatory axes. Network analyses linked these circuits to EGFR / ERBB2 signalling and to the tumour suppressor FBP1 , and identified the epithelial splicing regulator ESRP1 as a common up-regulated predicted target of both miRNAs. Human Protein Atlas data showed that HCC combines the loss of the STs that define the normal hepatocyte with the ectopic activation of enzymes not normally expressed in the liver, and corroborated ST6GALNAC4 as an unfavourable prognostic marker. Conclusions: These findings implicate miR-335-5p and miR-377-3p in remodelling of the sialyltransferase machinery in HCC and nominate ST6GALNAC5 , ST6GALNAC4 , ST6GAL1 and FBP1 as candidate biomarkers and therapeutic targets.",
+   "journal": "Non-coding RNA",
+   "year": "2026",
+   "authors": [
+    "Sanja Go&#x10d;",
+    "Zorana Dobrijevi&#x107;",
+    "Filip Janji&#x107;",
+    "Ninoslav Miti&#x107;",
+    "Tamara Jankovi&#x107;",
+    "Milan Jovanovi&#x107;",
+    "Sr&#x111;an Petkovi&#x107;",
+    "Miroslava Jankovi&#x107;"
+   ],
+   "doi": "10.3390/ncrna12060050",
+   "field": "Liver cancer",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239178/"
   }
  ],
- "lastUpdated": "2026-12-24T09:38:45.682394+00:00",
+ "lastUpdated": "2026-12-25T03:15:50.034179+00:00",
  "fields": [
   "cardiology",
   "immunotherapy",

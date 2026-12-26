@@ -83,7 +83,7 @@
   {
    "name": "中等偏上的脸",
    "type": "书籍",
-   "rating": "7.7",
+   "rating": "7.6",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/38936012/",
    "source": "https://book.douban.com/subject/38936012/"
@@ -99,7 +99,7 @@
   {
    "name": "母亲是个动词",
    "type": "书籍",
-   "rating": "8.4",
+   "rating": "7.8",
    "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
    "doubanLink": "https://book.douban.com/subject/39060046/",
    "source": "https://book.douban.com/subject/39060046/"
@@ -129,5 +129,5 @@
    "source": "https://book.douban.com/subject/38996798/"
   }
  ],
- "lastUpdated": "2026-12-26T03:15:43.900179+00:00"
+ "lastUpdated": "2026-12-26T09:15:36.677122+00:00"
 }

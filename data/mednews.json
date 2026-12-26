@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "title": "到2030年全国居民健康素养水平力争提升到40%",
+   "link": "http://health.people.com.cn/n1/2026/1226/c14739-40858395.html",
+   "time": "Sat, 26 Dec 2026 08:10:00 GMT",
+   "source": "人民网健康",
+   "summary": "新华社北京12月26日电（记者彭韵佳）国家卫生健康委、国家中医药局、国家疾控局日前联合印发《卫生健康宣传教育“十五五”规划》，到2030年，全国居民健康素养水平力争提升到40%。 规划明确了“十五五”时期卫生健康宣传教育工作原则、实施路径，提出到2030年，卫生健康文化引领力不断提升，健康知识与技能核心信息体系基本形成…",
+   "english": false
+  },
+  {
    "title": "“数九寒天”如何保护心脏？",
    "link": "http://health.people.com.cn/n1/2026/1226/c14739-40858324.html",
    "time": "Sat, 26 Dec 2026 01:10:00 GMT",
@@ -30,22 +38,6 @@
    "time": "Sat, 26 Dec 2026 01:02:00 GMT",
    "source": "人民网健康",
    "summary": "本报电（记者赵珊）近日，由广东省文化和旅游厅指导，广东省非物质文化遗产馆、中国传媒大学非遗传播研究中心联合举办的“非遗美食+”沙龙在广东省非物质文化遗产馆举办。与会嘉宾共同探讨中华美食传承发展的新机遇。 中国传媒大学非遗传播研究中心主任杨红告诉记者，中餐申遗成功，为中华美食传承发展带来新机遇。近年来，从中国茶到中国人的…",
-   "english": false
-  },
-  {
-   "title": "典藏烟火 续味人间",
-   "link": "http://health.people.com.cn/n1/2026/1226/c14739-40858301.html",
-   "time": "Sat, 26 Dec 2026 01:02:00 GMT",
-   "source": "人民网健康",
-   "summary": "部分入藏作品海报。 国家图书馆供图 2026年12月1日，“中餐——中国人关于食物烹饪及享用的知识和实践”正式列入联合国教科文组织人类非物质文化遗产代表作名录。 近日，国家图书馆宣布57部中餐主题纪录片进入其馆藏资源，并上线中餐知识库，为中外用户免费提供更多关于中餐和其历史文化内涵的知识服务。从影像记录，到公共文化服务…",
-   "english": false
-  },
-  {
-   "title": "年终购物车，有啥新变化？（锐财经）",
-   "link": "http://health.people.com.cn/n1/2026/1226/c14739-40858300.html",
-   "time": "Sat, 26 Dec 2026 01:02:00 GMT",
-   "source": "人民网健康",
-   "summary": "冬日时节，位于黑龙江省牡丹江市的“中国雪乡”景区银装素裹，吸引众多消费者前来游玩打卡。图为游客在该景区游玩。 孙庭义摄（新华社发） “跨年迎新消费季来了！”“灯光秀、冰雪季、消费券，统统安排上。”元旦、春节将近，各地陆续推出迎新消费季活动，为消费市场增添喜庆氛围和澎湃活力。 作为经济增长的主要引擎，消费一头连着宏观经济…",
    "english": false
   },
   {
@@ -111,6 +103,54 @@
    "source": "WHO 新闻",
    "summary": "Nine CEPI-supported candidate vaccines are part of the COVAX initiative, with a further nine candidates under evaluation, and procurement conversations on-going…",
    "english": true
+  },
+  {
+   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "time": "Sat, 26 Dec 2026 05:23:39 GMT",
+   "source": "BBC Health",
+   "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "english": true
+  },
+  {
+   "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
+   "time": "Fri, 25 Dec 2026 00:06:55 GMT",
+   "source": "BBC Health",
+   "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+   "english": true
+  },
+  {
+   "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+   "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+   "time": "Thu, 24 Dec 2026 22:28:24 GMT",
+   "source": "BBC Health",
+   "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+   "english": true
+  },
+  {
+   "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+   "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+   "time": "Thu, 24 Dec 2026 12:08:05 GMT",
+   "source": "BBC Health",
+   "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+   "english": true
+  },
+  {
+   "title": "The doctor taking on India's healthcare giants to save children",
+   "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+   "time": "Wed, 23 Dec 2026 22:54:43 GMT",
+   "source": "BBC Health",
+   "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+   "english": true
+  },
+  {
+   "title": "Source of Mers virus cases in China remains unexplained",
+   "link": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+   "time": "Tue, 22 Dec 2026 18:28:47 GMT",
+   "source": "BBC Health",
+   "summary": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
+   "english": true
   }
  ],
  "progress": {
@@ -174,126 +214,30 @@
   ],
   "drug": [
    {
-    "title": "中药老批文生死大考：2026合规倒计时，中成药批件迭代路径与破局策略",
-    "link": "https://news.yaozh.com/archive/49690.html",
-    "source": "药智新闻",
+    "title": "北京多家医院开出非药物“疗愈处方”",
+    "link": "https://jiankang.cctv.com/2026/12/23/ARTI26uFBEM0xzDRqCSq13dU261223.shtml",
+    "source": "央视网健康",
     "time": "",
     "summary": "",
     "english": false
    },
    {
-    "title": "Croda禾大外用制剂辅料 Arlamol™ PS11E Pharma 转 A！",
-    "link": "https://news.yaozh.com/archive/49683.html",
-    "source": "药智新闻",
+    "title": "北京中医药大学东直门医院教授刘振权介绍，小儿脏腑娇嫩，属于稚阴稚阳之体。",
+    "link": "https://jiankang.cctv.com/2026/12/18/ARTIhCtrU3hATPLDhAQtu1Nd261218.shtml",
+    "source": "央视网健康",
     "time": "",
     "summary": "",
     "english": false
    },
    {
-    "title": "儿科中成药赛道：从“单品叙事”到“证候定位”",
-    "link": "https://news.yaozh.com/archive/49691.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "康缘药业携手益丰大药房，从“货架竞争”走向“场景守护”",
-    "link": "https://news.yaozh.com/archive/49698.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "1类耗材，中选结果揭晓！",
-    "link": "https://news.yaozh.com/archive/49695.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "山东“药王”，卖了1780亿",
-    "link": "https://news.yaozh.com/archive/49661.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "近40年首次！FDA为何拟大改临床试验监管规则？",
-    "link": "https://news.yaozh.com/archive/49671.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "8家CRO企业倒闭",
-    "link": "https://news.yaozh.com/archive/49664.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "单抗集采规则落地！超340亿单抗集采限价出炉，罗氏、安进、齐鲁同台竞价",
-    "link": "https://news.yaozh.com/archive/49667.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "3·15丨中国药品质量不合格报告",
-    "link": "https://news.yaozh.com/archive/47440.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "3·15丨中成药质量不合格报告",
-    "link": "https://news.yaozh.com/archive/47460.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "3·15丨中药材质量不合格报告",
-    "link": "https://news.yaozh.com/archive/47481.html",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "2027北京国际合成生物与生物制造展览会",
-    "link": "https://news.yaozh.com/meeting/detail/2058",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "| 药智新闻",
-    "link": "https://news.yaozh.com/?=yaozh",
-    "source": "药智新闻",
-    "time": "",
-    "summary": "",
-    "english": false
-   },
-   {
-    "title": "| 药智大讲堂",
-    "link": "https://edu.yaozh.com/",
-    "source": "药智新闻",
+    "title": "孤独症、癫痫、焦虑抑郁，药物不是唯一！这位三甲医生，从营养、肠道寻找突破口",
+    "link": "https://news.39.net/shx/261225/m1xrn7b.html",
+    "source": "39健康网",
     "time": "",
     "summary": "",
     "english": false
    }
   ]
  },
- "lastUpdated": "2026-12-26T03:15:55.367172+00:00"
+ "lastUpdated": "2026-12-26T09:15:33.647453+00:00"
 }

@@ -3,7 +3,7 @@
   {
    "name": "以他人之名",
    "type": "电影",
-   "rating": "8.5",
+   "rating": "8.4",
    "comment": "故事发生在一场将全国推入混乱与不安的全面大停电中，以此极限情境构建起一部扣人心弦的惊悚悬疑片。</p><p><img s…",
    "doubanLink": "https://movie.douban.com/subject/37854570/",
    "source": "https://movie.douban.com/subject/37854570/"
@@ -51,7 +51,7 @@
   {
    "name": "克里夫·布斯的惊险再冒险",
    "type": "电影",
-   "rating": "7.7",
+   "rating": "7.8",
    "comment": "影片聚焦布拉德·皮特饰演的特技演员克利夫·布斯，讲述他作为片场问题处理人在好莱坞斡旋的故事。</p><p><img sr…",
    "doubanLink": "https://movie.douban.com/subject/37296243/",
    "source": "https://movie.douban.com/subject/37296243/"
@@ -59,50 +59,18 @@
   {
    "name": "雷·古恩：黑暗星城",
    "type": "电影",
-   "rating": "7.4",
+   "rating": "7.3",
    "comment": "一个位于平行未来世界的巨型城市里，私家侦探雷蒙德·冈恩被卷入了一起涉及外星人、谋杀案以及一位名叫维纳斯·诺瓦的多媒体明星…",
    "doubanLink": "https://movie.douban.com/subject/35807331/",
    "source": "https://movie.douban.com/subject/35807331/"
   },
   {
-   "name": "如果痛苦是重力",
+   "name": "我在电诈园区当卧底",
    "type": "书籍",
-   "rating": "8.9",
+   "rating": "8.6",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38614781/",
-   "source": "https://book.douban.com/subject/38614781/"
-  },
-  {
-   "name": "一个年轻人决定回到县城",
-   "type": "书籍",
-   "rating": "7.4",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38238716/",
-   "source": "https://book.douban.com/subject/38238716/"
-  },
-  {
-   "name": "地图谜案",
-   "type": "书籍",
-   "rating": "7.7",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38532617/",
-   "source": "https://book.douban.com/subject/38532617/"
-  },
-  {
-   "name": "胡桃木农场笔记",
-   "type": "书籍",
-   "rating": "9.2",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38926072/",
-   "source": "https://book.douban.com/subject/38926072/"
-  },
-  {
-   "name": "宛如苦橙",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38995360/",
-   "source": "https://book.douban.com/subject/38995360/"
+   "doubanLink": "https://book.douban.com/subject/39001999/",
+   "source": "https://book.douban.com/subject/39001999/"
   },
   {
    "name": "作家论",
@@ -113,21 +81,53 @@
    "source": "https://book.douban.com/subject/38936841/"
   },
   {
-   "name": "提奥多罗斯",
+   "name": "中等偏上的脸",
    "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38546023/",
-   "source": "https://book.douban.com/subject/38546023/"
+   "rating": "7.7",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38936012/",
+   "source": "https://book.douban.com/subject/38936012/"
   },
   {
-   "name": "吾友冬日可爱",
+   "name": "某种物质的爱",
    "type": "书籍",
-   "rating": "8.9",
+   "rating": "8",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38641040/",
-   "source": "https://book.douban.com/subject/38641040/"
+   "doubanLink": "https://book.douban.com/subject/38238934/",
+   "source": "https://book.douban.com/subject/38238934/"
+  },
+  {
+   "name": "母亲是个动词",
+   "type": "书籍",
+   "rating": "8.4",
+   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39060046/",
+   "source": "https://book.douban.com/subject/39060046/"
+  },
+  {
+   "name": "战争中的科学",
+   "type": "书籍",
+   "rating": "9.2",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39008375/",
+   "source": "https://book.douban.com/subject/39008375/"
+  },
+  {
+   "name": "心物件",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38676732/",
+   "source": "https://book.douban.com/subject/38676732/"
+  },
+  {
+   "name": "谈宋",
+   "type": "书籍",
+   "rating": "8.6",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38996798/",
+   "source": "https://book.douban.com/subject/38996798/"
   }
  ],
- "lastUpdated": "2026-12-25T09:41:33.500846+00:00"
+ "lastUpdated": "2026-12-26T03:15:43.900179+00:00"
 }

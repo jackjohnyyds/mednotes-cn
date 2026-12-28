@@ -1,6 +1,34 @@
 {
  "items": [
   {
+   "pmid": "43243475",
+   "title": "Feasibility and Prognostic Value of Strain Analysis During Coronary Artery Disease-Oriented Stress Echocardiography: A Systematic Review.",
+   "abstract": "Speckle-tracking echocardiography provides quantitative assessment of myocardial deformation and has been proposed as an adjunct to stress echocardiography (SE). However, its applicability under stress conditions and its incremental prognostic value remain uncertain. We conducted a systematic search of PubMed, Cochrane Library, and Google Scholar for studies published up to August 2026, aiming to evaluate the feasibility and prognostic significance of strain analysis during SE in patients with suspected or known coronary artery disease. Sixteen studies comprising 1620 patients were included. Feasibility of strain analysis during SE varied substantially, ranging from 69.7% to 100% at the patient level and from 75% to 99% at the segment level. Key determinants of reduced feasibility included elevated heart rate with impaired temporal resolution, respiratory and motion artifacts, inter-vendor variability, and software-related limitations. Pharmacological stress protocols generally demonstrated higher feasibility compared with exercise-based protocols. Evidence regarding the incremental prognostic value of strain parameters during SE was limited and heterogeneous, with insufficient data to support routine clinical use. In conclusion, even though strain analysis during SE is technically feasible, its widespread clinical implementation is currently limited by methodological and physiological constraints. Standardization of acquisition protocols and advances in automated and artificial intelligence-assisted analysis may enhance feasibility and define its future clinical role.",
+   "journal": "Cardiology in review",
+   "year": "2026",
+   "authors": [
+    "Vaios Schismenos",
+    "Dimitrios Kotzadamis",
+    "Sotirios Chiotis",
+    "Magdalini Petridou",
+    "Alexandros Evaggeliou",
+    "Prokopis Mamolis",
+    "Danai Oikonomou",
+    "Evangelos Tatsis",
+    "Konstantina Fameliari",
+    "Vasiliki Tsavidi",
+    "Georgios Giannopoulos",
+    "Stergios Tzikas",
+    "Christodoulos Papadopoulos",
+    "Vassilios P Vassilikos",
+    "Theodoros Karamitsos",
+    "Efstathios D Pagourelias"
+   ],
+   "doi": "10.1097/CRD.0000000000001589",
+   "field": "cardiology",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243475/"
+  },
+  {
    "pmid": "43243464",
    "title": "Transcatheter aortic valve implantation in adults with complex and geriatric congenital heart disease.",
    "abstract": "The adult congenital heart disease (ACHD) population is steadily growing and ageing, exposing patients to age-related cardiovascular conditions, particularly degenerative aortic valve disease. While transcatheter aortic valve implantation (TAVI) is a standard treatment in the general population, experience in ACHD remains limited. To describe the procedural characteristics and short-term outcomes of the first TAVI procedures performed in adults with moderate to complex congenital heart disease (CHD). This retrospective study included all ACHD patients who underwent TAVI at Georges-Pompidou Hospital, Paris, France, between January 2024 and January 2026. Procedural characteristics, periprocedural outcomes, complications and events during 3-month follow-up were analysed. The primary outcome was periprocedural mortality; secondary endpoints included complications, N-terminal pro-B-type natriuretic peptide (NT-proBNP) changes and aortic bioprosthesis function. Eight patients (median age 67.5 years, IQR 56.8-76.3) with moderate or complex CHD were included. Two had genetic syndromes (Williams-Beuren, trisomy 21) and 7 (88%) had a previous hospitalization for heart failure. Median NT-proBNP was 2387&#xa0;pg/mL and median systolic pulmonary artery pressure was 56 (IQR 40-67)&#xa0;mmHg. Seven patients underwent transfemoral TAVI; 1 required a carotid approach due to severe diffuse arterial hypoplasia. One patient experienced ventricular fibrillation, which was successfully cardioverted during valve implantation and another patient developed paroxysmal complete atrioventricular block requiring leadless pacemaker implantation. No periprocedural deaths occurred. At 3-month follow-up, all valves showed excellent haemodynamic performance, with no significant regurgitation or heart failure rehospitalization, and NT-proBNP decreased significantly (P=0.03). In this series of carefully selected patients with ACHD treated at a specialized centre, TAVI was successfully performed without periprocedural mortality and was associated with favourable short-term haemodynamic outcomes. These findings support the feasibility of TAVI in selected ACHD patients within an experienced multidisciplinary Heart Team and warrant further evaluation in larger multicentre studies.",
@@ -114,128 +142,114 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43243291/"
   },
   {
-   "pmid": "43243270",
-   "title": "Sex differences in coronary function testing guided treatment of ANOCA - From the ILIAS ANOCA trial.",
-   "abstract": "Angina with non-obstructive coronary arteries (ANOCA) is more prevalent in women, with coronary microvascular dysfunction and coronary vasospasm exhibiting sex differences. The ILIAS ANOCA trial investigated coronary function testing (CFT)-guided treatment versus standard care on quality of life in ANOCA patients, in which women comprised 55% and men 45% of included patients. This study investigated sex differences in ANOCA endotypes, CFT findings, and responses to CFT-guided therapy. The ILIAS ANOCA trial included 153 patients (84 women (55%) and 69 men (45%)) with stable angina referred for invasive coronary angiography who underwent ad-hoc CFT after obstructive disease was excluded. Patients were randomized to either disclosure of CFT results with stratified medical therapy or to standard care without CFT guidance. The overall distribution of ANOCA endotypes differed between women and men (p&#x202f;<&#x202f;0.01), driven by non-cardiac chest pain, the only endotype that remained significant in post hoc comparisons ((n&#x202f;=&#x202f;25 (36%) in men, versus n&#x202f;=&#x202f;9 (11%) in women, p&#x202f;<&#x202f;0.01). Although women demonstrated a significant improvement in Seattle Angina Questionnaire Summary Score at 6-month follow-up in the intervention versus control group, whereas men did not, there was no evidence that sex modified the treatment effect (three-way interaction p&#x202f;=&#x202f;0.38). The distribution of coronary vasomotor disorders did not differ significantly between women and men, and we found no evidence that sex modified the effect of CFT-guided treatment on angina-related quality of life compared with standard care. These findings are compatible with a benefit of early CFT in both women and men.",
-   "journal": "International journal of cardiology",
-   "year": "2026",
+   "pmid": "43243607",
+   "title": "Black Phosphorus-Loaded Dynamic Covalent Bond-Based Hydrogel as a Drug Delivery Carrier for Liver Cancer Treatment.",
+   "abstract": "Conventional treatments for hepatocellular carcinoma (HCC), including chemotherapy, targeted therapy, and immunotherapy, are primarily administered orally or intravenously. These methods often require repeated dosing, leading to adverse reactions due to rapid spikes in drug concentration. This study presents a dynamic hydrogel-based drug delivery system for controlled and localized HCC therapy. A hydrogel was synthesized using two 4-arm polyethylene glycol polymers and black phosphorus. Its morphology, injectability, self-healing, and mechanical properties were characterized. In vitro studies evaluated near-infrared-triggered drug release, biocompatibility using NIH-3T3 cells, and tumoricidal effects against HCC-LM3 cells with CCK-8 and cell death assays. In vivo experiments assessed injectability, therapeutic efficacy, and biosafety. The hydrogel demonstrated excellent injectability, self-healing, and drug-loading capacity. It showed high biocompatibility, significantly reduced tumor cell viability, and promoted apoptosis. In vivo, it effectively suppressed tumor growth with minimal systemic toxicity. The black phosphorus/doxorubicin-loaded dynamic hydrogel enables near-infrared-responsive drug release and effectively reduces tumor viability in vitro and in vivo. This system holds promise for translational liver cancer therapy.",
+   "journal": "ChemistryOpen",
+   "year": "2027",
    "authors": [
-    "Hanae F Namba",
-    "Coen K M Boerhout",
-    "Tommy Liu",
-    "Marcel A M Beijk",
-    "Peter Damman",
-    "Martijn Meuwissen",
-    "Peter Ong",
-    "Udo Sechtem",
-    "Yolande Appelman",
-    "T Nijkamp",
-    "Colin Berry",
-    "Javier Escaned",
-    "Amir Lerman",
-    "Timothy D Henry",
-    "A Suzanne Vink",
-    "Pim van der Harst",
-    "Ronak Delewi",
-    "Jan J Piek",
-    "Tim P van de Hoef"
+    "Yingzhe Hu",
+    "Tingting Xie",
+    "Chenlu Yuan",
+    "Gaolin Wen",
+    "Suya Shen",
+    "Xiao Fu",
+    "Junlan Qiu",
+    "Haozhen Ren",
+    "Yudong Qiu",
+    "Xinhua Zhu"
    ],
-   "doi": "10.1016/j.ijcard.2026.135188",
-   "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43243270/"
+   "doi": "10.1002/open.70375",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243607/"
   },
   {
-   "pmid": "43243455",
-   "title": "The immune landscape of Parkinson's disease: From neuroimmune dysregulation to emerging immunotherapies.",
-   "abstract": "Parkinson's disease (PD) is a neurodegenerative disorder characterized by the progressive loss of nigrostriatal dopaminergic neurons and accumulation of misfolded &#x3b1;-synuclein protein accompanied by motor and non-motor manifestations. Genetic variants and exposure to chemicals are contributing factors to PD onset, but their impact on the immune landscape of PD remains partially characterized. Here, we review the key findings regarding the immunological landscape of PD patients and the recent immunotherapeutic approaches tested in clinical trials. Patients with PD present characteristic patterns of immune dysregulation, spanning microglia, astrocytes, T lymphocytes, natural killer cells, and myeloid populations across anatomical compartments. This landscape shifts across disease stages and in certain contexts appears protective rather than harmful. Regarding the immunotherapeutic approaches, immunomodulatory agents, &#x3b1;-synuclein-targeting monoclonal antibodies and peptide vaccines, and regulatory T cell-based approaches have advanced to clinical or late preclinical stages with promising results. Nonetheless, primary efficacy endpoint in randomized trials has not been reached yet. That incongruence may reflect trial design problems. But it may reflect the need for a deeper knowledge of the immune processes driving PD neuronal injury. Longitudinal studies integrating central and peripheral immune profiling, together with stratification by immune phenotype and genetic background, are prerequisites for making progress.",
-   "journal": "Revista de investigacion clinica; organo del Hospital de Enfermedades de la Nutricion",
+   "pmid": "43243579",
+   "title": "Cutaneous squamous cell carcinoma in the era of adjuvant immunotherapy.",
+   "abstract": "Skin cancer is a common malignancy worldwide, with its incidence continuing to rise. The disease predominantly affects individuals with chronic exposure to ultraviolet radiation, although inherited genetic syndromes also contribute to susceptibility in a subset of patients. Skin cancers are broadly classified into melanoma and non-melanoma skin cancers, the latter comprising of primarily basal cell carcinoma and cutaneous squamous cell carcinoma (cSCC). Clinical presentation is heterogeneous, and definitive diagnosis relies on dermatologic evaluation with histopathological confirmation. This review summarizes current evidence and recent advances in multidisciplinary management of cSCC, with a particular focus on emerging systemic therapies and evolving treatment strategies. Treatment strategies for cSCC include both surgical and non-surgical approaches, selected according to tumor stage, anatomical location, and patient-related factors. A major recent advance in the management of high-risk cSCC was the 2025 approval of cemiplimab by the U. S. Food and Drug Administration and the European Medicines Agency for use as an adjuvant therapy following complete surgical resection and postoperative radiotherapy. This approval was based on the results of the randomized, double-blind, multicenter C-POST trial, which demonstrated significant improvement in disease-free survival compared with the placebo.",
+   "journal": "Klinicka onkologie : casopis Ceske a Slovenske onkologicke spolecnosti",
    "year": "2026",
    "authors": [
-    "Gustavo Ignacio V&#xe1;zquez Cervantes",
-    "Wendy Leslie Gonz&#xe1;lez Alfonso",
-    "Itamar Flores",
-    "Aleli Salazar",
-    "Patricia Marlen Flores Morales",
-    "Diana Laura Jaramillo Jaramillo Vel&#xe1;zquez",
-    "Ingrid Luna L&#xf3;pez",
-    "Iris de la Cruz Ruiz",
-    "Ver&#xf3;nica P&#xe9;rez de la Cruz",
-    "Benjam&#xed;n Pineda"
+    "A P Goncharov",
+    "G Kharaishvili",
+    "M Bienov&#xe1;",
+    "B Melichar"
    ],
-   "doi": "10.1016/j.ric.2026.100077",
+   "doi": "10.48095/ccko2026408",
    "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43243455/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243579/"
   },
   {
-   "pmid": "43243152",
-   "title": "Patient-Derived Tumor Organoids in Cancer Research: Biological Fidelity, Functional Applications, and Clinical Translation.",
-   "abstract": "Patient-derived tumor organoids (PDOs) bridge molecular characterization and functional testing by enabling direct perturbation of living tumor material while retaining selected histological, genomic, and phenotypic features of the sampled lesion. However, PDOs are not neutral replicas of cancer: specimen provenance, tissue processing, culture medium, extracellular matrix, passage, and clonal selection determine which populations and states persist, whereas the absence of immune, stromal, vascular, and systemic compartments constrains interpretation. Here, we define the biological identity and validation requirements of PDOs, compare them with complementary patient-derived models, and examine their use in dissecting tumor heterogeneity, cell-state plasticity, treatment persistence, and microenvironmental interactions. We critically assess PDO pharmacotyping, immunotherapy and radiotherapy assays, living biobanks, engineered matrices, co-cultures, organoid-on-chip systems, and artificial intelligence (AI)-assisted longitudinal analysis, with particular attention to the evidence supporting clinical prediction. PDO design should reflect the biological process or treatment response under study. For clinical use, an assay must provide reproducible results before treatment selection and show prospectively that PDO-guided decisions improve patient outcomes.",
-   "journal": "Pharmacological research",
+   "pmid": "43243574",
+   "title": "PA-SMAD2 palmitoylation as a metabolic checkpoint in Treg differentiation and immunotherapy in hepatocellular carcinoma.",
+   "abstract": "Hepatocellular carcinoma (HCC) is characterised by lipid accumulation and immunosuppression, yet the mechanistic link between lipid overload and immune evasion remains poorly defined. This study investigated how palmitic acid (PA) regulates regulatory T-cell (Treg) differentiation and its implications for HCC immunotherapy. Lipidomic profiling, immunofluorescence, flow cytometry, and palmitoylation assays were employed to analyse human HCC samples and mouse models. The effect of PA on SMAD family member 2 (SMAD2) signalling and Treg differentiation was explored using in vitro Treg polarisation systems. Inhibitor 6253-0511, previously identified through structure-based virtual screening, was evaluated as a candidate targeting PA-induced SMAD2 palmitoylation. Therapeutic efficacy was evaluated in HCC-bearing mice, either as 6253-0511 monotherapy or with anti-programmed cell death protein 1 (PD-1) treatment. PA promoted Treg differentiation by inducing SMAD2 palmitoylation at Cys463, which stabilised SMAD2 membrane localisation and facilitated its interaction with transforming growth factor beta receptor 1 (TGFBR1), leading to SMAD2 phosphorylation and upregulation of Foxp3 transcription. Leveraging this mechanism, compound 6253-0511 effectively inhibited PA-associated SMAD2 palmitoylation and suppressed PA-enhanced Treg differentiation in both murine and human CD4 + T cells, without detectable changes in Treg function under the tested baseline conditions. 6253-0511 treatment significantly reduced tumour growth and intratumoural Treg ratio under a PA-rich western diet. Furthermore, 6253-0511 improved efficacy when combined with anti-PD-1 therapy, restoring anti-tumour immunity and improving checkpoint blockade efficacy. PA-induced SMAD2 palmitoylation is a key mechanism linking lipid accumulation to immune tolerance in HCC. Targeting the PA-SMAD2 axis with 6253-0511 offers a novel therapeutic strategy to disrupt lipid-driven Treg suppression and potentiate combined immunotherapy in HCC. Identifies a novel lipid-immune axis by which palmitic acid promotes HCC progression, demonstrating that PA-induced palmitoylation of SMAD2 can drive Treg differentiation. Proposes a targeted therapeutic strategy using the previously identified inhibitor 6253-0511 that inhibits PA-induced SMAD2 palmitoylation, effectively disrupting PA-SMAD2 interaction and Treg induction in both murine and human systems. Reveals a promising metabolic approach to interfere with PA-SMAD2 signalling as a means to reverse immunosuppression and enhance the activity of PD-1 blockade in lipid-abundant HCC.",
+   "journal": "Clinical and translational medicine",
    "year": "2026",
    "authors": [
-    "Yunan Zhu",
-    "Yingpu Li",
-    "Qianqian Huang",
-    "Haishi Liu",
-    "Na Zhao",
-    "Shan Liu",
-    "He Ren"
+    "Yurong Ju",
+    "Shanshan Wang",
+    "Zhifeng Yang",
+    "Yuwei Liu",
+    "Ziheng Zhao",
+    "Zhaofei Wu",
+    "Yiting Lin",
+    "Chunliang Qi",
+    "Xuewen Pang",
+    "Haitao Zhao",
+    "Yu Zhang",
+    "Wei Wang"
    ],
-   "doi": "10.1016/j.phrs.2026.109858",
+   "doi": "10.1002/ctm2.70968",
    "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43243152/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243574/"
   },
   {
-   "pmid": "43243059",
-   "title": "Aging in neuromyelitis optica spectrum disorder: implications for cognition, disability and comprehensive management.",
-   "abstract": "Neuromyelitis optica spectrum disorder (NMOSD) is a rare, severe autoimmune astrocytopathy predominantly affecting the optic nerves and spinal cord. While median disease onset occurs around age 40, late-onset (LO-NMOSD; &#x2265;50&#x202f;years) and very-late-onset (VLO-NMOSD; &#x2265;65&#x202f;years) NMOSD are increasingly recognized and carry a disproportionate burden of disability, comorbidity, and mortality. This review comprehensively addresses the intersection of aging, Immunosenescence, and NMOSD, examining how age-related immune remodeling shapes disease susceptibility, clinical phenotype, and therapeutic outcomes. We review the epidemiology of LO- and VLO-NMOSD and the mechanisms by which Immunosenescence, including T cell and B cell dysregulation, chronic low-grade inflammation (\"inflammaging\"), complement dysregulation, and blood-brain barrier alterations, may amplify aquaporin-4 immunoglobulin (AQP4-IgG)-mediated astrocytopathy. The clinical consequences of aging on attack severity, recovery, and disability accumulation are examined, with emphasis on the \"low-relapse-frequency, high-impact\" pattern characteristic of LO-NMOSD. Cognitive impairment, an underrecognized manifestation of NMOSD, is explored with attention to how aging compounds network-level disruption and reduces cognitive reserve. Diagnostic challenges unique to older adults, including the differential diagnosis of myelopathy, confounded biomarker interpretation, and neuroimaging overlap with age-related pathology, are critically examined alongside available immunotherapies and their modified risk-benefit profiles in this population. Key research gaps are identified, including the need for age-adjusted biomarker frameworks, longitudinal Immunosenescence characterization, and inclusion of older and diverse patients in clinical trials. We posit that aging and Immunosenescence are critical modifiers of NMOSD biology, with important implications for precision diagnosis and individualized management of a growing and vulnerable patient population.",
-   "journal": "Journal of neuroimmunology",
+   "pmid": "43243573",
+   "title": "An artificial intelligence-driven integrative framework identifies lactylation-related clinical patterns and ARL6IP4 as a potential therapeutic target in clear cell renal cell carcinoma.",
+   "abstract": "Clinical outcomes and treatment responses vary considerably in clear cell renal cell carcinoma (ccRCC), partly because of molecular heterogeneity. The contribution of protein lactylation to ccRCC biology and its relevance to clinical management remain to be established. Using publicly available multi-omics datasets, we applied an artificial intelligence-driven integrative framework to compare 101 machine learning workflows. The prognostic value of the resulting model and its associations with immune characteristics, targeted therapy outcomes, and immunotherapy outcomes were evaluated across multiple cohorts. Single-cell and spatial transcriptomic analyses were integrated with functional experiments to investigate key lactylation-related genes. CoxBoost achieved the best overall performance and was used to construct the Lactylation Clinical Index. High Lactylation Clinical Index scores were associated with unfavourable survival outcomes, features of immune dysfunction, and metabolic alterations. The index was associated with clinical outcomes of targeted therapy and immunotherapy, with treatment-by-index interactions suggesting potential predictive value in specific treatment settings. Single-cell and spatial transcriptomic analyses identified ARF like GTPase 6 interacting protein 4 (ARL6IP4) as a key lactylation-related gene with relatively high expression in malignant cells. ARL6IP4 disruption reduced tumour cell viability, migration, invasion, and xenograft tumour growth, whereas overexpression produced opposite effects. Seahorse assays revealed alterations in cellular energy metabolism following ARL6IP4 disruption. Immunoprecipitation experiments suggested that ARL6IP4 may undergo lysine lactylation. The Lactylation Clinical Index provides a framework for prognostic stratification and may have treatment-specific predictive value in ccRCC. The functional evidence supports further exploration of ARL6IP4 as a potential therapeutic target.",
+   "journal": "Clinical and translational medicine",
    "year": "2026",
    "authors": [
-    "Hamza Coban",
-    "Elizabeth S Gromisch",
-    "Stephen J Crocker",
-    "Jaime Imitola"
+    "Shuai Liu",
+    "Wei Liu",
+    "Liyuan Ge",
+    "Zhanyi Zhang",
+    "Peng Hong",
+    "Yunhe Guan",
+    "Min Lu",
+    "Shudong Zhang"
    ],
-   "doi": "10.1016/j.jneuroim.2026.579176",
+   "doi": "10.1002/ctm2.70958",
    "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43243059/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243573/"
   },
   {
-   "pmid": "43243057",
-   "title": "Resect or refer? Surgery for advanced hepatocellular carcinoma in the era of immunotherapy and conversion therapy.",
-   "abstract": "Management of hepatocellular carcinoma (HCC) has traditionally allocated resection to early-stage disease, while advanced Barcelona Clinic Liver Cancer (BCLC) stage B and C disease has been considered largely nonsurgical. Modern immunotherapy-based combinations of systemic therapy now produce more durable responses than prior systemic therapies, including radiographic complete responses, renewing interest in surgery for selected patients with initially unresectable disease. This review distinguishes conversion therapy, intended to enable resection in unresectable disease, from neoadjuvant therapy, and examines evidence from retrospective conversion series, prospective combination trials, and the randomized phase 3 TALENTop trial, which demonstrated improved time to treatment failure with resection after systemic conversion in locally advanced HCC. We propose a practical framework in which resectability is reassessed repeatedly during treatment, resection is pursued once disease control and hepatic reserve are established, and future trials define reliable biomarkers of durable surgical benefit.",
-   "journal": "American journal of surgery",
-   "year": "2026",
+   "pmid": "43243502",
+   "title": "New engineered viral immunotherapy for resistant advanced melanoma.",
+   "abstract": "",
+   "journal": "The American journal of nursing",
+   "year": "2027",
    "authors": [
-    "Skylar L Nahi",
-    "Adam C Yopp"
+    "Diane S Aschenbrenner"
    ],
-   "doi": "10.1016/j.amjsurg.2026.117428",
+   "doi": "10.1097/AJN.0000000000000434a",
    "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43243057/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243502/"
   },
   {
-   "pmid": "43242957",
-   "title": "Magnolol-based metal-phenolic nanobombs potentiate activation of pyroptosis and cGAS-STING pathway for synergistic immunochemotherapy.",
-   "abstract": "The standard treatment regimen for non-small cell lung cancer (NSCLC) consists of platinum-based chemotherapy in combination with immune checkpoint inhibitors. Nevertheless, prevalent intrinsic resistance to cisplatin (CDDP), together with suboptimal immunotherapy driven by the \"cold tumor\" microenvironment, limits objective response rates. Metal-polyphenol networks (MPNs) facilitate the concurrent encapsulation and synergistic delivery of diverse active components through metal-polyphenol coordination. This approach offers novel strategies for modulating the tumor microenvironment (TME) and enhancing the effectiveness of chemotherapy and immunotherapy. In this study, a core-shell MPN nanodelivery system capable of both long-term cycling and active targeting was constructed through self-assembly and phospholipid surface modification. The system utilizes magnolol (Mag) as the polyphenolic backbone and CDDP and Mn 2+ as coordinating metal nodes. Mag, CDDP, and Mn 2+ release at the tumor site led to the activation of the cGAS-STING pathway through a synergistic effect. Concurrently, ROS overload triggered by Mag drives pyroptosis in tumor cells, releasing pro-inflammatory factors and tumor antigens. These factors promote dendritic cell maturation and CD8 + T cell infiltration, thereby reversing the immunosuppressive microenvironment. This delivery system integrates chemotherapeutic sensitization, pyroptosis induction, STING activation, and active targeting capabilities, demonstrating a novel synergistic strategy that boosts therapeutic efficacy through simultaneously addressing chemoresistance and immune tolerance. This strategy offers a promising avenue for clinical translation, particularly for combined chemotherapy and immunotherapy in NSCLC.",
-   "journal": "Biomaterials",
+   "pmid": "43243470",
+   "title": "Seronegative Autoimmune Hepatitis Leading to Severe Aplastic Anemia in a Pediatric Patient With a History of Neonatal Lupus: A Case Report.",
+   "abstract": "This report describes a rare case of seronegative autoimmune hepatitis in a pediatric patient, complicated by progression to aplastic anemia. Despite therapy with corticosteroids and immunosuppressants, the patient progressed to marrow failure, consistent with hepatitis-associated aplastic anemia. The patient required a hematopoietic stem cell transplant for marrow failure and multidisciplinary management involving hepatology, hematology, and allergy/immunology.",
+   "journal": "Journal of pediatric hematology/oncology",
    "year": "2026",
    "authors": [
-    "Huizhen Li",
-    "Lei Cao",
-    "Yue Shen",
-    "Jieqi Chen",
-    "Chaoyang Hu",
-    "Huimin Tang",
-    "Jiangbing Xiao",
-    "Jiye Yin",
-    "Yingcai Meng",
-    "Xiangping Li"
+    "Ryan Curry",
+    "Jennifer Vasquez Gonzalez",
+    "Natalie Kamberos"
    ],
-   "doi": "10.1016/j.biomaterials.2026.124872",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43242957/"
+   "doi": "10.1097/MPH.0000000000003351",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243470/"
   },
   {
    "pmid": "43243462",
@@ -318,23 +332,21 @@
    "link": "https://pubmed.ncbi.nlm.nih.gov/43241739/"
   },
   {
-   "pmid": "43241490",
-   "title": "Machine learning-based prediction of treatment response in autoimmune hepatitis using serum metabolomics: a stability-filtered and SHAP-driven biomarker discovery study.",
-   "abstract": "Autoimmune hepatitis (AIH) lacks reliable pretreatment predictors of response to immunosuppressive therapy. We developed a metabolomics-based machine-learning framework combining stability-filtered feature selection with a six-model comparison. This single-centre retrospective study included 180 treatment-naive patients with AIH (83 achieved complete biochemical response (CBR), 97 did not). Pretreatment serum was profiled by UPLC-MS/MS metabolomics (254 metabolites). Four filters - differential analysis (FDR d stability &#x2265; 2 - yielded 18 metabolites; the top 10 formed a candidate pool. Six models (XGBoost, Decision Tree, SVM, Logistic Regression, LASSO Logistic, Neural Network) were compared using K &#x2009;=&#x2009;1-10 (60 runs), followed by a prespecified subgroup analysis in non-hormone-treated patients ( n &#x2009;=&#x2009;139), calibration and SHAP assessment. XGBoost at K &#x2009;=&#x2009;5 achieved the highest test-set AUC (0.949, 95% CI 0.904-0.993; cross-validated AUC 0.882&#x2009;&#xb1;&#x2009;0.081; sensitivity 0.818; specificity 0.872). Decision Tree at K &#x2009;=&#x2009;5 provided an interpretable alternative (test AUC 0.948). SVM, logistic regression and LASSO logistic regression showed higher cross-validated AUCs (0.926, 0.921, 0.907), so no&#xa0;superiority is claimed. In the non-hormone subgroup, XGBoost achieved AUC 0.974 and Decision Tree AUC 0.961 (exploratory). XGBoost Brier score was 0.106 (optimism-corrected AUC 0.960; Brier 0.098). Quadruple-layer stability filtering provides a reproducible feature-selection framework. XGBoost trained on five stability-filtered metabolites achieved strong discrimination in this single-centre cohort with exploratory support in the non-hormone subgroup. External multicentre validation and comparison with routine clinical models are required before translation. A quadruple-layer stability filter identified five reproducible serum metabolites from 254 candidates for predicting treatment response in AIH.XGBoost model based on these five metabolites achieved a test AUC of 0.949 and maintained high discrimination (AUC 0.974) in prespecified non-hormone subgroup.Pretreatment serum metabolomics may support early risk stratification in AIH, pending external validation.",
-   "journal": "Annals of medicine",
+   "pmid": "43243486",
+   "title": "Macrophage Nrf1-OASL1 Axis-Mediated Inflammation Exacerbates Steatotic Liver Ischemia/Reperfusion Injury.",
+   "abstract": "Steatotic livers are highly susceptible to ischemia/reperfusion (IR) injury; however, the molecular mechanisms governing macrophage-driven inflammation in this setting remain poorly defined. Nuclear respiratory factor 1 (Nrf1), an endoplasmic reticulum-anchored transcription factor, has been implicated in metabolic and inflammatory homeostasis, yet its role in hepatic macrophages during steatotic liver IR has not been investigated. Nrf1 expression was first characterized in Kupffer cells isolated from murine steatotic livers subjected to IR. Male myeloid-specific Nrf1 knockout mice (Nrf1M-KO) were generated via LysM-Cre; Nrf1FL/FL breeding and subjected to hepatic IR in a high-fat diet-induced steatosis model. Genome-wide transcriptomic profiling of macrophages was performed by RNA sequencing, followed by functional validation using CRISPR-mediated activation of oligoadenylate synthetase-like 1 (OASL1). Myeloid-specific deletion of Nrf1 markedly exacerbated hepatocellular damage, as evidenced by elevated serum alanine aminotransferase levels, aggravated histological necrosis, and augmented production of pro-inflammatory cytokines, including interleukin-1&#x3b2; and tumor necrosis factor-&#x3b1;. Mechanistically, Nrf1 deficiency enhanced NOD-like receptor protein 3 (NLRP3) inflammasome assembly (NLRP3-NEK7 complex) and promoted M1 macrophage polarization. OASL1 was identified as a key transcriptional target of Nrf1, and CRISPR-mediated restoration of Oasl1 suppressed NLRP3 activation and downstream chemokine signaling, particularly C-X-C motif chemokine ligand 10 (CXCL10). Macrophage Nrf1 protects against steatotic liver IR by transcriptionally activating OASL1 in male mice, which restrains NLRP3 inflammasome-driven inflammation and M1 polarization through CXCL10 suppression. The Nrf1-OASL1 axis therefore represents a promising therapeutic target for mitigating steatotic liver IR injury in clinical settings.",
+   "journal": "Shock (Augusta, Ga.)",
    "year": "2026",
    "authors": [
-    "Lifeng Chen",
-    "Zhao Yao",
-    "Guanghua Ma",
-    "Jiajie Qian",
-    "Tianfang Zhang",
-    "Xiaomiao Wu",
-    "Ren Yan"
+    "Qiong Wu",
+    "Shuqin Cheng",
+    "Yao Yao",
+    "Mingwei Sheng",
+    "Fengmei Wang"
    ],
-   "doi": "10.1080/07853890.2026.2781703",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43241490/"
+   "doi": "10.1097/SHK.0000000000002979",
+   "field": "Liver cancer",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243486/"
   },
   {
    "pmid": "43243458",
@@ -367,59 +379,9 @@
    "doi": "10.1136/bmjopen-2026-121918",
    "field": "Liver cancer",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43243297/"
-  },
-  {
-   "pmid": "43242784",
-   "title": "5-HT2/5-HT7 Receptor Antagonists: Mechanochemical Synthesis, Cross-Species Functional Characterization, and ADME/Tox Assessment.",
-   "abstract": "Dual antagonism of serotonin 5-HT2A and 5-HT7 receptors has emerged as a promising strategy for addressing psychotic symptoms and cognitive impairment associated with neuropsychiatric and neurodegenerative disorders. Exploration of an arylsulfonamide-based (2-iodophenoxy)ethyl alicyclic amine chemotype, enabled by a rapid multistep mechanochemical protocol, led to the identification of novel dual 5-HT2A/5-HT7 receptor ligands. Green metrics analyses, including PMI and ChlorTox calculations, demonstrated a substantially reduced environmental footprint of the mechanochemical approach compared with conventional solution-based synthesis. Among the obtained chemical library, compound 4g emerged as the lead candidate, displaying potent antagonism at the 5-HT2A receptor and inverse agonism at the 5-HT7 receptor with its pharmacological profile conserved across human, mouse, and rat receptor orthologs. Notably, 4g exhibited potent antagonistic activity at the closely related 5-HT2B receptor while maintaining high selectivity over other serotonin and dopamine D2 receptors. Furthermore, compound 4g exhibited favorable metabolic stability in rat liver microsomes, passive membrane permeability, and negligible cytotoxicity in multiple cellular models. Collectively, these findings identify 4g as a valuable tool compound for investigating combined 5-HT2/5-HT7 receptor modulation and further support the therapeutic potential of simultaneous blockade in disorders characterized by psychosis and cognitive dysfunction.",
-   "journal": "ACS chemical neuroscience",
-   "year": "2026",
-   "authors": [
-    "Vittorio Canale",
-    "Micha&#x142; Kami&#x144;ski",
-    "Gianluca Laneve",
-    "Grzegorz Sata&#x142;a",
-    "Natalie G Cavalco",
-    "Isabella A Rebek",
-    "Janelle K Lanham",
-    "Arkadiusz Iskrzycki",
-    "Kamil Piska",
-    "Kinga Szafran-Pilch",
-    "Andrzej J Bojarski",
-    "Rafa&#x142; Kurczab",
-    "John D McCorvy",
-    "Pawe&#x142; Zajdel"
-   ],
-   "doi": "10.1021/acschemneuro.6c00675",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43242784/"
-  },
-  {
-   "pmid": "43242726",
-   "title": "Phosphorylation-regulated phase separation of nemo-like kinase suppresses hepatocellular carcinoma by inactivating oncogenic ETV4.",
-   "abstract": "Liquid-liquid phase separation (LLPS) drives biomolecular condensate assembly but its dysregulation in primary liver cancer remains unclear. Here, we identified Nemo-like kinase (NLK) as a tumor suppressor that undergoes LLPS via its N-terminal intrinsically disordered region (IDR). We observed that the tumor-suppressive function of NLK depended on its ability to form condensates, and that the assembly of NLK condensates was dynamically regulated across physiological and pathological states. NLK phosphorylation at S522 (p-NLK(S522)), essential for condensate stability and negatively regulated by protein phosphatase 4 catalytic subunit (PPP4C), is reduced in hepatocellular carcinoma, correlating with poor prognosis and inversely with PPP4C expression. NLK condensates recruit and phosphorylate the oncogenic transcription factor ETV4, impairing its transcriptional activity on target genes such as PD-L1. Collectively, our findings demonstrate that phosphorylation-driven NLK condensate assembly confers tumor-suppressive functions in primary liver cancer.",
-   "journal": "Cell reports",
-   "year": "2026",
-   "authors": [
-    "Shuang-Zhou Peng",
-    "Gui-Qin Ye",
-    "Fang Zhang",
-    "Xu Shen",
-    "Wei-Chen Yu",
-    "Jia-Jia Liang",
-    "Li-Jun Cai",
-    "Ting-Chi Wen",
-    "Jin Ding",
-    "Xiaosheng Yan",
-    "Yang Xu",
-    "Fu-Quan Jiang"
-   ],
-   "doi": "10.1016/j.celrep.2026.118543",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43242726/"
   }
  ],
- "lastUpdated": "2026-12-27T09:39:31.145194+00:00",
+ "lastUpdated": "2026-12-28T03:49:37.628937+00:00",
  "fields": [
   "cardiology",
   "immunotherapy",

@@ -43,7 +43,7 @@
   {
    "name": "我演洛奇",
    "type": "电影",
-   "rating": "7.8",
+   "rating": "7.9",
    "comment": "影片聚焦西尔维斯特·史泰龙和《洛奇》这部经典电影的制作过程，以至背后鲜为人知的传奇故事。</p><p><img src=…",
    "doubanLink": "https://movie.douban.com/subject/36885904/",
    "source": "https://movie.douban.com/subject/36885904/"
@@ -65,14 +65,6 @@
    "source": "https://movie.douban.com/subject/35807331/"
   },
   {
-   "name": "天生胆小鬼",
-   "type": "书籍",
-   "rating": "8.6",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38925872/",
-   "source": "https://book.douban.com/subject/38925872/"
-  },
-  {
    "name": "严密监视的列车",
    "type": "书籍",
    "rating": "8.4",
@@ -81,53 +73,61 @@
    "source": "https://book.douban.com/subject/38608108/"
   },
   {
-   "name": "约翰·契弗日记",
-   "type": "书籍",
-   "rating": "8",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38480545/",
-   "source": "https://book.douban.com/subject/38480545/"
-  },
-  {
-   "name": "捍卫历史",
-   "type": "书籍",
-   "rating": "8.4",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/37869097/",
-   "source": "https://book.douban.com/subject/37869097/"
-  },
-  {
-   "name": "学则须疑",
+   "name": "心物件",
    "type": "书籍",
    "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38676732/",
+   "source": "https://book.douban.com/subject/38676732/"
+  },
+  {
+   "name": "地图谜案",
+   "type": "书籍",
+   "rating": "7.7",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38532617/",
+   "source": "https://book.douban.com/subject/38532617/"
+  },
+  {
+   "name": "我之小史",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39078347/",
+   "source": "https://book.douban.com/subject/39078347/"
+  },
+  {
+   "name": "暗涌",
+   "type": "书籍",
+   "rating": "9.5",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39011887/",
+   "source": "https://book.douban.com/subject/39011887/"
+  },
+  {
+   "name": "与神为邻",
+   "type": "书籍",
+   "rating": "8.8",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39010165/",
+   "source": "https://book.douban.com/subject/39010165/"
+  },
+  {
+   "name": "完美的碎片",
+   "type": "书籍",
+   "rating": "8.3",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38923202/",
-   "source": "https://book.douban.com/subject/38923202/"
+   "doubanLink": "https://book.douban.com/subject/38597178/",
+   "source": "https://book.douban.com/subject/38597178/"
   },
   {
-   "name": "胡桃木农场笔记",
+   "name": "你的来信是我的历险",
    "type": "书籍",
-   "rating": "8.6",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38926072/",
-   "source": "https://book.douban.com/subject/38926072/"
-  },
-  {
-   "name": "离家",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39061988/",
-   "source": "https://book.douban.com/subject/39061988/"
-  },
-  {
-   "name": "论自然魔法",
-   "type": "书籍",
-   "rating": "",
+   "rating": "8.2",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38535083/",
-   "source": "https://book.douban.com/subject/38535083/"
+   "doubanLink": "https://book.douban.com/subject/38672019/",
+   "source": "https://book.douban.com/subject/38672019/"
   }
  ],
- "lastUpdated": "2026-12-27T09:39:46.035625+00:00"
+ "lastUpdated": "2026-12-28T03:49:39.875962+00:00"
 }

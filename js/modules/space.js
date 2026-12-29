@@ -421,13 +421,18 @@ async function fetchLitJson() {
 }
 
 function litItemHtml(it, kind) {
-  const tag = kind === 'poem'
-    ? `<span class="chip">${esc(it.dynasty || '诗词')}</span>`
-    : `<span class="chip">${esc(it.author || '散文')}</span>`;
+  let tag;
+  if (kind === 'poem') {
+    const dyn = it.dynasty || '诗词';
+    tag = `<span class="chip">${esc(it.author ? `${dyn} · ${it.author}` : dyn)}</span>`;
+  } else {
+    tag = `<span class="chip">${esc(it.author || '散文')}</span>`;
+  }
+  const src = it.source ? `<span style="opacity:0.5;">${esc(it.source)}</span>` : '';
   return `
     <a class="lit-item" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">
       <div class="lit-name">${esc(it.title)}</div>
-      <div class="lit-meta">${tag}<span style="opacity:0.6;">阅读原文 ↗</span></div>
+      <div class="lit-meta">${tag}${src}<span style="opacity:0.6;">阅读原文 ↗</span></div>
     </a>`;
 }
 
@@ -437,7 +442,12 @@ function renderLiterature() {
   const essayBox = $('#lit-essay-list');
   const status = $('#lit-status');
   if (status) status.innerHTML = '';
-  const poems = dailyPick(litData.poems || FALLBACK_LIT.poems, 10, 'poem' + litSalt);
+  // 当日 10 首由服务端多源诗词库轮换生成（data/literature.json 的 today.poems），
+  // 点击「换一批」时再从整池（数百首）里按日期+盐随机抽取
+  const todayPoems = (litSalt === 0 && Array.isArray(litData.today?.poems) && litData.today.poems.length >= 5)
+    ? litData.today.poems.slice(0, 10)
+    : null;
+  const poems = todayPoems || dailyPick(litData.poems || FALLBACK_LIT.poems, 10, 'poem' + litSalt);
   const essays = dailyPick(litData.essays || FALLBACK_LIT.essays, 10, 'essay' + litSalt);
   if (poemBox) poemBox.innerHTML = poems.map((p) => litItemHtml(p, 'poem')).join('');
   if (essayBox) essayBox.innerHTML = essays.map((e) => litItemHtml(e, 'essay')).join('');

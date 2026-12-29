@@ -9,6 +9,7 @@ MedNotes 每日数据生成器（服务端执行，GitHub Actions 每日 11:00 �
 """
 import json
 import os
+import random
 import re
 import ssl
 import time
@@ -814,10 +815,318 @@ LIT_STATIC = {
     'essays': [{'title': t, 'author': a, 'url': LIT_URL_MAP[t]} for t, a in LIT_ESSAYS],
 }
 
-def gen_literature():
-    data = {k: list(v) for k, v in LIT_STATIC.items()}
-    data['lastUpdated'] = datetime.datetime.now(datetime.timezone.utc).isoformat()
-    return data
+# ---------------- 文学经典：多源诗词库 + 每日轮换（2026-12-29 重构） ----------------
+# 旧实现：literature.json 里永远只有 46 首诗词，全部来自古诗文网一个站点，内容写死在脚本里，
+#         前端 dailyPick 从固定 46 首里按日期随机取 10 首 —— 池子太小，天天大面积重复，且从不增长。
+# 新实现：服务端每天从古诗文网列表页 + 可可诗词网（唐诗库/三百首典藏）抓取新诗入池，
+#         滚动维护一个最多 LIT_POOL_CAP 首的诗词库，并按“近 N 天已展示过的不再出、多来源轮流上”的
+#         规则挑出当日 10 首写入 today.poems；客户端优先展示 today.poems。
+LIT_DAILY_N = 10
+LIT_POOL_CAP = 900
+LIT_AVOID_DAYS = 21        # 动态池：21 天内展示过的不再展示
+LIT_CLASSIC_AVOID_DAYS = 9  # 经典精选仅 46 首，缩短回避窗口（约 11 天一轮）
+LIT_HISTORY_DAYS = 50
+LIT_GW_PAGES = 8           # 古诗文网每日抽 8 个列表页（每页约 10 首）
+LIT_KK_PAGES = 3           # 可可诗词网每日抽 3 个唐诗列表页（每页约 15 首）
+
+_LIT_GW_LIST = 'https://www.gushiwen.cn/shiwens/default.aspx?page=%d&tstr=&astr=&cstr=&xstr='
+_LIT_GW_HOME = 'https://www.gushiwen.cn/'
+_LIT_KK_LIST = 'https://www.kekeshici.com/niandai/tangdai/list_8_%d.html'
+
+_LIT_DYNASTY_ALIAS = {'唐代': '唐', '宋代': '宋', '南北朝': '南北朝', '金朝': '金', '金代': '金',
+                      '两汉': '汉', '汉代': '汉', '先秦': '先秦', '元代': '元', '明代': '明',
+                      '清代': '清', '五代': '五代', '隋代': '隋', '魏晋': '魏晋', '秦代': '秦',
+                      '近代': '近现代', '现代': '近现代', '唐': '唐', '宋': '宋', '元': '元',
+                      '明': '明', '清': '清', '汉': '汉', '隋': '隋', '金': '金'}
+_LIT_KK_DYNASTY = {'tangdai': '唐', 'songdai': '宋', 'yuandai': '元', 'mingdai': '明',
+                   'qingdai': '清', 'xianqin': '先秦', 'handai': '汉', 'weijin': '魏晋',
+                   'nanbeichao': '南北朝', 'suidai': '隋'}
+# 命中即判为文言/史传/赋赞（不是诗或词），不收
+_LIT_BAD_SUFFIX = re.compile(r'(赞|记|序|表|疏|碑|铭|赋|论|说|传|诏|策|檄|祭文|世家|本纪|列传)$')
+_LIT_BAD_WORD = re.compile(r'(节选|列传|世家|本纪|易箦|并序|自序|后序|外传|自传|颂)')
+
+def fetch_text(url, timeout=TIMEOUT, encodings=('utf-8', 'gb18030')):
+    """抓取网页并按候选编码解码（可可诗词网为 GBK）"""
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=timeout, context=ctx) as r:
+        raw = r.read()
+    for enc in encodings:
+        try:
+            return raw.decode(enc)
+        except Exception:
+            continue
+    return raw.decode('utf-8', 'ignore')
+
+def _lit_clean_title(t):
+    t = html.unescape(t or '')
+    t = re.sub(r'<[^>]+>', '', t)
+    return re.sub(r'\s+', ' ', t).strip().strip('《》').strip()
+
+def _lit_dynasty(d):
+    d = (d or '').strip()
+    return _LIT_DYNASTY_ALIAS.get(d, '')
+
+def _lit_accept(title, dynasty, content='', author=''):
+    """过滤文言/史传/赋赞与异常标题，只留可读的诗词"""
+    if not (2 <= len(title) <= 24) or not dynasty:
+        return False
+    if re.search(r'[《》<>〈〉]', title):
+        return False
+    if re.search(r'[《》<>〈〉]', author or ''):
+        return False
+    if (author or '').strip() in ('其他', '不详', '未知', '无'):
+        return False
+    if re.search(r'其[一二三四五六七八九十]$', title) or '【' in title:
+        return False
+    if _LIT_BAD_WORD.search(title) or _LIT_BAD_SUFFIX.search(title):
+        return False
+    if content:
+        c = content.strip()
+        if len(c) > 150 or c.count('也') >= 4 or '曰' in c:
+            return False
+    return True
+
+_LIT_TA_RE = re.compile(r'<textarea[^>]*id="txtare\d+"[^>]*>([\s\S]*?)</textarea>')
+_LIT_GW_ITEM = re.compile(r'^(.*?)——\s*([^·—《]+?)\s*·\s*(.+?)\s*《(.+?)》\s*(https?://\S+)')
+_LIT_KK_ITEM = re.compile(r'<a href="(/niandai/tangdai/[a-z]+/\d+\.html)"[^>]*>([^<]+)</a>\s*<span>·</span>\s*<a href=\'[^\']+\'>([^<]+)</a>')
+
+def _lit_parse_gushiwen_html(h):
+    out = []
+    for t in _LIT_TA_RE.findall(h):
+        s = html.unescape(t).strip().replace('\n', ' ')
+        m = _LIT_GW_ITEM.match(s)
+        if not m:
+            continue
+        content, dyn, author, title, url = m.groups()
+        title = _lit_clean_title(title)
+        dyn = _lit_dynasty(dyn)
+        if _lit_accept(title, dyn, content, author):
+            out.append({'title': title, 'dynasty': dyn, 'author': author.strip(),
+                        'url': url.strip(), 'source': '古诗文网'})
+    return out
+
+def _lit_fetch_gushiwen(rng):
+    out = []
+    pages = rng.sample(range(1, 1500), LIT_GW_PAGES)
+    for p in pages:
+        try:
+            out.extend(_lit_parse_gushiwen_html(fetch(_LIT_GW_LIST % p, 20)))
+        except Exception as e:
+            print('[warn] 诗词源 古诗文网 page %d 失败: %s' % (p, e), flush=True)
+    try:
+        out.extend(_lit_parse_gushiwen_html(fetch(_LIT_GW_HOME, 20)))
+    except Exception as e:
+        print('[warn] 诗词源 古诗文网 首页失败: %s' % e, flush=True)
+    return out
+
+_LIT_KK300_SECTIONS = [('tangshi300', '唐'), ('songci300', '宋'), ('songshi300', '宋')]
+
+def _lit_fetch_kekeshi300(rng):
+    """可可诗词网 唐诗三百首 / 宋词三百首 / 宋诗三百首（每日抽 2 个分卷 × 2 页）"""
+    out = []
+    for sec, dyn in rng.sample(_LIT_KK300_SECTIONS, 2):
+        base = 'https://www.kekeshici.com/%s/' % sec
+        try:
+            h0 = fetch_text(base, 25)
+        except Exception as e:
+            print('[warn] 诗词源 可可三百首 %s 失败: %s' % (sec, e), flush=True)
+            continue
+        pages = [h0]
+        m = re.search(r'list_(\d+)_2\.html', h0)
+        if m:
+            pid = m.group(1)
+            for pg in rng.sample(range(2, 22), 2):
+                try:
+                    pages.append(fetch_text('https://www.kekeshici.com/%s/list_%s_%d.html' % (sec, pid, pg), 25))
+                except Exception as e:
+                    print('[warn] 诗词源 可可三百首 %s p%d 失败: %s' % (sec, pg, e), flush=True)
+        for h in pages:
+            for path, txt, tail in re.findall(r'<h4><a href="([^"]+\.html)"\s*>([^<]+)</a>([\s\S]{0,200}?)</h4>', h):
+                txt = html.unescape(re.sub(r'<[^>]+>', '', txt)).strip().rstrip('鉴赏').strip()
+                mt = re.search(r'《(.+?)》', txt)
+                if not mt:
+                    continue
+                title = _lit_clean_title(mt.group(1))
+                if not title:
+                    continue
+                author = txt.split('《')[0].strip()
+                if not author:
+                    ma = re.search(r"<span>·</span>\s*<a[^>]*>([^<]+)</a>", tail)
+                    author = ma.group(1).strip() if ma else ''
+                if _lit_accept(title, dyn, '', author):
+                    out.append({'title': title, 'dynasty': dyn, 'author': author,
+                                'url': 'https://www.kekeshici.com' + path, 'source': '可可诗词·三百首'})
+    return out
+
+def _lit_fetch_kekeshici(rng):
+    out = []
+    pages = rng.sample(range(1, 46), LIT_KK_PAGES)
+    for p in pages:
+        try:
+            h = fetch_text(_LIT_KK_LIST % p, 25)
+        except Exception as e:
+            print('[warn] 诗词源 可可诗词网 page %d 失败: %s' % (p, e), flush=True)
+            continue
+        for path, title, author in _LIT_KK_ITEM.findall(h):
+            title = _lit_clean_title(title)
+            seg = path.split('/')
+            dyn = _LIT_KK_DYNASTY.get(seg[2] if len(seg) > 2 else '', '')
+            if _lit_accept(title, dyn, '', author):
+                out.append({'title': title, 'dynasty': dyn, 'author': author.strip(),
+                            'url': 'https://www.kekeshici.com' + path, 'source': '可可诗词网'})
+    return out
+
+_LIT_SOURCE_ORDER = ['古诗文网', '可可诗词·三百首', '可可诗词网', '经典精选']
+
+def _lit_key(it):
+    return re.sub(r'[^0-9a-z\u4e00-\u9fff]+', '', (it.get('title', '') + '|' + it.get('author', '')).lower())
+
+def gen_literature(out_dir='data'):
+    today = datetime.date.today()
+    rng = random.Random('mednotes-lit-' + today.isoformat())
+    prev = {}
+    try:
+        with open(os.path.join(out_dir, 'literature.json'), encoding='utf-8') as f:
+            prev = json.load(f) or {}
+    except Exception:
+        prev = {}
+
+    # 1) 以已有池为底（含用户已看到的全部条目），再并入今天抓到的新诗
+    pool, seen_url, seen_key, anon = [], set(), set(), {}
+    def _tk(title, dynasty):
+        return re.sub(r'[^0-9a-z\u4e00-\u9fff]+', '', (title + '|' + (dynasty or '')).lower())
+    def _push(it):
+        url = (it.get('url') or '').strip()
+        title = _lit_clean_title(it.get('title'))
+        if not url or not title:
+            return False
+        lk = url.rstrip('/').lower()
+        author = (it.get('author') or '').strip()
+        dynasty = it.get('dynasty') or ''
+        k = _lit_key({'title': title, 'author': author})
+        if lk in seen_url or (k and k in seen_key):
+            return False
+        tk = _tk(title, dynasty)
+        if tk in anon:
+            # 同名同朝条目重复：若新条目带作者、旧条目缺作者，则回填作者
+            if author and not anon[tk]['author']:
+                anon[tk]['author'] = author
+            return False
+        seen_url.add(lk)
+        if k:
+            seen_key.add(k)
+        rec = {'title': title, 'dynasty': dynasty, 'author': author,
+               'url': url, 'source': it.get('source') or '古诗文网',
+               'firstSeen': it.get('firstSeen') or today.isoformat()}
+        if not author:
+            anon[tk] = rec
+        pool.append(rec)
+        return True
+
+    classic_urls = {it['url'].rstrip('/').lower() for it in LIT_STATIC['poems']}
+    for it in (prev.get('poems') or []):
+        if it.get('source') == '诗词文集录':
+            continue  # 该源多为释家偈颂、同名重复，整改时清退
+        src = it.get('source') or ('经典精选' if (it.get('url') or '').rstrip('/').lower() in classic_urls else '古诗文网')
+        _push({**it, 'source': src})
+    # 经典精选（静态 46 首）：固定以 '经典精选' 来源入库
+    for it in LIT_STATIC['poems']:
+        _push({'title': it['title'], 'dynasty': it.get('dynasty', ''), 'author': it.get('author', ''),
+               'url': it['url'], 'source': '经典精选', 'firstSeen': '2026-01-01'})
+
+    fresh = []
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        futs = [ex.submit(_lit_fetch_gushiwen, rng), ex.submit(_lit_fetch_kekeshi300, rng),
+                ex.submit(_lit_fetch_kekeshici, rng)]
+        for fut in futs:
+            try:
+                fresh.extend(fut.result() or [])
+            except Exception as e:
+                print('[warn] 诗词库抓取失败: %s' % e, flush=True)
+
+    rng.shuffle(fresh)
+    added = sum(1 for it in fresh if _push(it))
+
+    # 2) 池子封顶：优先淘汰最老的动态条目（经典精选永久保留）
+    if len(pool) > LIT_POOL_CAP:
+        classics = [p for p in pool if p['source'] == '经典精选']
+        dyn = sorted([p for p in pool if p['source'] != '经典精选'], key=lambda x: x.get('firstSeen', ''), reverse=True)
+        pool = classics + dyn[:max(0, LIT_POOL_CAP - len(classics))]
+
+    # 3) 已展示历史：近 N 天出现过的 url 不再出（经典精选用更短的回避窗口）
+    hist = prev.get('shown') if isinstance(prev.get('shown'), dict) else {}
+    hist = {d: v for d, v in hist.items() if isinstance(v, list)}
+    def _recent_urls(days):
+        cut = (today - datetime.timedelta(days=days)).isoformat()
+        s = set()
+        for d, urls in hist.items():
+            if d >= cut:
+                s.update(u.rstrip('/').lower() for u in urls)
+        return s
+    recent_dyn = _recent_urls(LIT_AVOID_DAYS)
+    recent_cls = _recent_urls(LIT_CLASSIC_AVOID_DAYS)
+
+    def _is_recent(p):
+        lk = p['url'].rstrip('/').lower()
+        return lk in (recent_cls if p['source'] == '经典精选' else recent_dyn)
+
+    # 4) 当日 10 首：按来源轮流取（古诗文网 / 可可诗词·三百首 / 可可诗词网 / 经典精选），
+    #    同一来源内随机，优先取没过期的；不足时放宽为“最久没展示过”的
+    groups = {}
+    for p in pool:
+        if not _is_recent(p):
+            groups.setdefault(p['source'], []).append(p)
+    for g in groups.values():
+        rng.shuffle(g)
+    last_shown = {}
+    for d, urls in hist.items():
+        for u in urls:
+            lk = u.rstrip('/').lower()
+            if lk not in last_shown or d > last_shown[lk]:
+                last_shown[lk] = d
+
+    today_pick, picked, used_authors = [], set(), set()
+    while len(today_pick) < LIT_DAILY_N:
+        progressed = False
+        for src in _LIT_SOURCE_ORDER:
+            if len(today_pick) >= LIT_DAILY_N:
+                break
+            g = groups.get(src) or []
+            while g:
+                p = g.pop(0)
+                if p['url'] in picked:
+                    continue
+                a = (p.get('author') or '').strip()
+                if a and a in used_authors:   # 同一作者一天只出一首，避免某位诗人刷屏
+                    continue
+                today_pick.append(p); picked.add(p['url']); progressed = True
+                if a:
+                    used_authors.add(a)
+                break
+        if not progressed:
+            break
+    if len(today_pick) < LIT_DAILY_N:
+        # 兜底：按最久未展示排序补齐
+        rest = [p for p in pool if p['url'] not in picked]
+        rest.sort(key=lambda p: last_shown.get(p['url'].rstrip('/').lower(), ''))
+        today_pick.extend(rest[:LIT_DAILY_N - len(today_pick)])
+    today_pick = today_pick[:LIT_DAILY_N]
+
+    # 5) 更新展示历史（只保留近 LIT_HISTORY_DAYS 天）
+    hist[today.isoformat()] = [p['url'] for p in today_pick]
+    cut = (today - datetime.timedelta(days=LIT_HISTORY_DAYS)).isoformat()
+    hist = {d: v for d, v in hist.items() if d >= cut}
+
+    from collections import Counter
+    stats = dict(Counter(p['source'] for p in pool))
+    print('[literature] 诗词池 %d 首（%s），今日新入 %d 首，本轮新抓 %d 首；今日选 %d 首：%s' % (
+        len(pool), '，'.join('%s %d' % (k, v) for k, v in stats.items()), added, len(fresh),
+        len(today_pick), '，'.join('%s %d' % (k, v) for k, v in Counter(p['source'] for p in today_pick).items())), flush=True)
+
+    return {'poems': pool, 'essays': list(LIT_STATIC['essays']),
+            'today': {'date': today.isoformat(), 'poems': today_pick},
+            'shown': hist, 'poolStats': stats,
+            'lastUpdated': datetime.datetime.now(datetime.timezone.utc).isoformat()}
 
 # ---------------- 全历史热帖（全历史网站历史帖子，点击跳转原帖） ----------------
 # 来源：https://m2.allhistory.com/ （全历史/全知识）官方推荐历史文章，
@@ -919,7 +1228,7 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     results = {}
     with ThreadPoolExecutor(max_workers=4) as ex:
-        jobs = {'papers': ex.submit(gen_papers), 'mednews': ex.submit(gen_mednews, out_dir), 'briefing': ex.submit(gen_briefing), 'douban': ex.submit(gen_douban), 'literature': ex.submit(gen_literature), 'allhistory': ex.submit(gen_allhistory), 'zgbk': ex.submit(gen_zgbk)}
+        jobs = {'papers': ex.submit(gen_papers), 'mednews': ex.submit(gen_mednews, out_dir), 'briefing': ex.submit(gen_briefing), 'douban': ex.submit(gen_douban), 'literature': ex.submit(gen_literature, out_dir), 'allhistory': ex.submit(gen_allhistory), 'zgbk': ex.submit(gen_zgbk)}
         for name, fut in jobs.items():
             try:
                 results[name] = fut.result()
@@ -933,7 +1242,12 @@ def main():
             continue
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(results[name], f, ensure_ascii=False, indent=1)
-        n = len(results[name].get('items', [])) if name != 'briefing' else sum(len(c.get('items', [])) for c in results[name].get('categories', []))
+        if name == 'literature':
+            n = len(results[name].get('poems', []))
+        elif name == 'briefing':
+            n = sum(len(c.get('items', [])) for c in results[name].get('categories', []))
+        else:
+            n = len(results[name].get('items', []))
         print('OK %s -> %s (%d items)' % (name, path, n), flush=True)
 
 if __name__ == '__main__':

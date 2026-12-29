@@ -551,6 +551,11 @@ def gen_progress(out_dir='data'):
         items.sort(key=lambda x: (x['time'], x['firstSeen']), reverse=True)
         out[cat] = items[:PROGRESS_PER_CAT]
         print('[progress] %s -> %d 条' % (cat, len(out[cat])), flush=True)
+    if not out['disease'] and not out['drug']:
+        keep = {'disease': prev.get('disease') or [], 'drug': prev.get('drug') or []}
+        if keep['disease'] or keep['drug']:
+            print('[warn] progress 全部抓取为空，保留上次数据', flush=True)
+            return keep
     return out
 
 # ---------------- briefing ----------------

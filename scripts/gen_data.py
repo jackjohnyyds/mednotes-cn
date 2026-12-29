@@ -1013,6 +1013,110 @@ def _lit_fetch_kekeshici(rng):
 
 _LIT_SOURCE_ORDER = ['古诗文网', '可可诗词·三百首', '可可诗词网', '经典精选']
 
+# ---- 近现代散文：可可诗词网「散文」各栏目（名篇/精选/赏析/杂文/学生散文/朱自清） ----
+# 2026-12-29：旧实现 essays 直接返回写死的 24 篇静态列表，从不抓取、永不更新；
+# 现改为抓取各散文栏目列表页入池（池上限 500），沿用「池子 + shownEssays 历史」每日轮流出 10 篇。
+LIT_ESSAY_DAILY_N = 10
+LIT_ESSAY_POOL_CAP = 500
+LIT_ESSAY_AVOID_DAYS = 30
+LIT_ESSAY_HISTORY_DAYS = 90
+_LIT_ESSAY_SUBS = [
+    ('mingpian', '散文名篇', 492),
+    ('sanwenjingxuan', '散文精选', 505),
+    ('sanwenshangxi', '散文赏析', 491),
+    ('zawenjs', '杂文鉴赏', 950),
+    ('xueshengshiwen', '学生散文', 720),
+    ('zhuziqing', '朱自清散文', 977),
+]
+_LIT_ESSAY_SRC_ORDER = ['经典精选', '散文名篇', '散文精选', '散文赏析', '杂文鉴赏', '学生散文', '朱自清散文']
+_LIT_ESSAY_BAD = ('赏析', '读后感', '阅读', '主旨', '节选', '序言', '（上）', '（下）', '(上)', '(下)')
+_LIT_ESSAY_BAD_AUTHOR = ('百家讲坛', '我看', '北方人', '南方人', '散文', '杂文', '诗词', '古诗', '唐诗', '宋词', '美文', '阅读', '文学', '经典', '名篇', '精选', '赏析', '原创', '作者')
+_LIT_ESSAY_BAD_TITLE = ('我看', '百家讲坛', '北方人', '南方人', '散文赏析', '散文精选', '散文名篇', '杂文鉴赏', '学生散文', '朱自清散文')
+
+def _essay_clean(t):
+    t = html.unescape(t or '')
+    t = re.sub(r'<[^>]+>', '', t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+def _lit_essay_accept(title, author=''):
+    if not title or not (2 <= len(title) <= 26):
+        return False
+    if re.search(r'[《》〈〉<>]', title):
+        return False
+    if any(w in title for w in _LIT_ESSAY_BAD):
+        return False
+    if title in _LIT_ESSAY_BAD_TITLE:
+        return False
+    if author and (len(author) > 8 or len(author) < 2 or re.search(r'[《》〈〉0-9a-zA-Z|]', author)):
+        return False
+    return True
+
+def _lit_essay_parse(raw):
+    """列表标题 -> (标题, 作者)。兼容三类写法：「标题　作者」「作者《标题》赏析」「（作者）《标题》」"""
+    t = _essay_clean(raw)
+    if not t:
+        return None
+    t = t.split('阅读|')[0].strip()
+    author, title = '', t
+    m = re.match(r'^[（(]([^）)]{1,10})[）)]\s*《(.+?)》', t)
+    if m:
+        author, title = m.group(1), m.group(2)
+    else:
+        m = re.match(r'^(.{1,10}?)《(.+?)》\s*(?:赏析[一二三四五六七八九十\d]*)?$', t)
+        if m and not re.search(r'[，。！？、]', m.group(1)):
+            author, title = m.group(1), m.group(2)
+        else:
+            m = re.match(r'^(.+?)[\u3000\s]+([\u4e00-\u9fff·]{2,6})$', t)
+            if m:
+                title, author = m.group(1), m.group(2)
+            else:
+                title = re.sub(r'\s*(?:赏析[一二三四五六七八九十\d]*)$', '', t)
+    author = re.sub(r'\s+', '', author or '')
+    if author in ('佚名', '未知', '不详', '无'):
+        author = ''
+    if any(w in author for w in _LIT_ESSAY_BAD_AUTHOR):
+        author = ''
+    title = re.sub(r'[（(]\s*节选\s*[）)]', '', title).strip()
+    title = re.sub(r'\s*节选$', '', title).strip()
+    if not _lit_essay_accept(title, author):
+        return None
+    return title, author
+
+def _lit_essay_parse_html(h, sec_name):
+    out, seen = [], set()
+    for path, raw in re.findall(r'href="(/sanwen/[a-z]+/\d+\.html)"[^>]*>([\s\S]{2,80}?)</a>', h):
+        raw = _essay_clean(raw)
+        if not raw or raw in seen:
+            continue
+        seen.add(raw)
+        r = _lit_essay_parse(raw)
+        if not r:
+            continue
+        title, author = r
+        out.append({'title': title, 'author': author, 'url': 'https://www.kekeshici.com' + path,
+                    'source': sec_name})
+    return out
+
+def _lit_fetch_essays(rng):
+    out = []
+    for sec, name, pid in _LIT_ESSAY_SUBS:
+        base = 'https://www.kekeshici.com/sanwen/%s/' % sec
+        try:
+            h0 = fetch_text(base, 25)
+        except Exception as e:
+            print('[warn] 散文源 %s 栏目页失败: %s' % (name, e), flush=True)
+            continue
+        out.extend(_lit_essay_parse_html(h0, name))
+        mx = [int(x) for x in re.findall(r'list_%d_(\d+)\.html' % pid, h0)]
+        if mx:
+            pg = rng.randint(2, max(2, max(mx)))
+            try:
+                h1 = fetch_text('https://www.kekeshici.com/sanwen/%s/list_%d_%d.html' % (sec, pid, pg), 25)
+                out.extend(_lit_essay_parse_html(h1, name))
+            except Exception as e:
+                print('[warn] 散文源 %s 第%d页失败: %s' % (name, pg, e), flush=True)
+    return out
+
 def _lit_key(it):
     return re.sub(r'[^0-9a-z\u4e00-\u9fff]+', '', (it.get('title', '') + '|' + it.get('author', '')).lower())
 
@@ -1069,15 +1173,20 @@ def gen_literature(out_dir='data'):
         _push({'title': it['title'], 'dynasty': it.get('dynasty', ''), 'author': it.get('author', ''),
                'url': it['url'], 'source': '经典精选', 'firstSeen': '2026-01-01'})
 
-    fresh = []
-    with ThreadPoolExecutor(max_workers=3) as ex:
+    fresh, essay_fresh = [], []
+    with ThreadPoolExecutor(max_workers=4) as ex:
         futs = [ex.submit(_lit_fetch_gushiwen, rng), ex.submit(_lit_fetch_kekeshi300, rng),
                 ex.submit(_lit_fetch_kekeshici, rng)]
+        efut = ex.submit(_lit_fetch_essays, rng)
         for fut in futs:
             try:
                 fresh.extend(fut.result() or [])
             except Exception as e:
                 print('[warn] 诗词库抓取失败: %s' % e, flush=True)
+        try:
+            essay_fresh = efut.result() or []
+        except Exception as e:
+            print('[warn] 散文库抓取失败: %s' % e, flush=True)
 
     rng.shuffle(fresh)
     added = sum(1 for it in fresh if _push(it))
@@ -1158,36 +1267,269 @@ def gen_literature(out_dir='data'):
         len(pool), '，'.join('%s %d' % (k, v) for k, v in stats.items()), added, len(fresh),
         len(today_pick), '，'.join('%s %d' % (k, v) for k, v in Counter(p['source'] for p in today_pick).items())), flush=True)
 
-    return {'poems': pool, 'essays': list(LIT_STATIC['essays']),
-            'today': {'date': today.isoformat(), 'poems': today_pick},
-            'shown': hist, 'poolStats': stats,
+    # 5b) 近现代散文：与诗词独立的池子 + 每日 10 篇轮换
+    epool, e_url, e_key = [], set(), set()
+    def _epush(it, fs=None):
+        url = (it.get('url') or '').strip()
+        title = (it.get('title') or '').strip()
+        author = (it.get('author') or '').strip()
+        if not url or not title:
+            return False
+        lk = url.rstrip('/').lower()
+        k = _lit_key({'title': title, 'author': author})
+        if lk in e_url or (k and k in e_key):
+            return False
+        e_url.add(lk)
+        if k:
+            e_key.add(k)
+        epool.append({'title': title, 'author': author, 'url': url,
+                      'source': it.get('source') or '经典精选',
+                      'firstSeen': it.get('firstSeen') or fs or today.isoformat()})
+        return True
+    for it in (prev.get('essays') or []):
+        _epush({'title': it.get('title'), 'author': it.get('author'), 'url': it.get('url'),
+                'source': it.get('source') or '经典精选',
+                'firstSeen': it.get('firstSeen') or '2026-01-01'})
+    for it in LIT_STATIC['essays']:
+        _epush({'title': it['title'], 'author': it.get('author', ''), 'url': it['url'],
+                'source': '经典精选', 'firstSeen': '2026-01-01'})
+    rng.shuffle(essay_fresh)
+    eadd = sum(1 for it in essay_fresh if _epush(it))
+    if len(epool) > LIT_ESSAY_POOL_CAP:
+        ecls = [p for p in epool if p['source'] == '经典精选']
+        edyn = sorted([p for p in epool if p['source'] != '经典精选'], key=lambda x: x.get('firstSeen', ''), reverse=True)
+        epool = ecls + edyn[:max(0, LIT_ESSAY_POOL_CAP - len(ecls))]
+    ehist = prev.get('shownEssays') if isinstance(prev.get('shownEssays'), dict) else {}
+    ehist = {d: v for d, v in ehist.items() if isinstance(v, list)}
+    ecut_dyn = (today - datetime.timedelta(days=LIT_ESSAY_AVOID_DAYS)).isoformat()
+    ecut_cls = (today - datetime.timedelta(days=LIT_CLASSIC_AVOID_DAYS)).isoformat()
+    erecent_dyn, erecent_cls = set(), set()
+    for d, urls in ehist.items():
+        us = [u.rstrip('/').lower() for u in urls]
+        if d >= ecut_dyn:
+            erecent_dyn.update(us)
+        if d >= ecut_cls:
+            erecent_cls.update(us)
+    def _eis_recent(p):
+        lk = p['url'].rstrip('/').lower()
+        return lk in (erecent_cls if p['source'] == '经典精选' else erecent_dyn)
+    egroups = {}
+    for p in epool:
+        if not _eis_recent(p):
+            egroups.setdefault(p['source'], []).append(p)
+    for g in egroups.values():
+        rng.shuffle(g)
+    elast = {}
+    for d, urls in ehist.items():
+        for u in urls:
+            lk = u.rstrip('/').lower()
+            if lk not in elast or d > elast[lk]:
+                elast[lk] = d
+    etoday, epicked, eused = [], set(), set()
+    while len(etoday) < LIT_ESSAY_DAILY_N:
+        progressed = False
+        for src in _LIT_ESSAY_SRC_ORDER:
+            if len(etoday) >= LIT_ESSAY_DAILY_N:
+                break
+            g = egroups.get(src) or []
+            while g:
+                p = g.pop(0)
+                if p['url'] in epicked:
+                    continue
+                a = (p.get('author') or '').strip()
+                if a and a in eused:   # 同一作者一天只出一篇
+                    continue
+                etoday.append(p); epicked.add(p['url']); progressed = True
+                if a:
+                    eused.add(a)
+                break
+        if not progressed:
+            break
+    if len(etoday) < LIT_ESSAY_DAILY_N:
+        erest = [p for p in epool if p['url'] not in epicked]
+        erest.sort(key=lambda p: elast.get(p['url'].rstrip('/').lower(), ''))
+        etoday.extend(erest[:LIT_ESSAY_DAILY_N - len(etoday)])
+    etoday = etoday[:LIT_ESSAY_DAILY_N]
+    ehist[today.isoformat()] = [p['url'] for p in etoday]
+    ecut = (today - datetime.timedelta(days=LIT_ESSAY_HISTORY_DAYS)).isoformat()
+    ehist = {d: v for d, v in ehist.items() if d >= ecut}
+    estats = dict(Counter(p['source'] for p in epool))
+    print('[literature] 散文池 %d 篇（%s），今日新入 %d 篇，本轮新抓 %d 篇；今日选 %d 篇：%s' % (
+        len(epool), '，'.join('%s %d' % (k, v) for k, v in estats.items()), eadd, len(essay_fresh),
+        len(etoday), '，'.join('%s' % p['title'] for p in etoday[:4])), flush=True)
+
+    return {'poems': pool, 'essays': epool,
+            'today': {'date': today.isoformat(), 'poems': today_pick, 'essays': etoday},
+            'shown': hist, 'shownEssays': ehist, 'poolStats': stats, 'essayPoolStats': estats,
             'lastUpdated': datetime.datetime.now(datetime.timezone.utc).isoformat()}
 
-# ---------------- 全历史热帖（全历史网站历史帖子，点击跳转原帖） ----------------
-# 来源：https://m2.allhistory.com/ （全历史/全知识）官方推荐历史文章，
-# 详情页 https://m2.allhistory.com/article/{id} 可公开访问（SSR 渲染全文，标题已逐条核验）。
-ALLH_STATIC = [
-    {'title': '比殷墟更早！为什么说良渚遗址是中华五千年文明的实证？',
-     'summary': '伟大的城市，伟大的文明',
-     'tag': '全历史', 'url': 'https://m2.allhistory.com/article/5d5532723ae20d0001fe0ccc'},
-    {'title': '成吉思汗创立的蒙古帝国，为何能横扫欧亚大陆？',
-     'summary': '直接统治面积达3300万平方公里的游牧帝国',
-     'tag': '全历史', 'url': 'https://m2.allhistory.com/article/5d400f57d47fa20001ed8020'},
-    {'title': '商代名相伊尹：到底是社稷之臣，还是篡位之贼？',
-     'summary': '商代传奇人物，“水边弃子”伊尹',
-     'tag': '全历史', 'url': 'https://m2.allhistory.com/article/5c78e9ef3ae20d00012e5b98'},
-    {'title': '“不落之城”钓鱼城：蒙古铁骑的折鞭之处',
-     'summary': '阻碍铁骑推进的钓鱼城不仅令南宋政权苟存，更拯救了世界',
-     'tag': '全历史', 'url': 'https://m2.allhistory.com/article/5cbbd0703ae20d0001b2e01a'},
-    {'title': '朱元璋起义——从底层到顶层的逆袭神话',
-     'summary': '经过十五年的南征北讨，曾经的讨饭僧终于实现了人生逆袭',
-     'tag': '全历史', 'url': 'https://m2.allhistory.com/article/5c43d3d53ae20d0001b69246'},
-]
+# ---------------- 历史热帖 · 国家人文历史（www.gjrwls.com，每日 5 条，池子滚动轮换） ----------------
+# 2026-12-29：原「全历史热帖」= 5 条写死的 allhistory 静态条目，从不抓取；
+# 实测全历史(m2.allhistory.com / m.allhistory.com) 列表接口 /api/m/homepage/... 全部 401（需登录/签名），
+# 服务端 SSR 列表路由 500/600 已失效，搜索与全站入口亦拿不到文章 id，无法作为每日抓取源；
+# 仅文章详情页可 SSR 访问，不适合做轮换池。故改用可公开抓取的《国家人文历史》官网（gjrwls.com）：
+# 抓 4 个频道列表页（每频道首页 + 1 个随机分页）入池，摘要回源取文章页 og:description，池上限 300，每日轮换 5 条。
+HIST_SRC = '国家人文历史'
+HIST_SITE = 'https://www.gjrwls.com'
+HIST_CHANNELS = [('jinghua', '精华'), ('people', '人物'), ('military', '军事史'), ('geography', '人文地理')]
+HIST_DAILY_N = 5
+HIST_POOL_CAP = 300
+HIST_AVOID_DAYS = 14
+HIST_HISTORY_DAYS = 60
+HIST_SUMMARY_FETCH_CAP = 16
+_HIST_CH_RE = re.compile(r'href=["\'](?:https?://www\.gjrwls\.com)?/(jinghua|people|military|geography)/(20\d{2})(\d{2})(\d{2})/(\d+)\.html["\'][^>]*>([\s\S]{2,90}?)</a>')
 
-def gen_allhistory():
-    data = {'items': [dict(it) for it in ALLH_STATIC]}
-    data['lastUpdated'] = datetime.datetime.now(datetime.timezone.utc).isoformat()
-    return data
+def _hist_parse_html(h):
+    out, seen = [], set()
+    for m in _HIST_CH_RE.finditer(h):
+        ch, y, mo, dy, aid, raw = m.groups()
+        title = clean_text(raw)
+        title = re.sub(r'\s+', ' ', title).strip()
+        if not (6 <= len(title) <= 60) or not re.search(r'[\u4e00-\u9fff]', title):
+            continue
+        url = '%s/%s/%s%s%s/%s.html' % (HIST_SITE, ch, y, mo, dy, aid)
+        if url in seen:
+            continue
+        seen.add(url)
+        label = dict(HIST_CHANNELS).get(ch, '历史')
+        out.append({'title': title, 'summary': '', 'tag': label, 'url': url, 'source': HIST_SRC,
+                    'date': '%s-%s-%s' % (y, mo, dy)})
+    return out
+
+def _hist_fetch(rng):
+    out = []
+    def _one(url):
+        try:
+            return fetch(url, 20)
+        except Exception as e:
+            print('[warn] 历史源 %s 失败: %s' % (url, e), flush=True)
+            return ''
+    tasks = []
+    for ch, _ in HIST_CHANNELS:
+        tasks.append('%s/%s/index.html' % (HIST_SITE, ch))
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        pages = list(ex.map(_one, tasks))
+    for (ch, _), h in zip(HIST_CHANNELS, pages):
+        if not h:
+            continue
+        out.extend(_hist_parse_html(h))
+        mx = [int(x) for x in re.findall(r'index_(\d+)\.html', h)]
+        if mx and max(mx) >= 2:
+            pg = rng.randint(2, max(mx))
+            h2 = _one('%s/%s/index_%d.html' % (HIST_SITE, ch, pg))
+            if h2:
+                out.extend(_hist_parse_html(h2))
+    return out
+
+_HIST_DESC_RE = re.compile(r'<meta[^>]+(?:name|property)=["\'](?:og:description|description|og:title)["\'][^>]+content=["\']([^"\']{5,300})["\']', re.I)
+
+def _hist_fill_summary(it):
+    h = ''
+    for attempt in range(2):
+        try:
+            h = fetch(it['url'], 15)
+            break
+        except Exception:
+            time.sleep(0.8 * (attempt + 1))
+    if not h:
+        return
+    for m in _HIST_DESC_RE.finditer(h):
+        t = clean_text(m.group(1))
+        if len(t) >= 8 and t != it.get('title'):
+            it['summary'] = t[:80]
+            return
+
+def gen_allhistory(out_dir='data'):
+    today = datetime.date.today()
+    today_s = today.isoformat()
+    rng = random.Random('mednotes-hist-' + today_s)
+    try:
+        with open(os.path.join(out_dir, 'history.json'), encoding='utf-8') as f:
+            prev = json.load(f) or {}
+    except Exception:
+        prev = {}
+    pool, idx, shown = [], {}, {}
+    def _push(it, fs=None):
+        url = (it.get('url') or '').strip()
+        title = (it.get('title') or '').strip()
+        if not url or not title or 'allhistory.com' in url or 'gjrwls.com' not in url or url in idx:
+            return False
+        rec = {'title': title, 'summary': (it.get('summary') or '').strip(),
+               'tag': it.get('tag') or '历史', 'url': url, 'source': HIST_SRC,
+               'date': it.get('date') or '', 'firstSeen': fs or it.get('firstSeen') or today_s}
+        idx[url] = len(pool)
+        pool.append(rec)
+        return True
+    for it in (prev.get('pool') or prev.get('items') or []):
+        _push(it, it.get('firstSeen'))
+    for d, urls in (prev.get('shown') or {}).items():
+        try:
+            dd = datetime.date.fromisoformat(d)
+        except Exception:
+            continue
+        if (today - dd).days <= HIST_HISTORY_DAYS and isinstance(urls, list):
+            shown[d] = list(urls)
+    fresh = []
+    try:
+        fresh = _hist_fetch(rng)
+    except Exception as e:
+        print('[warn] 历史源抓取失败: %s' % e, flush=True)
+    new_items = [it for it in fresh if _push(it)]
+    # 池内缺摘要的条目回源补 og:description（优先新入池的，每次最多 16 条，未补完的次日继续）
+    todo = sorted([p for p in pool if not p.get('summary')], key=lambda p: (p.get('firstSeen') or '', p.get('date') or ''), reverse=True)[:HIST_SUMMARY_FETCH_CAP]
+    if todo:
+        with ThreadPoolExecutor(max_workers=3) as ex:
+            list(ex.map(_hist_fill_summary, todo))
+    print('[history] 源=%s 抓取 %d 条，新入池 %d 条，池内 %d 条，摘要补全 %d/%d' % (
+        HIST_SRC, len(fresh), len(new_items), len(pool), sum(1 for p in todo if p.get('summary')), len(todo)), flush=True)
+    if not pool:
+        return {'items': []}
+    if len(pool) > HIST_POOL_CAP:
+        pool.sort(key=lambda p: (p.get('firstSeen') or '', p.get('date') or ''), reverse=True)
+        pool = pool[:HIST_POOL_CAP]
+        idx = {p['url']: i for i, p in enumerate(pool)}
+    pick = []
+    if today_s in shown:
+        pick = [pool[idx[u]] for u in shown[today_s] if u in idx]
+    if len(pick) < HIST_DAILY_N:
+        recent = set()
+        for d, urls in shown.items():
+            try:
+                dd = datetime.date.fromisoformat(d)
+            except Exception:
+                continue
+            if 0 <= (today - dd).days <= HIST_AVOID_DAYS:
+                recent.update(urls)
+        last_show = {}
+        for d, urls in shown.items():
+            for u in urls:
+                if u not in last_show or d > last_show[u]:
+                    last_show[u] = d
+        have = {p['url'] for p in pick}
+        cands = [p for p in pool if p['url'] not in have and p['url'] not in recent]
+        def _score(p):
+            ls = last_show.get(p['url'])
+            if ls is None:
+                return (0, -int((p.get('date') or '0').replace('-', '') or 0))
+            return (1, int(ls.replace('-', '')))
+        cands.sort(key=_score)
+        for p in cands:
+            pick.append(p)
+            if len(pick) >= HIST_DAILY_N:
+                break
+    if len(pick) < HIST_DAILY_N:
+        have = {p['url'] for p in pick}
+        for p in pool:
+            if p['url'] not in have:
+                pick.append(p)
+                if len(pick) >= HIST_DAILY_N:
+                    break
+    pick = pick[:HIST_DAILY_N]
+    shown = {k: v for k, v in shown.items() if 0 <= (today - datetime.date.fromisoformat(k)).days <= HIST_HISTORY_DAYS}
+    shown[today_s] = [p['url'] for p in pick]
+    print('[history] 今日 %d 条：%s' % (len(pick), '；'.join(p['title'] for p in pick)), flush=True)
+    return {'items': pick, 'pool': pool, 'shown': shown,
+            'lastUpdated': datetime.datetime.now(datetime.timezone.utc).isoformat()}
 
 # ===== 百科精选 · 科普中国（www.kepuchina.cn）每日 10 条 =====
 # 2026-12-29：原来源「中国大百科全书 www.zgbk.com」整站被网宿云安全 WAF 拦截（首页/详情页/接口全 403，
@@ -1323,14 +1665,14 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     results = {}
     with ThreadPoolExecutor(max_workers=4) as ex:
-        jobs = {'papers': ex.submit(gen_papers), 'mednews': ex.submit(gen_mednews, out_dir), 'briefing': ex.submit(gen_briefing), 'douban': ex.submit(gen_douban), 'literature': ex.submit(gen_literature, out_dir), 'allhistory': ex.submit(gen_allhistory), 'baike': ex.submit(gen_baike, out_dir)}
+        jobs = {'papers': ex.submit(gen_papers), 'mednews': ex.submit(gen_mednews, out_dir), 'briefing': ex.submit(gen_briefing), 'douban': ex.submit(gen_douban), 'literature': ex.submit(gen_literature, out_dir), 'history': ex.submit(gen_allhistory, out_dir), 'baike': ex.submit(gen_baike, out_dir)}
         for name, fut in jobs.items():
             try:
                 results[name] = fut.result()
             except Exception as e:
                 print('[warn] %s 生成失败: %s' % (name, e), flush=True)
                 results[name] = {'items': []} if name != 'briefing' else {'categories': []}
-    for name in ('papers', 'mednews', 'briefing', 'douban', 'literature', 'allhistory', 'baike'):
+    for name in ('papers', 'mednews', 'briefing', 'douban', 'literature', 'history', 'baike'):
         path = os.path.join(out_dir, name + '.json')
         if name == 'baike' and not results[name].get('items') and os.path.exists(path):
             print('SKIP baike -> 抓取失败，保留上次数据', flush=True)

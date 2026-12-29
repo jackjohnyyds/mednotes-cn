@@ -3,14 +3,14 @@
  */
 import {
   $, $$, esc, toast, dateKey, uid, openModal, closeModal, firstSentence, fetchViaProxy, dailyPick,
-} from '../utils.js?v=20261229a';
+} from '../utils.js?v=20261229b';
 import {
   store, getNotes, saveNote, deleteNote,
   getLabs, saveLab, deleteLab,
   getBooks, saveBook, deleteBook,
   getFavPapers, addManualPaperFav, removeFavPaper,
   getLitFavs, addLitFav, removeLitFav,
-} from '../storage.js?v=20261229a';
+} from '../storage.js?v=20261229b';
 
 /* ================= 豆瓣书影音推荐（自动生成，点击直达豆瓣详情页） ================= */
 let recommendCache = [];
@@ -393,11 +393,9 @@ const FALLBACK_LIT = {
 };
 
 const FALLBACK_ALLH = [
-  { title: '比殷墟更早！为什么说良渚遗址是中华五千年文明的实证？', summary: '伟大的城市，伟大的文明', tag: '全历史', url: 'https://m2.allhistory.com/article/5d5532723ae20d0001fe0ccc' },
-  { title: '成吉思汗创立的蒙古帝国，为何能横扫欧亚大陆？', summary: '直接统治面积达3300万平方公里的游牧帝国', tag: '全历史', url: 'https://m2.allhistory.com/article/5d400f57d47fa20001ed8020' },
-  { title: '商代名相伊尹：到底是社稷之臣，还是篡位之贼？', summary: '商代传奇人物，“水边弃子”伊尹', tag: '全历史', url: 'https://m2.allhistory.com/article/5c78e9ef3ae20d00012e5b98' },
-  { title: '“不落之城”钓鱼城：蒙古铁骑的折鞭之处', summary: '阻碍铁骑推进的钓鱼城不仅令南宋政权苟存，更拯救了世界', tag: '全历史', url: 'https://m2.allhistory.com/article/5cbbd0703ae20d0001b2e01a' },
-  { title: '朱元璋起义——从底层到顶层的逆袭神话', summary: '经过十五年的南征北讨，曾经的讨饭僧终于实现了人生逆袭', tag: '全历史', url: 'https://m2.allhistory.com/article/5c43d3d53ae20d0001b69246' },
+  { title: '汉代万户侯的收入，能过什么样的生活？', summary: '若把汉代的万户侯比作今天领一份高薪的人，倒委屈了他', tag: '精华', url: 'https://www.gjrwls.com/jinghua/20261228/1322255494894583808.html' },
+  { title: '整个明朝最会考试的人在“连中三元”后，怎么样了？', summary: '可真实的科举场上，“连中三元”近乎神话', tag: '人物', url: 'https://www.gjrwls.com/people/20261221/1319710495464226816.html' },
+  { title: '永嘉之乱后，“衣冠南渡”的中原士族后来怎么样了？', summary: '侨姓虽有宗族、部曲与浮财，初到江南却没有寸土', tag: '人文地理', url: 'https://www.gjrwls.com/geography/20261221/1319707794584109056.html' },
 ];
 
 async function loadLiterature() {
@@ -448,7 +446,11 @@ function renderLiterature() {
     ? litData.today.poems.slice(0, 10)
     : null;
   const poems = todayPoems || dailyPick(litData.poems || FALLBACK_LIT.poems, 10, 'poem' + litSalt);
-  const essays = dailyPick(litData.essays || FALLBACK_LIT.essays, 10, 'essay' + litSalt);
+  // 散文同理：当日 10 篇由服务端多源散文池（700+ 篇）轮换生成（today.essays），换一批时再从整池抽
+  const todayEssays = (litSalt === 0 && Array.isArray(litData.today?.essays) && litData.today.essays.length >= 5)
+    ? litData.today.essays.slice(0, 10)
+    : null;
+  const essays = todayEssays || dailyPick(litData.essays || FALLBACK_LIT.essays, 10, 'essay' + litSalt);
   if (poemBox) poemBox.innerHTML = poems.map((p) => litItemHtml(p, 'poem')).join('');
   if (essayBox) essayBox.innerHTML = essays.map((e) => litItemHtml(e, 'essay')).join('');
 }
@@ -463,7 +465,7 @@ function initLiterature() {
   loadZgbk();
 }
 
-/* ================= 全历史热帖（全历史网站 5 条历史帖子，点击跳转原帖） ================= */
+/* ================= 历史热帖（国家人文历史 gjrwls.com，每日 5 条，池子滚动轮换，点击跳转原文） ================= */
 async function loadAllhistory() {
   const wrap = $('#lit-allh-status');
   if (wrap) wrap.innerHTML = '<div class="spin" style="margin:16px auto;"></div>';
@@ -472,7 +474,7 @@ async function loadAllhistory() {
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), 12000);
     try {
-      const res = await fetch(`data/allhistory.json?v=${new Date().toDateString()}`, { signal: ctrl.signal });
+      const res = await fetch(`data/history.json?v=${new Date().toDateString()}`, { signal: ctrl.signal });
       if (res.ok) {
         const data = await res.json();
         if (data && Array.isArray(data.items) && data.items.length) items = data.items;
@@ -484,7 +486,7 @@ async function loadAllhistory() {
     box.innerHTML = items.slice(0, 5).map((it) => `
       <a class="lit-item" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">
         <div class="lit-name">${esc(it.title)}</div>
-        <div class="lit-meta"><span class="chip">${esc(it.tag || '全历史')}</span><span style="opacity:0.6;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(it.summary || '')}</span><span style="opacity:0.6;">阅读原文 ↗</span></div>
+        <div class="lit-meta"><span class="chip">${esc(it.tag || '国家人文历史')}</span><span style="opacity:0.6;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(it.summary || '')}</span><span style="opacity:0.6;">阅读原文 ↗</span></div>
       </a>`).join('');
   }
   if (wrap) wrap.innerHTML = '';

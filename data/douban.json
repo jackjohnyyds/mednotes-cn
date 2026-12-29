@@ -43,7 +43,7 @@
   {
    "name": "我演洛奇",
    "type": "电影",
-   "rating": "7.8",
+   "rating": "7.9",
    "comment": "影片聚焦西尔维斯特·史泰龙和《洛奇》这部经典电影的制作过程，以至背后鲜为人知的传奇故事。</p><p><img src=…",
    "doubanLink": "https://movie.douban.com/subject/36885904/",
    "source": "https://movie.douban.com/subject/36885904/"
@@ -63,7 +63,71 @@
    "comment": "一个位于平行未来世界的巨型城市里，私家侦探雷蒙德·冈恩被卷入了一起涉及外星人、谋杀案以及一位名叫维纳斯·诺瓦的多媒体明星…",
    "doubanLink": "https://movie.douban.com/subject/35807331/",
    "source": "https://movie.douban.com/subject/35807331/"
+  },
+  {
+   "name": "爱的话语是想象界的话语",
+   "type": "书籍",
+   "rating": "8.8",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38674765/",
+   "source": "https://book.douban.com/subject/38674765/"
+  },
+  {
+   "name": "作家论",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38936841/",
+   "source": "https://book.douban.com/subject/38936841/"
+  },
+  {
+   "name": "精神分析中的生与死",
+   "type": "书籍",
+   "rating": "9.8",
+   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38923478/",
+   "source": "https://book.douban.com/subject/38923478/"
+  },
+  {
+   "name": "爱欲苦甜",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38175819/",
+   "source": "https://book.douban.com/subject/38175819/"
+  },
+  {
+   "name": "女佣失踪日记",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39007369/",
+   "source": "https://book.douban.com/subject/39007369/"
+  },
+  {
+   "name": "时辰书",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38935271/",
+   "source": "https://book.douban.com/subject/38935271/"
+  },
+  {
+   "name": "罗马帝国的灭亡与现代经济大分流",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38996990/",
+   "source": "https://book.douban.com/subject/38996990/"
+  },
+  {
+   "name": "她决定先爱自己",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39146528/",
+   "source": "https://book.douban.com/subject/39146528/"
   }
  ],
- "lastUpdated": "2026-12-28T10:38:20.325690+00:00"
+ "lastUpdated": "2026-12-29T03:20:00.860458+00:00"
 }

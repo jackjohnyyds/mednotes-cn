@@ -1879,82 +1879,82 @@
   "date": "2026-12-29",
   "poems": [
    {
-    "title": "哭刘蕡",
-    "dynasty": "唐",
-    "author": "李商隐",
-    "url": "https://www.guwendao.net/shiwenv_c68f84ff64e8.aspx",
+    "title": "卜算子·海棠为风雨所损",
+    "dynasty": "宋",
+    "author": "刘克庄",
+    "url": "https://www.guwendao.net/shiwenv_feb73254c693.aspx",
     "source": "古诗文网",
     "firstSeen": "2026-12-29"
    },
    {
-    "title": "子夜吴歌·春歌",
+    "title": "酬郭给事",
     "dynasty": "唐",
-    "author": "李白",
-    "url": "https://www.kekeshici.com/niandai/tangdai/libai/181.html",
+    "author": "王维",
+    "url": "https://www.kekeshici.com/niandai/tangdai/wangwei/542.html",
     "source": "可可诗词·三百首",
     "firstSeen": "2026-12-29"
    },
    {
-    "title": "秋日赴阙题潼关驿楼",
-    "dynasty": "唐",
-    "author": "许浑",
-    "url": "https://www.kekeshici.com/niandai/tangdai/xuhun/3061.html",
-    "source": "可可诗词网",
-    "firstSeen": "2026-12-29"
-   },
-   {
-    "title": "独坐敬亭山",
-    "dynasty": "唐",
-    "author": "",
-    "url": "https://www.gushiwen.cn/shiwenv_1da5349ad9e4.aspx",
-    "source": "经典精选",
-    "firstSeen": "2026-12-29"
-   },
-   {
-    "title": "鹧鸪天·三山道中",
-    "dynasty": "宋",
-    "author": "辛弃疾",
-    "url": "https://www.guwendao.net/shiwenv_73591b195ccc.aspx",
-    "source": "古诗文网",
-    "firstSeen": "2026-12-29"
-   },
-   {
-    "title": "金缕歌·陪履斋先生沧浪看梅",
-    "dynasty": "宋",
-    "author": "吴文英",
-    "url": "https://www.kekeshici.com/songci300/61530.html",
-    "source": "可可诗词·三百首",
-    "firstSeen": "2026-12-29"
-   },
-   {
-    "title": "晚晴",
+    "title": "江畔独步寻花七绝句·其五",
     "dynasty": "唐",
     "author": "杜甫",
-    "url": "https://www.kekeshici.com/niandai/tangdai/dufu/6328.html",
+    "url": "https://www.kekeshici.com/niandai/tangdai/dufu/6344.html",
     "source": "可可诗词网",
     "firstSeen": "2026-12-29"
    },
    {
-    "title": "静夜思",
+    "title": "夜雨寄北",
     "dynasty": "唐",
     "author": "",
-    "url": "https://www.gushiwen.cn/shiwenv_c35a60c1a8e2.aspx",
+    "url": "https://www.gushiwen.cn/shiwenv_e46c43d13b97.aspx",
     "source": "经典精选",
     "firstSeen": "2026-12-29"
    },
    {
-    "title": "安贫",
-    "dynasty": "唐",
-    "author": "韩偓",
-    "url": "https://www.guwendao.net/shiwenv_7e9d821d4c0f.aspx",
+    "title": "白石郎曲",
+    "dynasty": "宋",
+    "author": "乐府诗集",
+    "url": "https://www.guwendao.net/shiwenv_b7feb0ee0d6d.aspx",
     "source": "古诗文网",
     "firstSeen": "2026-12-29"
    },
    {
-    "title": "念奴娇·春情",
-    "dynasty": "宋",
-    "author": "李清照",
-    "url": "https://www.kekeshici.com/songci300/61574.html",
+    "title": "春宫怨",
+    "dynasty": "唐",
+    "author": "杜荀鹤",
+    "url": "https://www.kekeshici.com/niandai/tangdai/duxunhe/3593.html",
+    "source": "可可诗词·三百首",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "春怨",
+    "dynasty": "唐",
+    "author": "刘方平",
+    "url": "https://www.kekeshici.com/niandai/tangdai/liufangping/2977.html",
+    "source": "可可诗词网",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "登鹳雀楼",
+    "dynasty": "唐",
+    "author": "",
+    "url": "https://www.gushiwen.cn/shiwenv_c90ff9ea5a71.aspx",
+    "source": "经典精选",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "题徐明德墨兰",
+    "dynasty": "明",
+    "author": "薛纲",
+    "url": "https://www.guwendao.net/shiwenv_3ae6a9e65ece.aspx",
+    "source": "古诗文网",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "怨情",
+    "dynasty": "唐",
+    "author": "李白",
+    "url": "https://www.kekeshici.com/niandai/tangdai/libai/171.html",
     "source": "可可诗词·三百首",
     "firstSeen": "2026-12-29"
    }
@@ -1962,16 +1962,16 @@
  },
  "shown": {
   "2026-12-29": [
-   "https://www.guwendao.net/shiwenv_c68f84ff64e8.aspx",
-   "https://www.kekeshici.com/niandai/tangdai/libai/181.html",
-   "https://www.kekeshici.com/niandai/tangdai/xuhun/3061.html",
-   "https://www.gushiwen.cn/shiwenv_1da5349ad9e4.aspx",
-   "https://www.guwendao.net/shiwenv_73591b195ccc.aspx",
-   "https://www.kekeshici.com/songci300/61530.html",
-   "https://www.kekeshici.com/niandai/tangdai/dufu/6328.html",
-   "https://www.gushiwen.cn/shiwenv_c35a60c1a8e2.aspx",
-   "https://www.guwendao.net/shiwenv_7e9d821d4c0f.aspx",
-   "https://www.kekeshici.com/songci300/61574.html"
+   "https://www.guwendao.net/shiwenv_feb73254c693.aspx",
+   "https://www.kekeshici.com/niandai/tangdai/wangwei/542.html",
+   "https://www.kekeshici.com/niandai/tangdai/dufu/6344.html",
+   "https://www.gushiwen.cn/shiwenv_e46c43d13b97.aspx",
+   "https://www.guwendao.net/shiwenv_b7feb0ee0d6d.aspx",
+   "https://www.kekeshici.com/niandai/tangdai/duxunhe/3593.html",
+   "https://www.kekeshici.com/niandai/tangdai/liufangping/2977.html",
+   "https://www.gushiwen.cn/shiwenv_c90ff9ea5a71.aspx",
+   "https://www.guwendao.net/shiwenv_3ae6a9e65ece.aspx",
+   "https://www.kekeshici.com/niandai/tangdai/libai/171.html"
   ]
  },
  "poolStats": {
@@ -1980,5 +1980,5 @@
   "古诗文网": 61,
   "可可诗词·三百首": 75
  },
- "lastUpdated": "2026-12-29T03:05:59.190612+00:00"
+ "lastUpdated": "2026-12-29T03:20:16.429166+00:00"
 }

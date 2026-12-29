@@ -290,10 +290,24 @@ PROGRESS_NAV_WORDS = ['关于我们', '隐私', '下载', 'APP', '登录', '注�
 HTML_NEWS_BAD = ['about', 'privacy', 'login', 'register', 'javascript', 'void(0)', 'mailto:', '#',
                  'feedback', 'sitemap', 'help', 'wap']
 
-def fetch_html_news(url, source_name, limit, allow=None, deny=None):
+def fetch_jsl(url, timeout=40):
+    """加速乐(JS challenge, HTTP 521)站点：用 node 沙箱解 __jsl_clearance_s 后再取正文（健康报 jkb.com.cn 用）。"""
+    solver = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'jsl_solver.js')
+    try:
+        out = subprocess.run(['node', solver, url], capture_output=True, timeout=timeout)
+    except FileNotFoundError:
+        raise RuntimeError('node 不可用，无法解加速乐 JS 挑战')
+    except subprocess.TimeoutExpired:
+        raise RuntimeError('jsl 挑战求解超时')
+    if out.returncode == 0 and out.stdout:
+        return out.stdout.decode('utf-8', 'ignore')
+    msg = (out.stderr or b'').decode('utf-8', 'ignore').strip().splitlines()
+    raise RuntimeError('jsl 挑战求解失败: %s' % (msg[-1] if msg else 'unknown'))
+
+def fetch_html_news(url, source_name, limit, allow=None, deny=None, via=None):
     """抓取中文资讯首页，解析 <a href>标题</a>（过滤导航/广告，仅保留含中文标题的新闻链接）
-    allow: 链接必须匹配的正则；deny: 标题命中即丢弃的关键词列表。"""
-    html = fetch(url, TIMEOUT)
+    allow: 链接必须匹配的正则；deny: 标题命中即丢弃的关键词列表；via: 自定义抓取函数（反爬站点用）。"""
+    html = via(url) if via else fetch(url, TIMEOUT)
     html = re.sub(r'<script[\s\S]*?</script>', ' ', html, flags=re.I)
     html = re.sub(r'<style[\s\S]*?</style>', ' ', html, flags=re.I)
     out, seen = [], set()
@@ -325,8 +339,8 @@ def fetch_html_news(url, source_name, limit, allow=None, deny=None):
     return out
 
 PROGRESS_SOURCES = [
-    # 健康报：政策/临床深度报道，URL 自带日期，时效可控
-    {'name': '健康报', 'url': 'https://www.jkb.com.cn/', 'limit': 60, 'cat': 'kw'},
+    # 健康报：政策/临床深度报道，URL 自带日期，时效可控（站点有加速乐 JS 挑战 521，用 node 沙箱解 cookie）
+    {'name': '健康报', 'url': 'https://www.jkb.com.cn/', 'limit': 60, 'cat': 'kw', 'fetcher': fetch_jsl},
     # 央视网健康：官方媒体，URL 自带日期
     {'name': '央视网健康', 'url': 'https://jiankang.cctv.com/', 'limit': 60, 'cat': 'kw'},
     # 39健康网：临床与用药科普，首页混有历年归档，靠 URL 日期过滤
@@ -370,6 +384,7 @@ PROGRESS_SKIP_CN = ['医械', '致敬', '盛典', '征文', '报名', '直播', 
 
 PROGRESS_MAX_AGE_DAYS = 14   # 超过该天数的稿件不进榜（解决“来源陈旧”）
 PROGRESS_PER_CAT = 15        # 每个子栏目目标条数
+PROGRESS_PER_SRC_CAP = 7     # 单个来源在每个子栏目最多上榜条数（来源多样性）
 PROGRESS_TITLE_MIN, PROGRESS_TITLE_MAX = 8, 58
 PROGRESS_DATE_FETCH_CAP = 24  # 无日期链接最多回源抓多少个（控制耗时与限流风险）
 PROGRESS_DATE_FETCH_PER_SRC = 10  # 单个源最多回源补多少条日期
@@ -461,7 +476,7 @@ def gen_progress(out_dir='data'):
                 futs[ex.submit(fetch_rsshub, f['route'], f['name'], f['limit'])] = f
             else:
                 futs[ex.submit(fetch_html_news, f['url'], f['name'], f['limit'],
-                               f.get('allow'), f.get('deny'))] = f
+                               f.get('allow'), f.get('deny'), f.get('fetcher'))] = f
         for fut in as_completed(futs):
             f = futs[fut]
             try:
@@ -550,8 +565,28 @@ def gen_progress(out_dir='data'):
     for cat in ('disease', 'drug'):
         items = [x for x in fresh if x['cat'] == cat]
         items.sort(key=lambda x: (x['time'], x['firstSeen']), reverse=True)
-        out[cat] = items[:PROGRESS_PER_CAT]
-        print('[progress] %s -> %d 条' % (cat, len(out[cat])), flush=True)
+        # 单来源封顶：避免某一站刷屏（如梅斯医学同一天十几条），让健康报/央视网等多源都能上榜
+        picked, by_src = [], {}
+        for x in items:
+            sc = x.get('source') or ''
+            if by_src.get(sc, 0) >= PROGRESS_PER_SRC_CAP:
+                continue
+            by_src[sc] = by_src.get(sc, 0) + 1
+            picked.append(x)
+            if len(picked) >= PROGRESS_PER_CAT:
+                break
+        if len(picked) < PROGRESS_PER_CAT:  # 不够再用被限流的条目补足
+            have = {id(x) for x in picked}
+            for x in items:
+                if id(x) not in have:
+                    picked.append(x)
+                    if len(picked) >= PROGRESS_PER_CAT:
+                        break
+        out[cat] = picked
+        cnt = {}
+        for x in out[cat]:
+            cnt[x.get('source') or ''] = cnt.get(x.get('source') or '', 0) + 1
+        print('[progress] %s -> %d 条 %s' % (cat, len(out[cat]), cnt), flush=True)
     if not out['disease'] and not out['drug']:
         keep = {'disease': prev.get('disease') or [], 'drug': prev.get('drug') or []}
         if keep['disease'] or keep['drug']:
@@ -1154,73 +1189,133 @@ def gen_allhistory():
     data['lastUpdated'] = datetime.datetime.now(datetime.timezone.utc).isoformat()
     return data
 
-# ===== 中国大百科全书（www.zgbk.com）「发现知识」每日 10 条 =====
-# 站点详情页 https://www.zgbk.com/ecph/words?SiteID=1&ID={ID}&SubID={SubjectID}（Wiki 词条）
-# 或 https://www.zgbk.com/ecph/content/show?ID={ID}；列表走官方前端同款接口 KnowledgeManager/getKnowledgeList。
-ZGBK_API = ('https://www.zgbk.com/ecph/KnowledgeManager/getKnowledgeList'
-            '?alias=zyb&pageIndex=%d&pageSize=10')
-ZGBK_PAGES = 3  # 接口 total=31 页，取前三页按日期轮换，保证每天 10 条且内容不同
-ZGBK_HEADERS = {
-    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-    'Accept': 'application/json, text/plain, */*',
-    'Accept-Language': 'zh-CN,zh;q=0.9,en;q=0.8',
-    'Referer': 'https://www.zgbk.com/',
-}
+# ===== 百科精选 · 科普中国（www.kepuchina.cn）每日 10 条 =====
+# 2026-12-29：原来源「中国大百科全书 www.zgbk.com」整站被网宿云安全 WAF 拦截（首页/详情页/接口全 403，
+# 换 UA/Referer/HTTP 协议/无 www 域名均无效，针对云主机 IP 封禁，GitHub Actions 上同样失败），
+# 改为抓取「科普中国」官网首页文章列表（30+ 条/日，持续更新），沿用「池子 + shown 历史」每日轮换去重。
+BAIKE_HOME = 'https://www.kepuchina.cn/'
+BAIKE_SRC = '科普中国'
+BAIKE_DAILY_N = 10
+BAIKE_POOL_CAP = 300
+BAIKE_AVOID_DAYS = 14
+BAIKE_HISTORY_DAYS = 60
+_BAIKE_LINK_RE = re.compile(
+    r'<a[^>]+href=["\']([^"\']*articleinfo[^"\']*ar_id=(\d+)[^"\']*)["\'][^>]*>([\s\S]{2,160}?)</a>', re.I)
+_BAIKE_TAG = {'0': '科普', '2': '前沿科技'}
 
-def zgbk_item_url(it):
-    if str(it.get('BizType') or '') == 'Wiki':
-        return 'https://www.zgbk.com/ecph/words?SiteID=1&ID=%s&SubID=%s' % (it.get('ID', ''), it.get('SubjectID') or '')
-    return 'https://www.zgbk.com/ecph/content/show?ID=%s' % it.get('ID', '')
+def _baike_clean_title(t):
+    t = clean_text(t)
+    # 去掉「科普一下丨」「节气中的水智慧 | 」这类栏目前缀
+    return re.sub(r'^[^丨|｜]{1,12}[丨|｜]\s*', '', t).strip()
 
-def fetch_with_headers(url, headers, timeout=TIMEOUT):
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=timeout, context=ctx) as r:
-        return r.read().decode('utf-8', 'ignore')
+def _baike_fetch():
+    h = fetch(BAIKE_HOME, TIMEOUT)
+    out, seen = [], set()
+    for m in _BAIKE_LINK_RE.finditer(h):
+        href, raw_title = m.group(1), m.group(3)
+        title = _baike_clean_title(raw_title)
+        if len(title) < 6 or len(title) > 60:
+            continue
+        if re.search(r'第[一二三四五六七八九十0-9]+集|（[上中下]）$', title):
+            continue
+        if not re.search(r'[\u4e00-\u9fff]', title):
+            continue
+        url = urllib.parse.urljoin(BAIKE_HOME, html.unescape(href))
+        if url in seen:
+            continue
+        seen.add(url)
+        cls = re.search(r'classify=(\d+)', href)
+        tag = _BAIKE_TAG.get(cls.group(1) if cls else '', '科普')
+        out.append({'title': title, 'en': '', 'tag': tag,
+                    'summary': BAIKE_SRC + ' · ' + tag, 'url': url, 'source': BAIKE_SRC})
+    return out
 
-def fetch_via_curl(url, timeout=TIMEOUT):
-    """WAF 对 urllib 请求特征敏感时，用系统 curl 兜底同一 URL。"""
+def gen_baike(out_dir='data'):
+    today = datetime.date.today()
+    today_s = today.isoformat()
     try:
-        out = subprocess.run(['curl', '-sS', '--max-time', str(timeout + 5),
-                              '-A', 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36',
-                              url], capture_output=True, timeout=timeout + 10)
-        if out.returncode == 0 and out.stdout:
-            return out.stdout.decode('utf-8', 'ignore')
+        with open(os.path.join(out_dir, 'baike.json'), encoding='utf-8') as f:
+            prev = json.load(f) or {}
     except Exception:
-        pass
-    return ''
-
-def gen_zgbk():
-    day = datetime.datetime.now(datetime.timezone.utc).timetuple().tm_yday
-    last_err = None
-    for attempt in range(3):
+        prev = {}
+    pool, idx, shown = [], {}, {}
+    def _push(it, first_seen=None):
+        url = (it.get('url') or '').strip()
+        if not url or 'zgbk.com' in url or url in idx:
+            return
+        it = dict(it)
+        it.setdefault('source', BAIKE_SRC)
+        it.setdefault('firstSeen', first_seen or today_s)
+        idx[url] = len(pool)
+        pool.append(it)
+    for it in (prev.get('pool') or prev.get('items') or []):
+        _push(it, it.get('firstSeen'))
+    for d, urls in (prev.get('shown') or {}).items():
         try:
-            href = ZGBK_API % (day % ZGBK_PAGES)
+            dd = datetime.date.fromisoformat(d)
+        except Exception:
+            continue
+        if (today - dd).days <= BAIKE_HISTORY_DAYS and isinstance(urls, list):
+            shown[d] = list(urls)
+    fresh = []
+    try:
+        fresh = _baike_fetch()
+    except Exception as e:
+        print('[warn] baike 抓取失败: %s' % e, flush=True)
+    before = len(pool)
+    for it in fresh:
+        _push(it, today_s)
+    print('[baike] 源=%s 抓取 %d 条，新入池 %d 条，池内 %d 条' % (BAIKE_SRC, len(fresh), len(pool) - before, len(pool)), flush=True)
+    if not pool:
+        return {'items': []}
+    if len(pool) > BAIKE_POOL_CAP:  # 池封顶：优先保留新入池条目
+        keep = sorted(range(len(pool)), key=lambda i: (pool[i].get('firstSeen') or '', i), reverse=True)[:BAIKE_POOL_CAP]
+        keep_set = set(keep)
+        pool = [p for i, p in enumerate(pool) if i in keep_set]
+        idx = {p['url']: i for i, p in enumerate(pool)}
+    pick = []
+    if today_s in shown:  # 当日已选过则保持稳定
+        pick = [pool[idx[u]] for u in shown[today_s] if u in idx]
+    if len(pick) < BAIKE_DAILY_N:
+        recent = set()
+        for d, urls in shown.items():
             try:
-                raw = fetch_with_headers(href, ZGBK_HEADERS, timeout=TIMEOUT)
+                dd = datetime.date.fromisoformat(d)
             except Exception:
-                raw = fetch_via_curl(href)
-            data = json.loads(raw)
-            lst = data.get('datalist') or []
-            items = []
-            for it in lst:
-                name = clean_text(str(it.get('Name') or ''))
-                if not name:
-                    continue
-                en = clean_text(str(it.get('EnName') or '')).replace(';', ' / ')
-                subject = clean_text(str(it.get('LevelSubjectName') or ''))
-                kind = clean_text(str(it.get('BizTypeName') or '词条'))
-                summary = ' · '.join(x for x in (subject, kind) if x) or '中国大百科全书'
-                items.append({'title': name, 'en': en, 'tag': subject or '百科',
-                              'summary': summary, 'url': zgbk_item_url(it)})
-            if len(items) >= 10:
-                return {'items': items[:10],
-                        'lastUpdated': datetime.datetime.now(datetime.timezone.utc).isoformat()}
-            last_err = 'only %d items' % len(items)
-        except Exception as e:
-            last_err = str(e)
-            time.sleep(1.2 * (attempt + 1))
-    print('[warn] zgbk 抓取失败: %s' % last_err, flush=True)
-    return {'items': []}
+                continue
+            if 0 <= (today - dd).days <= BAIKE_AVOID_DAYS:
+                recent.update(urls)
+        last_show = {}
+        for d, urls in shown.items():
+            for u in urls:
+                if u not in last_show or d > last_show[u]:
+                    last_show[u] = d
+        have = {p['url'] for p in pick}
+        cands = [p for p in pool if p['url'] not in have and p['url'] not in recent]
+        def _score(p):
+            ls = last_show.get(p['url'])
+            fs = ''.join(ch for ch in (p.get('firstSeen') or '') if ch.isdigit())
+            if ls is None:
+                return (0, -int(fs or 0))   # 未展示过：新入池优先
+            return (1, int(''.join(ch for ch in ls if ch.isdigit()) or 0))
+        cands.sort(key=_score)
+        for p in cands:
+            pick.append(p)
+            if len(pick) >= BAIKE_DAILY_N:
+                break
+    if len(pick) < BAIKE_DAILY_N:  # 池不足时补齐（忽略回避）
+        have = {p['url'] for p in pick}
+        for p in pool:
+            if p['url'] not in have:
+                pick.append(p)
+                if len(pick) >= BAIKE_DAILY_N:
+                    break
+    pick = pick[:BAIKE_DAILY_N]
+    shown = {k: v for k, v in shown.items() if 0 <= (today - datetime.date.fromisoformat(k)).days <= BAIKE_HISTORY_DAYS}
+    shown[today_s] = [p['url'] for p in pick]
+    print('[baike] 今日 %d 条：%s' % (len(pick), '；'.join(p['title'] for p in pick[:3])), flush=True)
+    return {'items': pick, 'pool': pool, 'shown': shown,
+            'lastUpdated': datetime.datetime.now(datetime.timezone.utc).isoformat()}
 
 def main():
     out_dir = sys.argv[1] if len(sys.argv) > 1 else 'data'
@@ -1228,17 +1323,17 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     results = {}
     with ThreadPoolExecutor(max_workers=4) as ex:
-        jobs = {'papers': ex.submit(gen_papers), 'mednews': ex.submit(gen_mednews, out_dir), 'briefing': ex.submit(gen_briefing), 'douban': ex.submit(gen_douban), 'literature': ex.submit(gen_literature, out_dir), 'allhistory': ex.submit(gen_allhistory), 'zgbk': ex.submit(gen_zgbk)}
+        jobs = {'papers': ex.submit(gen_papers), 'mednews': ex.submit(gen_mednews, out_dir), 'briefing': ex.submit(gen_briefing), 'douban': ex.submit(gen_douban), 'literature': ex.submit(gen_literature, out_dir), 'allhistory': ex.submit(gen_allhistory), 'baike': ex.submit(gen_baike, out_dir)}
         for name, fut in jobs.items():
             try:
                 results[name] = fut.result()
             except Exception as e:
                 print('[warn] %s 生成失败: %s' % (name, e), flush=True)
                 results[name] = {'items': []} if name != 'briefing' else {'categories': []}
-    for name in ('papers', 'mednews', 'briefing', 'douban', 'literature', 'allhistory', 'zgbk'):
+    for name in ('papers', 'mednews', 'briefing', 'douban', 'literature', 'allhistory', 'baike'):
         path = os.path.join(out_dir, name + '.json')
-        if name == 'zgbk' and not results[name].get('items') and os.path.exists(path):
-            print('SKIP zgbk -> 抓取失败，保留上次数据', flush=True)
+        if name == 'baike' and not results[name].get('items') and os.path.exists(path):
+            print('SKIP baike -> 抓取失败，保留上次数据', flush=True)
             continue
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(results[name], f, ensure_ascii=False, indent=1)

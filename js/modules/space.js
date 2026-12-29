@@ -3,14 +3,14 @@
  */
 import {
   $, $$, esc, toast, dateKey, uid, openModal, closeModal, firstSentence, fetchViaProxy, dailyPick,
-} from '../utils.js?v=20261113b';
+} from '../utils.js?v=20261229a';
 import {
   store, getNotes, saveNote, deleteNote,
   getLabs, saveLab, deleteLab,
   getBooks, saveBook, deleteBook,
   getFavPapers, addManualPaperFav, removeFavPaper,
   getLitFavs, addLitFav, removeLitFav,
-} from '../storage.js?v=20261113b';
+} from '../storage.js?v=20261229a';
 
 /* ================= 豆瓣书影音推荐（自动生成，点击直达豆瓣详情页） ================= */
 let recommendCache = [];
@@ -490,9 +490,9 @@ async function loadAllhistory() {
   if (wrap) wrap.innerHTML = '';
 }
 
-/* ================= 百科精选（中国大百科全书 zgbk.com，每日 10 条） ================= */
+/* ================= 百科精选（科普中国 kepuchina.cn，每日 10 条，池子滚动轮换） ================= */
 const FALLBACK_ZGBK = [
-  { title: '《中国大百科全书》第三版', en: 'Encyclopedia of China (Third Edition)', tag: '百科', summary: '国家重大文化工程，网络版条目持续更新', url: 'https://www.zgbk.com/' },
+  { title: '科普中国 · 科普精选', en: 'China Science Communication', tag: '科普', summary: '中国科协「科普中国」每日科普文章精选', url: 'https://www.kepuchina.cn/' },
 ];
 
 async function loadZgbk() {
@@ -503,7 +503,7 @@ async function loadZgbk() {
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), 12000);
     try {
-      const res = await fetch(`data/zgbk.json?v=${new Date().toDateString()}`, { signal: ctrl.signal });
+      const res = await fetch(`data/baike.json?v=${new Date().toDateString()}`, { signal: ctrl.signal });
       if (res.ok) {
         const data = await res.json();
         if (data && Array.isArray(data.items) && data.items.length) items = data.items;
@@ -515,7 +515,7 @@ async function loadZgbk() {
     box.innerHTML = items.slice(0, 10).map((it) => `
       <a class="lit-item" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">
         <div class="lit-name">${esc(it.title)}</div>
-        <div class="lit-meta"><span class="chip">${esc(it.tag || '百科')}</span><span style="opacity:0.6;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(it.summary || it.en || '')}</span><span style="opacity:0.6;">阅读条目 ↗</span></div>
+        <div class="lit-meta"><span class="chip">${esc(it.tag || '百科')}</span><span style="opacity:0.6;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(it.summary || it.en || '')}</span><span style="opacity:0.6;">阅读原文 ↗</span></div>
       </a>`).join('');
   }
   if (wrap) wrap.innerHTML = '';

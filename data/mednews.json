@@ -180,88 +180,308 @@
  "progress": {
   "disease": [
    {
-    "title": "改写指南！给乳腺癌治疗做“减法”，王坤教授团队研究成果让患者少受罪",
-    "link": "https://news.39.net/shx/261222/i9xrchx.html",
-    "source": "39健康网",
-    "time": "",
+    "title": "2026 WAO牛奶过敏的诊断与基本原理指南-更新VI-牛奶过敏的临床表现",
+    "link": "https://www.medsci.cn/guideline/show_article.do?id=fe4511c005683ed6",
+    "source": "梅斯医学",
+    "time": "2026-12-29",
     "summary": "",
-    "english": false
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "‌Am J Chin Med：黄芪甲苷治疗心肌梗死作用机制研究进展",
+    "link": "https://www.medsci.cn/article/show_article.do?id=cac19e2514f4",
+    "source": "梅斯医学",
+    "time": "2026-12-29",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "‌Am J Chin Med：多倍体巨癌细胞介导肿瘤进展，中医药开启抗癌新思路",
+    "link": "https://www.medsci.cn/article/show_article.do?id=64129e25151e",
+    "source": "梅斯医学",
+    "time": "2026-12-29",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "‌Am J Chin Med：突破化疗耐药！雷公藤甲素通过糖酵解‑铜死亡轴发挥抗结直肠癌作用",
+    "link": "https://www.medsci.cn/article/show_article.do?id=06f59e2516aa",
+    "source": "梅斯医学",
+    "time": "2026-12-29",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "Eur Respir J：基底膜来源的内皮抑素，肺动脉高压可调控的新型致病驱动因子",
+    "link": "https://www.medsci.cn/article/show_article.do?id=7b359e251786",
+    "source": "梅斯医学",
+    "time": "2026-12-29",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "每分钟全球有4名女性确诊乳腺癌，这两项定期检查...",
+    "link": "https://www.cnpharm.com/c/2026-12-28/1113350.shtml",
+    "source": "中国医药报",
+    "time": "2026-12-28",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "做手术，全程贯彻肌肉保护",
+    "link": "http://health.people.com.cn/n1/2026/1229/c14739-40859454.html",
+    "source": "人民网健康",
+    "time": "2026-12-28",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "首部健康生活方式指南发布",
+    "link": "https://jiankang.cctv.com/2026/12/23/ARTImb71SZuj74XF0svSQUpR261223.shtml",
+    "source": "央视网健康",
+    "time": "2026-12-23",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-29"
    },
    {
     "title": "肺结节切了，咳嗽却还在？中医专家发现“元凶”竟是每天吃的那颗药",
     "link": "https://news.39.net/shx/261223/b2xrfdg.html",
     "source": "39健康网",
-    "time": "",
+    "time": "2026-12-23",
     "summary": "",
-    "english": false
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-29"
    },
    {
-    "title": "【CACA40周年回顾】中国抗癌事业的兴起",
-    "link": "https://news.39.net/qwfb/241029/v8uchfm.html",
-    "source": "39健康网",
-    "time": "",
+    "title": "低温心脑血管健康风险提示“诞生记”",
+    "link": "https://www.jkb.com.cn/depth/2026/1223/516455.html",
+    "source": "健康报",
+    "time": "2026-12-23",
     "summary": "",
-    "english": false
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-29"
    },
    {
-    "title": "【CACA40周年回顾】1984，中国抗癌协会成立",
-    "link": "https://news.39.net/qwfb/241029/j2uchwb.html",
+    "title": "改写指南！给乳腺癌治疗做“减法”，王坤教授团队研究成果让患者少受罪",
+    "link": "https://news.39.net/shx/261222/i9xrchx.html",
     "source": "39健康网",
-    "time": "",
+    "time": "2026-12-22",
     "summary": "",
-    "english": false
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-29"
    },
    {
-    "title": "中国抗癌协会（CACA）2025工作设想会成功召开",
-    "link": "https://news.39.net/qwfb/241030/i2ucnqz.html",
-    "source": "39健康网",
-    "time": "",
+    "title": "数智赋能 走好癌症综合防控之路",
+    "link": "https://www.jkb.com.cn/view/2026/1221/516383.html",
+    "source": "健康报",
+    "time": "2026-12-21",
     "summary": "",
-    "english": false
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-29"
    },
    {
-    "title": "围观“不认命”的心脏评估，测测你运动猝死的风险有多高！",
-    "link": "http://pc.39.net/a/201221/8516605.html",
-    "source": "39健康网",
-    "time": "",
+    "title": "护好慢阻肺病患者的每一次呼吸",
+    "link": "https://www.jkb.com.cn/science/2026/1221/516372.html",
+    "source": "健康报",
+    "time": "2026-12-21",
     "summary": "",
-    "english": false
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-29"
    },
    {
-    "title": "85岁得了前列腺癌不要着急治疗",
-    "link": "https://news.39.net/a/241119/v8ulzr7.html",
-    "source": "39健康网",
-    "time": "",
+    "title": "年末出现“能量危机” 警惕几类疾病",
+    "link": "https://jiankang.cctv.com/2026/12/16/ARTIRL3ZUjHyAYCXtfN4i3X9261216.shtml",
+    "source": "央视网健康",
+    "time": "2026-12-16",
     "summary": "",
-    "english": false
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "诊断阿尔茨海默病不能只看病理结果",
+    "link": "https://www.jkb.com.cn/technology/2026/1216/516272.html",
+    "source": "健康报",
+    "time": "2026-12-16",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-29"
    }
   ],
   "drug": [
    {
+    "title": "CDE公开征求《已上市中药贴膏剂辅料变更与成型工艺变更研究技术指导原则（征求意见稿）》意见",
+    "link": "https://www.cnpharm.com/c/2026-12-29/1113390.shtml",
+    "source": "中国医药报",
+    "time": "2026-12-29",
+    "summary": "",
+    "english": false,
+    "cat": "drug",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "临床反思：肺多原发癌又是切肺叶、又是服靶向药、又是每三个月复查，步步规范，却多处“过度”！极值反思的病例！",
+    "link": "https://www.medsci.cn/article/show_article.do?id=30489e251821",
+    "source": "梅斯医学",
+    "time": "2026-12-29",
+    "summary": "",
+    "english": false,
+    "cat": "drug",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "化学原料药登记主体变更管理规定发布施行",
+    "link": "https://www.cnpharm.com/c/2026-12-28/1113309.shtml",
+    "source": "中国医药报",
+    "time": "2026-12-28",
+    "summary": "",
+    "english": false,
+    "cat": "drug",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "步长制药重磅1类新药来袭",
+    "link": "https://www.menet.com.cn/info/202612/202612280913351335_151622.shtml",
+    "source": "米内网",
+    "time": "2026-12-28",
+    "summary": "",
+    "english": false,
+    "cat": "drug",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "中药品种保护，续还是不续？",
+    "link": "https://news.yaozh.com/archive/49701.html",
+    "source": "药智新闻",
+    "time": "2026-12-28",
+    "summary": "",
+    "english": false,
+    "cat": "drug",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "回眸2026｜中国新药BD交易能级跃升",
+    "link": "https://www.cnpharm.com/c/2026-12-26/1113301.shtml",
+    "source": "中国医药报",
+    "time": "2026-12-26",
+    "summary": "",
+    "english": false,
+    "cat": "drug",
+    "firstSeen": "2026-12-29"
+   },
+   {
     "title": "医保目录上新，创新药治疗加速可及",
     "link": "https://jiankang.cctv.com/2026/12/25/ARTI71QLtrpcDNsgPr3pBzOD261225.shtml",
     "source": "央视网健康",
-    "time": "",
+    "time": "2026-12-25",
     "summary": "",
-    "english": false
+    "english": false,
+    "cat": "drug",
+    "firstSeen": "2026-12-29"
    },
    {
-    "title": "北京多家医院开出非药物“疗愈处方”",
-    "link": "https://jiankang.cctv.com/2026/12/23/ARTI26uFBEM0xzDRqCSq13dU261223.shtml",
-    "source": "央视网健康",
-    "time": "",
+    "title": "单光子发射X射线计算机断层成像系统获批上市",
+    "link": "https://www.cnpharm.com/c/2026-12-25/1113299.shtml",
+    "source": "中国医药报",
+    "time": "2026-12-25",
     "summary": "",
-    "english": false
+    "english": false,
+    "cat": "drug",
+    "firstSeen": "2026-12-29"
    },
    {
-    "title": "孤独症、癫痫、焦虑抑郁，药物不是唯一！这位三甲医生，从营养、肠道寻找突破口",
-    "link": "https://news.39.net/shx/261225/m1xrn7b.html",
-    "source": "39健康网",
-    "time": "",
+    "title": "抗栓塞脑保护装置获批上市",
+    "link": "https://www.cnpharm.com/c/2026-12-25/1113297.shtml",
+    "source": "中国医药报",
+    "time": "2026-12-25",
     "summary": "",
-    "english": false
+    "english": false,
+    "cat": "drug",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "药物洗脱外周动脉支架系统获批上市",
+    "link": "https://www.cnpharm.com/c/2026-12-25/1113295.shtml",
+    "source": "中国医药报",
+    "time": "2026-12-25",
+    "summary": "",
+    "english": false,
+    "cat": "drug",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "可吸收药物洗脱冠脉支架系统获批上市",
+    "link": "https://www.cnpharm.com/c/2026-12-25/1113293.shtml",
+    "source": "中国医药报",
+    "time": "2026-12-25",
+    "summary": "",
+    "english": false,
+    "cat": "drug",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "厉害了！科伦药业重磅1类新药获批",
+    "link": "https://www.menet.com.cn/info/202612/20261225090933933_151617.shtml",
+    "source": "米内网",
+    "time": "2026-12-25",
+    "summary": "",
+    "english": false,
+    "cat": "drug",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "康缘药业抢攻2500亿市场，重磅1类新药来了",
+    "link": "https://www.menet.com.cn/info/202612/202612240930283028_151615.shtml",
+    "source": "米内网",
+    "time": "2026-12-24",
+    "summary": "",
+    "english": false,
+    "cat": "drug",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "每周医药看点（12月14日—20日）",
+    "link": "https://www.cnpharm.com/c/2026-12-23/1113122.shtml",
+    "source": "中国医药报",
+    "time": "2026-12-23",
+    "summary": "",
+    "english": false,
+    "cat": "drug",
+    "firstSeen": "2026-12-29"
+   },
+   {
+    "title": "民生医药斩获25亿明星注射剂",
+    "link": "https://www.menet.com.cn/info/202612/202612230923462346_151610.shtml",
+    "source": "米内网",
+    "time": "2026-12-23",
+    "summary": "",
+    "english": false,
+    "cat": "drug",
+    "firstSeen": "2026-12-29"
    }
   ]
  },
- "lastUpdated": "2026-12-28T10:38:09.593445+00:00"
+ "lastUpdated": "2026-12-29T02:50:05.649802+00:00"
 }

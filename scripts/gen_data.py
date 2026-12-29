@@ -8,6 +8,7 @@ MedNotes 每日数据生成器（服务端执行，GitHub Actions 每日 11:00 �
 每个数据源独立容错：单源失败不影响整体，至少产出可用 JSON。
 """
 import json
+import os
 import re
 import ssl
 import time
@@ -38,6 +39,7 @@ def clean_text(v):
     v = re.sub(r'\[!--begin:[a-zA-Z]+--\][\s\S]*?\[!--end:[a-zA-Z]+--\]', ' ', v)
     v = re.sub(r'<!--[\s\S]*?-->', ' ', v)
     v = re.sub(r'\[!--[\s\S]*?--\]', ' ', v)
+    v = re.sub(r'&#\d+;', ' ', v)
     for a, b in [('&lt;','<'),('&gt;','>'),('&quot;','"'),('&amp;','&'),('&#39;',"'"),('&nbsp;',' ')]:
         v = v.replace(a, b)
     v = re.sub(r'<[^>]+>', ' ', v)
@@ -255,7 +257,7 @@ NEWS_FEEDS = [
     {'name': 'BBC Health', 'url': 'https://feeds.bbci.co.uk/news/health/rss.xml', 'limit': 6, 'english': True},
 ]
 
-def gen_mednews():
+def gen_mednews(out_dir='data'):
     with ThreadPoolExecutor(max_workers=5) as ex:
         futs = []
         for f in NEWS_FEEDS:
@@ -276,7 +278,7 @@ def gen_mednews():
             continue
         seen.add(lk)
         out.append(it)
-    return {'items': out[:40], 'progress': gen_progress(),
+    return {'items': out[:40], 'progress': gen_progress(out_dir),
             'lastUpdated': datetime.datetime.now(datetime.timezone.utc).isoformat()}
 
 # ---------------- 临床医讯进展栏目（疾病治疗 / 药物进展）：中文互联网医学资讯 ----------------
@@ -287,8 +289,9 @@ PROGRESS_NAV_WORDS = ['关于我们', '隐私', '下载', 'APP', '登录', '注�
 HTML_NEWS_BAD = ['about', 'privacy', 'login', 'register', 'javascript', 'void(0)', 'mailto:', '#',
                  'feedback', 'sitemap', 'help', 'wap']
 
-def fetch_html_news(url, source_name, limit):
-    """抓取中文资讯首页，解析 <a href>标题</a>（过滤导航/广告，仅保留含中文标题的新闻链接）"""
+def fetch_html_news(url, source_name, limit, allow=None, deny=None):
+    """抓取中文资讯首页，解析 <a href>标题</a>（过滤导航/广告，仅保留含中文标题的新闻链接）
+    allow: 链接必须匹配的正则；deny: 标题命中即丢弃的关键词列表。"""
     html = fetch(url, TIMEOUT)
     html = re.sub(r'<script[\s\S]*?</script>', ' ', html, flags=re.I)
     html = re.sub(r'<style[\s\S]*?</style>', ' ', html, flags=re.I)
@@ -304,10 +307,14 @@ def fetch_html_news(url, source_name, limit):
             continue
         if any(w in title for w in PROGRESS_NAV_WORDS):
             continue
+        if deny and any(w in title for w in deny):
+            continue
         if re.search(r'[\u4e00-\u9fff]', title) is None:
             continue
         link = urllib.parse.urljoin(url, href)
         if not re.match(r'^https?://', link):
+            continue
+        if allow and not re.search(allow, link):
             continue
         seen.add(title)
         out.append({'title': title, 'link': link, 'source': source_name,
@@ -317,41 +324,234 @@ def fetch_html_news(url, source_name, limit):
     return out
 
 PROGRESS_SOURCES = [
-    {'name': '药智新闻', 'url': 'https://news.yaozh.com/', 'limit': 20, 'cat': 'drug'},
-    {'name': '健康时报', 'url': 'https://www.jksb.com.cn/', 'limit': 14, 'cat': 'kw'},
-    {'name': '央视网健康', 'url': 'https://jiankang.cctv.com/', 'limit': 12, 'cat': 'kw'},
-    {'name': '39健康网', 'url': 'https://www.39.net/', 'limit': 16, 'cat': 'kw'},
+    # 健康报：政策/临床深度报道，URL 自带日期，时效可控
+    {'name': '健康报', 'url': 'https://www.jkb.com.cn/', 'limit': 60, 'cat': 'kw'},
+    # 央视网健康：官方媒体，URL 自带日期
+    {'name': '央视网健康', 'url': 'https://jiankang.cctv.com/', 'limit': 60, 'cat': 'kw'},
+    # 39健康网：临床与用药科普，首页混有历年归档，靠 URL 日期过滤
+    {'name': '39健康网', 'url': 'https://www.39.net/', 'limit': 60, 'cat': 'kw',
+     'deny': ['CACA40周年', '整合肿瘤学大会']},
+    # 药智新闻：药品研发/注册/市场，仅取 archive 详情页，剔除会议与专题
+    {'name': '药智新闻', 'url': 'https://news.yaozh.com/', 'limit': 60, 'cat': 'drug',
+     'allow': r'/archive/\d+\.html$',
+     'deny': ['3·15', '大会', '论坛', '峰会', '博览会', '榜单', '赛道', '招商', '会议']},
+    # 梅斯医学：指南与临床研究，仅取文章/指南详情页
+    {'name': '梅斯医学', 'url': 'https://www.medsci.cn/', 'limit': 60, 'cat': 'kw',
+     'allow': r'/(article|guideline)/show_article\.do',
+     'deny': ['PPT', 'App', 'APP', '新前沿', '工具体验', '课程']},
+    # 中国医药报：药监/审批/产业，URL 带 2026-12-26 日期
+    {'name': '中国医药报', 'url': 'https://www.cnpharm.com/', 'limit': 60, 'cat': 'drug',
+     'allow': r'/c/\d{4}-\d{2}-\d{2}/\d+\.shtml$'},
+    # 米内网：新药获批/市场格局，URL 带 20261228 时间戳
+    {'name': '米内网', 'url': 'https://www.menet.com.cn/', 'limit': 60, 'cat': 'drug',
+     'allow': r'/info/\d{6}/20\d{6}\d*_'},
+    # 人民网健康：RSS 带发布时间，最稳定的一路
+    {'name': '人民网健康', 'route': '/people/health', 'limit': 20, 'cat': 'kw'},
 ]
 DISEASE_KW_CN = ['治疗', '疗法', '疾病', '患者', '肿瘤', '癌', '糖尿', '心血管', '心脏', '脑', '中风',
                  '感染', '疫苗', '手术', '预防', '康复', '血压', '心梗', '动脉', '筛查', '慢病', '肺',
-                 '乙肝', '肾病', '胃', '骨科', '眼科', '妇产']
+                 '乙肝', '肾病', '胃', '骨科', '眼科', '妇产', '指南', '共识', '诊断', '临床']
 DRUG_KW_CN = ['新药', '获批', '上市', '药品', '药物', '创新药', '仿制药', '临床', '试验', '制剂',
               '原料药', '注射液', 'glp-1', '司美格鲁肽', '研发', '药企', '医药', '生物', '原研',
-              '三期', '靶向', '抗体', '疫苗获批']
+              '三期', '靶向', '抗体', '疫苗获批', '医保', '集采', '适应症', '口服', '单抗']
+# 只有命中“强药物特征”才归入药物进展，避免把中医药文旅、学院筹建等泛医药新闻混进来
+DRUG_STRONG_CN = ['新药', '创新药', '获批', '上市许可', '临床试验', '临床研究', '靶向', '单抗', '抗体',
+                  '疫苗', '医保目录', '医保谈判', '集采', '带量采购', '仿制药', '注射液', '适应症',
+                  '药品监管', '药企', '原研', 'Ⅲ期', 'III期', '处方药', '药物研发', '药理', '制剂',
+                  '原料药', '司美格鲁肽', 'GLP-1', 'ADC', 'PD-1', '双抗', '小分子', '缓释', '生物类似药']
 PROGRESS_SKIP_CN = ['医械', '致敬', '盛典', '征文', '报名', '直播', '回放', '白皮书', '报告下载',
                     '招聘', '招商', '合作', '公告', '更名', '工商', '节能', '大会', '论坛', '峰会',
-                    '年会', '邀您', '赴约', '博览会', '博物馆', '评选', '榜单', '招商会']
+                    '年会', '邀您', '赴约', '博览会', '博物馆', '评选', '榜单', '招商会',
+                    '测试', '抽奖', '优惠', '秒杀', '课程推荐',
+                    '筹建', '共建', '帮扶', '研讨会', '蓝皮书', '编撰', '名单', '试点场景',
+                    '座谈会', '培训班', '进修', '招聘会', '义诊',
+                    '人事变动', '离职', '任命', '换帅', '高管']
 
-def gen_progress():
-    disease, drug = [], []
-    for f in PROGRESS_SOURCES:
+PROGRESS_MAX_AGE_DAYS = 14   # 超过该天数的稿件不进榜（解决“来源陈旧”）
+PROGRESS_PER_CAT = 15        # 每个子栏目目标条数
+PROGRESS_TITLE_MIN, PROGRESS_TITLE_MAX = 8, 58
+PROGRESS_DATE_FETCH_CAP = 24  # 无日期链接最多回源抓多少个（控制耗时与限流风险）
+PROGRESS_DATE_FETCH_PER_SRC = 10  # 单个源最多回源补多少条日期
+
+_DATE_PATTERNS = [
+    re.compile(r'/(20\d{2})/(\d{1,2})/(\d{1,2})/'),   # /2026/12/25/
+    re.compile(r'/(20\d{2})-(\d{1,2})-(\d{1,2})/'),   # /2026-12-26/
+    re.compile(r'/(20\d{2})(\d{2})(\d{2})\d*_'),      # /202612280913351335_
+    re.compile(r'/(20\d{2})/(\d{2})(\d{2})/'),        # /2026/1229/
+    re.compile(r'/(?<!\d)(2\d)(\d{2})(\d{2})/'),      # /261222/  /201221/
+]
+
+def _date_from_str(s):
+    if not s:
+        return None
+    s = s.strip()
+    m = re.match(r'(\d{4})-(\d{2})-(\d{2})', s)
+    if m:
         try:
-            items = fetch_html_news(f['url'], f['name'], f['limit'])
-            for it in items:
-                title = it['title'].lower()
-                if any(k in title for k in PROGRESS_SKIP_CN):
-                    continue
-                if f['cat'] == 'drug':
-                    drug.append(it)
-                else:
-                    # 药物特征词优先，其次疾病治疗；都不命中则跳过
-                    if any(k in title for k in DRUG_KW_CN):
-                        drug.append(it)
-                    elif any(k in title for k in DISEASE_KW_CN):
-                        disease.append(it)
-        except Exception as e:
-            print('[warn] 进展源 %s 抓取失败: %s' % (f['name'], e), flush=True)
-    return {'disease': dedup(disease)[:15], 'drug': dedup(drug)[:15]}
+            return datetime.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+        except ValueError:
+            return None
+    try:
+        from email.utils import parsedate_to_datetime
+        return parsedate_to_datetime(s).date()
+    except Exception:
+        return None
+
+def progress_date(it):
+    """优先取 RSS 发布时间，其次从链接里解析日期（多数中文健康站 URL 含日期）"""
+    d = _date_from_str(it.get('time'))
+    if d:
+        return d
+    url = it.get('link') or ''
+    for pat in _DATE_PATTERNS:
+        m = pat.search(url)
+        if not m:
+            continue
+        y, mo, dy = m.group(1), m.group(2), m.group(3)
+        if len(y) == 2:
+            y = '20' + y
+        try:
+            d = datetime.date(int(y), int(mo), int(dy))
+        except ValueError:
+            continue
+        if 2015 <= d.year <= datetime.date.today().year + 1:
+            return d
+    return None
+
+def _title_key(t):
+    return re.sub(r'[^\w\u4e00-\u9fff]+', '', (t or '').lower())[:26]
+
+def _load_prev_progress(out_dir):
+    try:
+        with open(os.path.join(out_dir, 'mednews.json'), encoding='utf-8') as f:
+            prog = (json.load(f) or {}).get('progress') or {}
+        return prog if isinstance(prog, dict) else {}
+    except Exception:
+        return {}
+
+_ARTICLE_DATE_RES = [
+    re.compile(r'add_date\s*:\s*"(\d{4}-\d{2}-\d{2})'),
+    re.compile(r'"publishedTime"\s*:\s*"(\d{4}-\d{2}-\d{2})'),
+    re.compile(r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})'),
+    re.compile(r'article:published_time"\s+content="(\d{4}-\d{2}-\d{2})'),
+    re.compile(r'publishTime\s*[:=]\s*"?(\d{4}-\d{2}-\d{2})'),
+]
+
+def fetch_article_date(url):
+    """无日期链接回源取发布时间（只读正文头部，不做全文解析）"""
+    try:
+        head = fetch(url)
+    except Exception:
+        return None
+    for rgx in _ARTICLE_DATE_RES:
+        m = rgx.search(head)
+        if m:
+            return _date_from_str(m.group(1))
+    return None
+
+def gen_progress(out_dir='data'):
+    """抓多源 -> 解析发布时间 -> 剔除超期 -> 跨日去重并做滚动窗口"""
+    today = datetime.date.today()
+    raw = []
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        futs = {}
+        for f in PROGRESS_SOURCES:
+            if f.get('route'):
+                futs[ex.submit(fetch_rsshub, f['route'], f['name'], f['limit'])] = f
+            else:
+                futs[ex.submit(fetch_html_news, f['url'], f['name'], f['limit'],
+                               f.get('allow'), f.get('deny'))] = f
+        for fut in as_completed(futs):
+            f = futs[fut]
+            try:
+                raw.append((f, fut.result() or []))
+            except Exception as e:
+                print('[warn] 进展源 %s 抓取失败: %s' % (f['name'], e), flush=True)
+
+    # 第一轮：标题/关键词粗筛，收集缺日期的候选，回源补发布时间
+    cand, undated, src_undated = [], [], {}
+    for f, items in raw:
+        for it in items:
+            title = (it.get('title') or '').strip()
+            if not (PROGRESS_TITLE_MIN <= len(title) <= PROGRESS_TITLE_MAX):
+                continue
+            low = title.lower()
+            if any(k in low for k in PROGRESS_SKIP_CN):
+                continue
+            d = progress_date(it)
+            if d is None:
+                if src_undated.get(f['name'], 0) < PROGRESS_DATE_FETCH_PER_SRC:
+                    src_undated[f['name']] = src_undated.get(f['name'], 0) + 1
+                    undated.append((f, it, title, low))
+            else:
+                cand.append((f, it, title, low, d))
+    if undated:
+        with ThreadPoolExecutor(max_workers=4) as ex:
+            targets = undated[:PROGRESS_DATE_FETCH_CAP]
+            dates = list(ex.map(lambda x: fetch_article_date(x[1]['link']), targets))
+        for (f, it, title, low), d in zip(targets, dates):
+            if d:
+                it['time'] = d.isoformat()
+                cand.append((f, it, title, low, d))
+        print('[progress] 回源补日期 %d/%d 条成功' % (sum(1 for d in dates if d), len(targets)), flush=True)
+
+    fresh, seen_l, seen_t = [], set(), set()
+    per_src = {}
+    for f, it, title, low, d in cand:
+        age = (today - d).days
+        if age > PROGRESS_MAX_AGE_DAYS or age < -1:
+            continue
+        if any(k in low for k in DRUG_STRONG_CN):
+            cat = 'drug'
+        elif any(k in low for k in DISEASE_KW_CN):
+            cat = 'disease'
+        elif f.get('cat') == 'drug' and any(k in low for k in DRUG_KW_CN):
+            cat = 'drug'
+        else:
+            continue
+        lk = re.sub(r'^https?://', '', it['link']).rstrip('/').lower()
+        tk = _title_key(title)
+        if lk in seen_l or (tk and tk in seen_t):
+            continue
+        seen_l.add(lk)
+        if tk:
+            seen_t.add(tk)
+        fresh.append({'title': title, 'link': it['link'], 'source': f['name'],
+                      'time': d.isoformat(), 'summary': it.get('summary', ''),
+                      'english': False, 'cat': cat,
+                      'firstSeen': today.isoformat()})
+        per_src[f['name']] = per_src.get(f['name'], 0) + 1
+    print('[progress] 入池：' + '，'.join('%s %d 条' % (k, v) for k, v in per_src.items()), flush=True)
+
+    # 补足：用上一版仍在时效窗口内、且今天没抓到的条目续上（滚动窗口，不重复计入）
+    prev = _load_prev_progress(out_dir)
+    for cat in ('disease', 'drug'):
+        for it in (prev.get(cat) or []):
+            title = (it.get('title') or '').strip()
+            d = _date_from_str(it.get('time')) or _date_from_str(it.get('firstSeen'))
+            if not title or d is None:
+                continue
+            if (today - d).days > PROGRESS_MAX_AGE_DAYS:
+                continue
+            lk = re.sub(r'^https?://', '', (it.get('link') or '')).rstrip('/').lower()
+            tk = _title_key(title)
+            if not lk or lk in seen_l or (tk and tk in seen_t):
+                continue
+            seen_l.add(lk)
+            if tk:
+                seen_t.add(tk)
+            fresh.append({'title': title, 'link': it['link'], 'source': it.get('source', ''),
+                          'time': d.isoformat(), 'summary': it.get('summary', ''),
+                          'english': False, 'cat': cat,
+                          'firstSeen': it.get('firstSeen') or d.isoformat()})
+
+    out = {}
+    for cat in ('disease', 'drug'):
+        items = [x for x in fresh if x['cat'] == cat]
+        items.sort(key=lambda x: (x['time'], x['firstSeen']), reverse=True)
+        out[cat] = items[:PROGRESS_PER_CAT]
+        print('[progress] %s -> %d 条' % (cat, len(out[cat])), flush=True)
+    return out
 
 # ---------------- briefing ----------------
 CCTV_FEEDS = [('/cctv/china', 9), ('/cctv/world', 8), ('/cctv/tech', 8)]
@@ -714,7 +914,7 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     results = {}
     with ThreadPoolExecutor(max_workers=4) as ex:
-        jobs = {'papers': ex.submit(gen_papers), 'mednews': ex.submit(gen_mednews), 'briefing': ex.submit(gen_briefing), 'douban': ex.submit(gen_douban), 'literature': ex.submit(gen_literature), 'allhistory': ex.submit(gen_allhistory), 'zgbk': ex.submit(gen_zgbk)}
+        jobs = {'papers': ex.submit(gen_papers), 'mednews': ex.submit(gen_mednews, out_dir), 'briefing': ex.submit(gen_briefing), 'douban': ex.submit(gen_douban), 'literature': ex.submit(gen_literature), 'allhistory': ex.submit(gen_allhistory), 'zgbk': ex.submit(gen_zgbk)}
         for name, fut in jobs.items():
             try:
                 results[name] = fut.result()

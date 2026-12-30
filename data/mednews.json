@@ -1,107 +1,43 @@
 {
  "items": [
   {
-   "title": "这些生活习惯正在伤害你的心脏",
-   "link": "https://jiankang.cctv.com/2026/12/30/ARTIbKzc7Dp0raZcFqG821qs261230.shtml",
-   "time": "Wed, 30 Dec 2026 03:09:45 GMT",
-   "source": "央视网健康",
-   "summary": "",
-   "english": false
-  },
-  {
-   "title": "肿瘤芯片”揭示两种罕见癌症血管生成机制差异",
-   "link": "https://jiankang.cctv.com/2026/12/30/ARTIu5UN7v4fUue9zaG5WLAD261230.shtml",
-   "time": "Wed, 30 Dec 2026 03:01:46 GMT",
-   "source": "央视网健康",
-   "summary": "科技日报讯 （记者张佳欣）日本京都大学研究团队开发出一种新型“肿瘤芯片”，仅用3种细胞就在芯片上重现了一种罕见肾癌中密集的血管网络。借助这一模型，研究人员发现，两种遗传特征相似的罕见癌症，促进血管生成的机制却大不相同。这一发现有望为通过阻断肿瘤血液供应来抑制其生长的疗法提供新思路。相关成果发表于最新一期《先进科学》杂志…",
-   "english": false
-  },
-  {
-   "title": "深化“党建﹢心理护航”品牌建设",
-   "link": "https://jiankang.cctv.com/2026/12/30/ARTIfSCEEFagrOqYQhkNMOdg261230.shtml",
-   "time": "Wed, 30 Dec 2026 02:45:18 GMT",
-   "source": "央视网健康",
-   "summary": "浙江省湖州市第三人民医院创建于1951年，是浙江省建院最早的精神疾病专科医院。医院党委秉持“一切为了人民心身健康”理念，坚持党建引领，发挥专科优势，持续深化“党建﹢心理护航”品牌建设，创新构建“全域协同、防治结合、全程管理”的市域心理健康服务体系，形成了可复制、可推广的市域实践模式。 全域协同，织密防护网络 2020年…",
-   "english": false
-  },
-  {
-   "title": "多吃维C，能防治流感吗",
-   "link": "https://jiankang.cctv.com/2026/12/30/ARTIuFjpji04qMSaV4p6jURj261230.shtml",
-   "time": "Wed, 30 Dec 2026 02:39:36 GMT",
-   "source": "央视网健康",
-   "summary": "流感季一到，维C泡腾片、维C片又成了热门的家庭“预防流感神器”。不少人相信，多补充维生素C能预防流感；得了流感，补充维C也能好得快一些。这个流传多年的说法，到底靠谱吗？ 补充维C 防不了也治不好流感 维C是人体必需营养素，有助于维持正常免疫功能，参与胶原合成与抗氧化过程。缺乏维C确实会让免疫力下降，但不等于额外大量补充…",
-   "english": false
-  },
-  {
-   "title": "加快推进健康中国建设 提高全民身心健康水平",
-   "link": "https://jiankang.cctv.com/2026/12/30/ARTIVu4S3UT0pCJ4o5erdShY261230.shtml",
-   "time": "Wed, 30 Dec 2026 02:22:16 GMT",
-   "source": "央视网健康",
-   "summary": "本报讯（记者 杨世嘉）2026年12月28日至29日，全国卫生与健康工作会议在北京召开，全面总结2026年工作成效，系统部署2027年重点工作。国家卫生健康委党组书记、主任雷海潮出席会议并讲话。 会议指出，2026年是我国卫生健康事业发展史上具有里程碑意义的一年，以习近平同志为核心的党中央高度重视卫生健康工作，习近平总…",
-   "english": false
-  },
-  {
-   "title": "国家医保局出台新规 规范首发新药自主定价",
-   "link": "https://jiankang.cctv.com/2026/12/30/ARTIGaIjKX5nGJVI4pcrMhQN261230.shtml",
-   "time": "Wed, 30 Dec 2026 01:56:36 GMT",
-   "source": "央视网健康",
-   "summary": "科技日报讯 （记者张佳星）“全球新”加10个点、仿创药物同类情形每多一个减1个点、儿童专用药加7个点……在国家医保局近日召开的新上市药品首发价格形成机制媒体通气会上，记者了解到，从明年1月1日起，企业可以在新药上市前，对照客观指标体系从药学基础、临床需求、循证证据等维度自行打分，并据此开展自主合理定价。 “我们支持创新…",
-   "english": false
-  },
-  {
-   "title": "健康中国说：数字化时代的牙齿修复与诊疗",
-   "link": "https://jiankang.cctv.com/2026/12/29/ARTIKohfv7M8Y6NCZtDUW5bJ261229.shtml",
-   "time": "Tue, 29 Dec 2026 06:37:35 GMT",
-   "source": "央视网健康",
-   "summary": "",
-   "english": false
-  },
-  {
-   "title": "蟑螂粉成蛋白粉“平替”？ 不宜食用且营养相去甚远",
-   "link": "https://jiankang.cctv.com/2026/12/29/ARTIhszlHvbkNBrWxG5KC8pU261229.shtml",
-   "time": "Tue, 29 Dec 2026 06:27:26 GMT",
-   "source": "央视网健康",
-   "summary": "如今，“平替风”从美妆领域吹向健身圈。近两年，健身必备单品蛋白粉的价格持续走高，一款听起来出人意料的“平替”产品——蟑螂粉，以美洲大蠊等蟑螂为原料经烘干、粉碎制成的粉状产品，开始在电商平台和社交平台受到关注。有商家称，蟑螂粉的蛋白质含量能达到70%到80%，价格却只有乳清蛋白粉的1/10。 那么，蟑螂粉真能替代蛋白粉吗…",
-   "english": false
-  },
-  {
-   "title": "“肿瘤芯片”揭示两种罕见癌症血管生成机制差异",
-   "link": "http://health.people.com.cn/n1/2026/1230/c14739-40860265.html",
-   "time": "Wed, 30 Dec 2026 00:13:00 GMT",
+   "title": "集采之后，一枚码串起的数智链",
+   "link": "http://health.people.com.cn/n1/2026/1230/c14739-40860650.html",
+   "time": "Wed, 30 Dec 2026 06:27:00 GMT",
    "source": "人民网健康",
-   "summary": "科技日报讯 （记者张佳欣）日本京都大学研究团队开发出一种新型“肿瘤芯片”，仅用3种细胞就在芯片上重现了一种罕见肾癌中密集的血管网络。借助这一模型，研究人员发现，两种遗传特征相似的罕见癌症，促进血管生成的机制却大不相同。这一发现有望为通过阻断肿瘤血液供应来抑制其生长的疗法提供新思路。相关成果发表于最新一期《先进科学》杂志…",
+   "summary": "在广东省人民医院的中心药房，传送带匀速转动，一袋袋药品被送往二至五楼。没有排长队，患者在同一层就可以完成就诊、缴费和取药。这处“1+M”智慧药房（“1”指中心药房，“M”指多个楼层分发点），是记者跟随国家医保局走访时看到的一个缩影：全民健康数智化建设正从车间走向药房、仓库和诊室。 药房里的一枚追溯码 走进中心药房，记者…",
    "english": false
   },
   {
-   "title": "单抗类生物药首次全国集采开标",
-   "link": "http://health.people.com.cn/n1/2026/1230/c14739-40860264.html",
-   "time": "Wed, 30 Dec 2026 00:13:00 GMT",
+   "title": "北京市东城区与医学创新“国家队”携手打通成果转化渠道",
+   "link": "http://health.people.com.cn/n1/2026/1230/c14739-40860620.html",
+   "time": "Wed, 30 Dec 2026 05:28:00 GMT",
    "source": "人民网健康",
-   "summary": "科技日报北京12月29日电 （记者张佳星）29日，记者从国家医保局获悉，单抗类生物药首次全国集采当日在安徽合肥开标，8个单抗类注射剂品种全部采购成功。 据介绍，全国7000余家医药机构参与，采购需求量1460多万支，25家企业的50个产品投标，24家企业的45个产品拟中选。集采单抗类药物包括阿达木单抗、贝伐珠单抗、地舒…",
+   "summary": "原标题：赛事赋能！东城与医学创新“国家队”携手打通成果转化渠道 12月23日，中国医学科学院北京协和医学院第三届创新转化潜力大赛总决赛在北京市东城区举办。大赛聚焦临床真实需求，发掘和培育了一批具有临床价值与转化潜力的创新项目，通过搭建临床科研成果展示交流、资源聚合的平台，推动科研成果从实验室走向临床应用，也是东城区与医…",
    "english": false
   },
   {
-   "title": "成年人大脑为啥能“一学就会”",
-   "link": "http://health.people.com.cn/n1/2026/1230/c14739-40860263.html",
-   "time": "Wed, 30 Dec 2026 00:13:00 GMT",
+   "title": "2030年妇幼保健机构设中医临床科室比例达80%",
+   "link": "http://health.people.com.cn/n1/2026/1230/c14739-40860604.html",
+   "time": "Wed, 30 Dec 2026 03:47:00 GMT",
    "source": "人民网健康",
-   "summary": "第一次去一家餐厅，便记住了它的位置；与人初次见面，就记住了对方的长相；听到一个有趣的故事，转头便能讲给别人。对于成年人而言，仅凭一次经历就记住某些事物，是再寻常不过的事。然而，在神经科学家眼中，这种司空见惯的现象，却藏着一个长期未解的谜题。 人大脑中有数百亿个神经元，它们通过“突触”结构彼此连接，传递信息。早在50多年…",
+   "summary": "新华社北京12月30日电（记者李恒、田晓航）到2030年，各级妇幼保健机构设置中医临床科室的比例达到80%，二级及以上公立中医医院普遍开展妇科和儿科服务，妇幼中医药融合发展机制进一步完善，妇幼中医药服务能力明显提升，妇女儿童中医药健康需求得到更好满足。 记者12月30日从国家卫生健康委获悉，国家卫生健康委、国家中医药局…",
    "english": false
   },
   {
-   "title": "专家建议：构建心脑协同诊疗机制",
-   "link": "http://health.people.com.cn/n1/2026/1230/c14739-40860262.html",
-   "time": "Wed, 30 Dec 2026 00:13:00 GMT",
+   "title": "头痛手麻别当小毛病 中枢神经系统淋巴瘤重在早诊早治",
+   "link": "http://health.people.com.cn/n1/2026/1230/c14739-40860565.html",
+   "time": "Wed, 30 Dec 2026 02:18:00 GMT",
    "source": "人民网健康",
-   "summary": "“在心脑共病的发生发展中，神经、内分泌、免疫系统以及血液系统等均会参与其中，二者或存在共同的危险因素，或有相关联的病理生理机制，开展心脑共病联合防控具备科学依据。”在日前举办的第三届协和心脑大会上，中国工程院院士、中国医学科学院北京协和医学院院校长吉训明强调，心脑病变双向影响，单学科诊疗存在局限，要推进多学科协同防控，…",
+   "summary": "反复头痛、手脚发麻、说话不利索，常被当成小毛病，却有可能是中枢神经系统淋巴瘤的信号。近日，首都医科大学附属北京天坛医院血液内科主任付林、河北燕达陆道培医院血液科主任张弦在做客人民健康科普视频节目中提示：中枢神经系统淋巴瘤早发现、早治疗，能帮助患者获得长期生存机会。 中枢神经系统淋巴瘤是长在脑、眼内等特殊部位的淋巴瘤，诊…",
    "english": false
   },
   {
-   "title": "国家医保局出台新规 规范首发新药自主定价",
-   "link": "http://health.people.com.cn/n1/2026/1230/c14739-40860260.html",
-   "time": "Wed, 30 Dec 2026 00:13:00 GMT",
-   "source": "人民网健康",
-   "summary": "科技日报讯 （记者张佳星）“全球新”加10个点、仿创药物同类情形每多一个减1个点、儿童专用药加7个点……在国家医保局近日召开的新上市药品首发价格形成机制媒体通气会上，记者了解到，从明年1月1日起，企业可以在新药上市前，对照客观指标体系从药学基础、临床需求、循证证据等维度自行打分，并据此开展自主合理定价。 “我们支持创新…",
+   "title": "有毒的艾草“养生烟”后续：湖北襄阳涉案商家被罚，四川荣县相关部门称未查到相关证据",
+   "link": "https://m.thepaper.cn/newsDetail_forward_34815495",
+   "time": "Wed, 30 Dec 2026 09:51:50 GMT",
+   "source": "澎湃新闻",
+   "summary": "12月30日下午，四川省自贡市荣县烟草专卖局工作人员告诉澎湃新闻（www.thepaper.cn），自今年6月25日起，未发现当事人从事相关业务活动，也未发现“李时珍1518蕲艾香灸”产品实物。 稍早前，湖北省襄阳市樊城区宣传部相关负责人告诉记者，针对该区一电商销售“李时珍1518蕲艾香灸”产品情况，湖北省襄阳市樊城区…",
    "english": false
   },
   {
@@ -167,10 +103,128 @@
    "source": "WHO 新闻",
    "summary": "Nine CEPI-supported candidate vaccines are part of the COVAX initiative, with a further nine candidates under evaluation, and procurement conversations on-going…",
    "english": true
+  },
+  {
+   "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
+   "time": "Tue, 29 Dec 2026 03:21:17 GMT",
+   "source": "BBC Health",
+   "summary": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
+   "english": true
+  },
+  {
+   "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
+   "link": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
+   "time": "Mon, 28 Dec 2026 10:02:37 GMT",
+   "source": "BBC Health",
+   "summary": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
+   "english": true
+  },
+  {
+   "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+   "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+   "time": "Mon, 28 Dec 2026 09:09:15 GMT",
+   "source": "BBC Health",
+   "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+   "english": true
+  },
+  {
+   "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+   "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "time": "Sat, 26 Dec 2026 12:10:29 GMT",
+   "source": "BBC Health",
+   "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "english": true
+  },
+  {
+   "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
+   "time": "Fri, 25 Dec 2026 00:06:55 GMT",
+   "source": "BBC Health",
+   "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+   "english": true
+  },
+  {
+   "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+   "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+   "time": "Thu, 24 Dec 2026 22:28:24 GMT",
+   "source": "BBC Health",
+   "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+   "english": true
   }
  ],
  "progress": {
   "disease": [
+   {
+    "title": "山东大学，最新ACS Nano：脓毒症治疗新策略：仿生NETs“解耦”杀菌与炎症，小鼠生存率提至80%",
+    "link": "https://www.medsci.cn/article/show_article.do?id=c1449e299159",
+    "source": "梅斯医学",
+    "time": "2026-12-30",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "title": "从临床角度解读《2026年KDIGO急性肾损伤/急性肾脏病临床实践指南草案》的诊断管理",
+    "link": "https://www.medsci.cn/guideline/show_article.do?id=b63da1c005688235",
+    "source": "梅斯医学",
+    "time": "2026-12-30",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "title": "玫瑰痤疮局部治疗的研究进展",
+    "link": "https://www.medsci.cn/article/show_article.do?id=80949e2547e7",
+    "source": "梅斯医学",
+    "time": "2026-12-30",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "title": "哈尔滨工程大学‌，最新AM：铁电纳米剂，触发失巢凋亡增敏免疫治疗",
+    "link": "https://www.medsci.cn/article/show_article.do?id=f4679e29906b",
+    "source": "梅斯医学",
+    "time": "2026-12-30",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "title": "医学影像学检查结果互认图像质量控制与评价专家共识",
+    "link": "https://www.medsci.cn/guideline/show_article.do?id=a33201c005688326",
+    "source": "梅斯医学",
+    "time": "2026-12-30",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "title": "PNAS | 卢煜明院士团队揭示组织碎化治疗后cfDNA动态全景，解锁癌症液体活检新思路",
+    "link": "https://www.medsci.cn/article/show_article.do?id=c26c9e29896e",
+    "source": "梅斯医学",
+    "time": "2026-12-30",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-30"
+   },
+   {
+    "title": "《中国肝细胞癌合并门静脉癌栓诊疗指南（2026版）》要点解读",
+    "link": "https://www.medsci.cn/guideline/show_article.do?id=0d6361c0056881f7",
+    "source": "梅斯医学",
+    "time": "2026-12-30",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2026-12-30"
+   },
    {
     "title": "“肿瘤芯片”揭示两种罕见癌症血管生成机制差异",
     "link": "http://health.people.com.cn/n1/2026/1230/c14739-40860265.html",
@@ -202,26 +256,6 @@
     "firstSeen": "2026-12-30"
    },
    {
-    "title": "SEER 数据库揭示胸腺瘤患者远期风险：警惕继发肿瘤与感染死亡",
-    "link": "https://www.medsci.cn/article/show_article.do?id=6bea9e296800",
-    "source": "梅斯医学",
-    "time": "2026-12-30",
-    "summary": "",
-    "english": false,
-    "cat": "disease",
-    "firstSeen": "2026-12-30"
-   },
-   {
-    "title": "室性心律失常怎么选β受体阻滞剂？2026新共识下按场景分层，再逐品种核对说明书",
-    "link": "https://www.medsci.cn/article/show_article.do?id=e7909e2565e3",
-    "source": "梅斯医学",
-    "time": "2026-12-30",
-    "summary": "",
-    "english": false,
-    "cat": "disease",
-    "firstSeen": "2026-12-30"
-   },
-   {
     "title": "argenx公布empasiprubart治疗多灶性运动神经病的EMPASSION Ⅲ期研究积极顶线结果",
     "link": "https://news.yaozh.com/archive/49702.html",
     "source": "药智新闻",
@@ -230,56 +264,6 @@
     "english": false,
     "cat": "disease",
     "firstSeen": "2026-12-30"
-   },
-   {
-    "title": "2026 WGO实践指南：乙型肝炎的治疗和护理（更新版）",
-    "link": "https://www.medsci.cn/guideline/show_article.do?id=dd70c1c00568680f",
-    "source": "梅斯医学",
-    "time": "2026-12-29",
-    "summary": "",
-    "english": false,
-    "cat": "disease",
-    "firstSeen": "2026-12-29"
-   },
-   {
-    "title": "成人PICC拔管困难介入诊疗与护理中国专家共识",
-    "link": "https://www.medsci.cn/guideline/show_article.do?id=94f821c005686e48",
-    "source": "梅斯医学",
-    "time": "2026-12-29",
-    "summary": "",
-    "english": false,
-    "cat": "disease",
-    "firstSeen": "2026-12-29"
-   },
-   {
-    "title": "2026 SCAI专家共识：休克分类（更新版）",
-    "link": "https://www.medsci.cn/guideline/show_article.do?id=534dd1c00568e222",
-    "source": "梅斯医学",
-    "time": "2026-12-29",
-    "summary": "",
-    "english": false,
-    "cat": "disease",
-    "firstSeen": "2026-12-29"
-   },
-   {
-    "title": "老年ACS后他汀治疗：真实世界的处方落差与获益证据",
-    "link": "https://www.medsci.cn/article/show_article.do?id=b7919e253769",
-    "source": "梅斯医学",
-    "time": "2026-12-29",
-    "summary": "",
-    "english": false,
-    "cat": "disease",
-    "firstSeen": "2026-12-29"
-   },
-   {
-    "title": "临床专病数据库质量与适用性评估专家共识",
-    "link": "https://www.medsci.cn/guideline/show_article.do?id=1fd5c1c0056866a5",
-    "source": "梅斯医学",
-    "time": "2026-12-29",
-    "summary": "",
-    "english": false,
-    "cat": "disease",
-    "firstSeen": "2026-12-29"
    },
    {
     "title": "每分钟全球有4名女性确诊乳腺癌，这两项定期检查...",
@@ -312,9 +296,9 @@
     "firstSeen": "2026-12-29"
    },
    {
-    "title": "首部健康生活方式指南发布",
-    "link": "https://jiankang.cctv.com/2026/12/23/ARTImb71SZuj74XF0svSQUpR261223.shtml",
-    "source": "央视网健康",
+    "title": "肺结节切了，咳嗽却还在？中医专家发现“元凶”竟是每天吃的那颗药",
+    "link": "https://news.39.net/shx/261223/b2xrfdg.html",
+    "source": "39健康网",
     "time": "2026-12-23",
     "summary": "",
     "english": false,
@@ -475,5 +459,5 @@
    }
   ]
  },
- "lastUpdated": "2026-12-30T03:20:14.376403+00:00"
+ "lastUpdated": "2026-12-30T10:07:31.465265+00:00"
 }

@@ -1,69 +1,133 @@
 {
  "items": [
   {
-   "name": "爱的话语是想象界的话语",
-   "type": "书籍",
-   "rating": "8.7",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38674765/",
-   "source": "https://book.douban.com/subject/38674765/"
+   "name": "以他人之名",
+   "type": "电影",
+   "rating": "8.4",
+   "comment": "故事发生在一场将全国推入混乱与不安的全面大停电中，以此极限情境构建起一部扣人心弦的惊悚悬疑片。</p><p><img s…",
+   "doubanLink": "https://movie.douban.com/subject/37854570/",
+   "source": "https://movie.douban.com/subject/37854570/"
   },
   {
-   "name": "作家论",
+   "name": "罗摩衍那：传奇崛起",
+   "type": "电影",
+   "rating": "8.3",
+   "comment": "魔王罗波那作恶多端，欲用武力一统三界。毗湿奴神化身罗摩降临凡尘，担起守护众生的重任。</p><p><img src=\"h…",
+   "doubanLink": "https://movie.douban.com/subject/36899714/",
+   "source": "https://movie.douban.com/subject/36899714/"
+  },
+  {
+   "name": "峡湾",
+   "type": "电影",
+   "rating": "8.0",
+   "comment": "故事聚焦于格奥尔基一家，讲述这家人从罗马尼亚搬迁至挪威一座偏远小村庄后，本与邻居相处融洽，却意外陷入一桩令人不安的指控。…",
+   "doubanLink": "https://movie.douban.com/subject/37168181/",
+   "source": "https://movie.douban.com/subject/37168181/"
+  },
+  {
+   "name": "附带伤亡",
+   "type": "电影",
+   "rating": "8.4",
+   "comment": "影片通过内部人士的匿名证词，展示以军AI作战体系如何预先计算平民伤亡，并将生命视作可承受的“附带伤害”。杀戮被简化为屏幕…",
+   "doubanLink": "https://movie.douban.com/subject/38617828/",
+   "source": "https://movie.douban.com/subject/38617828/"
+  },
+  {
+   "name": "无处安放我的双眼",
+   "type": "电影",
+   "rating": "7.7",
+   "comment": "讲述了尚熙时隔10年重返济州岛探望母亲的故事，她在与哥哥重逢、结识继父及其女儿的同时，也在家庭关系与个人追求之间寻求平衡…",
+   "doubanLink": "https://movie.douban.com/subject/38208000/",
+   "source": "https://movie.douban.com/subject/38208000/"
+  },
+  {
+   "name": "我演洛奇",
+   "type": "电影",
+   "rating": "7.9",
+   "comment": "影片聚焦西尔维斯特·史泰龙和《洛奇》这部经典电影的制作过程，以至背后鲜为人知的传奇故事。</p><p><img src=…",
+   "doubanLink": "https://movie.douban.com/subject/36885904/",
+   "source": "https://movie.douban.com/subject/36885904/"
+  },
+  {
+   "name": "克里夫·布斯的惊险再冒险",
+   "type": "电影",
+   "rating": "7.9",
+   "comment": "影片聚焦布拉德·皮特饰演的特技演员克利夫·布斯，讲述他作为片场问题处理人在好莱坞斡旋的故事。</p><p><img sr…",
+   "doubanLink": "https://movie.douban.com/subject/37296243/",
+   "source": "https://movie.douban.com/subject/37296243/"
+  },
+  {
+   "name": "雷·古恩：黑暗星城",
+   "type": "电影",
+   "rating": "7.3",
+   "comment": "一个位于平行未来世界的巨型城市里，私家侦探雷蒙德·冈恩被卷入了一起涉及外星人、谋杀案以及一位名叫维纳斯·诺瓦的多媒体明星…",
+   "doubanLink": "https://movie.douban.com/subject/35807331/",
+   "source": "https://movie.douban.com/subject/35807331/"
+  },
+  {
+   "name": "故土",
    "type": "书籍",
    "rating": "",
    "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38936841/",
-   "source": "https://book.douban.com/subject/38936841/"
+   "doubanLink": "https://book.douban.com/subject/39016345/",
+   "source": "https://book.douban.com/subject/39016345/"
   },
   {
-   "name": "精神分析中的生与死",
+   "name": "严密监视的列车",
    "type": "书籍",
-   "rating": "8.9",
+   "rating": "8.4",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38608108/",
+   "source": "https://book.douban.com/subject/38608108/"
+  },
+  {
+   "name": "西方神秘学传统",
+   "type": "书籍",
+   "rating": "8.3",
    "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38923478/",
-   "source": "https://book.douban.com/subject/38923478/"
+   "doubanLink": "https://book.douban.com/subject/38535483/",
+   "source": "https://book.douban.com/subject/38535483/"
   },
   {
-   "name": "爱欲苦甜",
+   "name": "麻繁工作",
    "type": "书籍",
-   "rating": "",
+   "rating": "9.2",
    "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38175819/",
-   "source": "https://book.douban.com/subject/38175819/"
+   "doubanLink": "https://book.douban.com/subject/39031725/",
+   "source": "https://book.douban.com/subject/39031725/"
   },
   {
-   "name": "女佣失踪日记",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39007369/",
-   "source": "https://book.douban.com/subject/39007369/"
-  },
-  {
-   "name": "时辰书",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38935271/",
-   "source": "https://book.douban.com/subject/38935271/"
-  },
-  {
-   "name": "罗马帝国的灭亡与现代经济大分流",
+   "name": "假面人生",
    "type": "书籍",
    "rating": "",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38996990/",
-   "source": "https://book.douban.com/subject/38996990/"
+   "doubanLink": "https://book.douban.com/subject/39034632/",
+   "source": "https://book.douban.com/subject/39034632/"
   },
   {
-   "name": "她决定先爱自己",
+   "name": "理解社会学的基础与表现",
    "type": "书籍",
    "rating": "",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/39146528/",
-   "source": "https://book.douban.com/subject/39146528/"
+   "doubanLink": "https://book.douban.com/subject/39000958/",
+   "source": "https://book.douban.com/subject/39000958/"
+  },
+  {
+   "name": "伦敦的波希米亚",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38560454/",
+   "source": "https://book.douban.com/subject/38560454/"
+  },
+  {
+   "name": "观察者",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39164324/",
+   "source": "https://book.douban.com/subject/39164324/"
   }
  ],
- "lastUpdated": "2026-12-29T10:16:10.529702+00:00"
+ "lastUpdated": "2026-12-30T03:19:42.568145+00:00"
 }

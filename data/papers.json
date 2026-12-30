@@ -1,365 +1,383 @@
 {
  "items": [
   {
-   "pmid": "43250142",
-   "title": "Letter by Yang et al Regarding Article, \"Bradycardia in Athletes: Prevalence, Mechanisms, and Risks\".",
-   "abstract": "",
-   "journal": "Circulation",
-   "year": "2027",
-   "authors": [
-    "Ning Yang",
-    "Bo Dong",
-    "Qin Qin"
-   ],
-   "doi": "10.1161/CIRCULATIONAHA.126.080329",
-   "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250142/"
-  },
-  {
-   "pmid": "43250137",
-   "title": "Response by La Gerche et al to Letter Regarding Article, \"Bradycardia in Athletes: Prevalence, Mechanisms, and Risks\".",
-   "abstract": "",
-   "journal": "Circulation",
-   "year": "2027",
-   "authors": [
-    "Andr&#xe9; La Gerche",
-    "Paolo D'Ambrosio",
-    "Jarne De Paepe",
-    "Luke W Spencer",
-    "Diane Fatkin",
-    "Guido Claessen"
-   ],
-   "doi": "10.1161/CIRCULATIONAHA.126.081476",
-   "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250137/"
-  },
-  {
-   "pmid": "43250136",
-   "title": "VAD Wean: Trading Courage for Fear.",
-   "abstract": "",
-   "journal": "Circulation",
-   "year": "2027",
-   "authors": [
-    "Brian A Houston"
-   ],
-   "doi": "10.1161/CIRCULATIONAHA.126.083667",
-   "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250136/"
-  },
-  {
-   "pmid": "43250063",
-   "title": "Obesity and arterial hypertension among adults in urban Zambia and Zimbabwe.",
-   "abstract": "Arterial hypertension prevalence is rising, associated with the obesity epidemic. Few studies have evaluated this association in Southern Africa. We estimated arterial hypertension prevalence among adults in urban Zambia and Zimbabwe and its association with obesity (body mass index) or central obesity (waist circumference). We conducted a cross-sectional analysis at three primary care facilities. We defined hypertension as: (i). elevated blood pressure (BP) (&#x2265;140/90 mmHg) at enrolment and at follow-up (ii). elevated BP readings at enrolment and self-reported use of antihypertensive therapy at follow-up (iii). a self-reported current use of antihypertensive therapy at enrolment. Crude and age-standardised prevalence estimates were calculated. We used several logistic regression models to determine obesity's association with hypertension, adjusting for age, sex, HIV status, alcohol binge drinking, physical activity and smoking. Flexible logistic regression models assessed non-linear relationships. Of 1,100 participants consecutively enrolled and followed up between 08/07/2019 and 31/05/2025 in Zimbabwe and between 10/08/2020 and 30/04/2025 in Zambia, data for 956 (87%) were analysed (median follow-up time 12 months, interquartile range [IQR] 11-13). Of these, 444 (46%) were from Zambia and 475 (50%) were people living with HIV. Median age was 39 years (IQR 34-46). Hypertension prevalence was 25% (95% CI 22-28); age-standardised prevalence was 45% (95% CI 42-48). Compared with normal weight, BMI-based obesity (adjusted odds ratio (aOR) 4.2, 95% CI 2.6-6.7) independently predicted hypertension. Central obesity was also associated with hypertension (aOR 2.9, 95% CI 1.9-4.4) compared to normal waist circumference. Both obesity measures were non-linearly associated with hypertension. We report a high prevalence of arterial hypertension in urban Zambia and Zimbabwe, independent of sex and HIV status. General and central obesity were strongly associated with arterial hypertension.",
-   "journal": "PLOS global public health",
+   "pmid": "43253593",
+   "title": "AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis.",
+   "abstract": "Pulmonary hypertension (PH) requires invasive hemodynamic confirmation. Noninvasive imaging supports probability assessment; however, the comparative accuracy of conventional and AI approaches remains uncertain. Validation methods, thresholds, and patient selection differ. This review compares the sensitivity and specificity of conventional and AI-enhanced imaging for PH using a Bayesian network meta-analysis (NMA). PubMed, Embase, Web of Science Core Collection, and the Cochrane Library were searched from inception to September 12, 2026. Eligible studies included adults who underwent right heart catheterization (RHC) and provided extractable patient-based diagnostic data for at least two network nodes. Eight nodes covered conventional and AI-enhanced echocardiography, computed tomography (CT), including CT pulmonary angiography, and cardiovascular magnetic resonance (CMR), as well as AI-based chest x-ray (CXR) and multimodal fusion. A Bayesian NMA jointly estimated sensitivity and specificity, accounted for study effects, and derived diagnostic odds ratios (DORs) and rankings. Posterior prediction intervals were calculated. Sensitivity analyses examined study influence, validation methods, risk of bias, and assumed cross-test sampling dependence. PROBAST+AI (Prediction Model Risk of Bias Assessment Tool plus Artificial Intelligence) and GRADE (Grading of Recommendations Assessment, Development, and Evaluation) were used to assess study limitations and certainty in absolute accuracy. The PROSPERO protocol registration was CRD420261431299. One result per study node prioritized shared patient cohorts. Twenty-two studies contributed 46 diagnostic datasets, with 3171 participants across selected study cohorts. Of these datasets, 22 reported apparent performance, 18 reported internal validation, and 6 reported external validation. CMR-AI had the highest pooled sensitivity (0.92, 95% credible interval [CrI] 0.86-0.97; 3 studies; low certainty). CT-AI had the highest pooled specificity (0.85, 95% CrI 0.75-0.92), whereas multimodal fusion had the highest pooled DOR (28.88, 95% CrI 12.70-58.08). Compared with conventional CT, CT-AI had higher network sensitivity (difference 0.09; 95% CrI 0.02-0.15) and DOR (relative DOR 2.26; 95% CrI 1.22-4.24). These contrasts retained their direction across the tested dependence assumptions. The direct-only sensitivity difference was 0.05 (95% CrI -0.09 to 0.19). Prediction intervals were wide, ranging from 0.53 to 0.99 for CMR-AI sensitivity and from 0.15 to 1.00 for CT-AI specificity. Excluding high-risk studies gave conventional echocardiography the highest specificity. CXR-AI relied on a single study with 46 participants. Certainty in absolute sensitivity and specificity ranged from moderate to very low. Comparative effects and rankings were not graded. Sparse direct evidence and differences between study populations limited confidence in indirect comparisons. CT-AI had higher estimated sensitivity and DOR than conventional CT in this network, whereas CMR-AI had the highest pooled sensitivity. By comparing threshold-specific accuracy across 8 conventional and AI-based imaging nodes, this review extends earlier broad AI and area under the curve-based syntheses. Direct comparative evidence remained imprecise. Clinical implementation requires external validation and clinical impact assessment, and RHC remains the reference standard.",
+   "journal": "Journal of medical Internet research",
    "year": "2026",
    "authors": [
-    "Ardele M Ndanga",
-    "Belinda V Chihota",
-    "Tinei Shamu",
-    "Guy Muula",
-    "Wilson Marikopo",
-    "Carolyn Bolton-Moore",
-    "Samuel Bosomprah",
-    "Eliane Rohner",
-    "Emrush Rexhaj",
-    "Cleophas Chimbetete",
-    "Gilles Wandeler",
-    "for IeDEA Southern Africa"
+    "Yan Cao",
+    "Simei Hui",
+    "Lin Bai",
+    "Yao Huang",
+    "Yi Hong",
+    "Gaocheng Meng",
+    "Peng Chen",
+    "Duanzhen Zhang",
+    "Lili Wang"
    ],
-   "doi": "10.1371/journal.pgph.0007718",
+   "doi": "10.2196/109329",
    "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250063/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253593/"
   },
   {
-   "pmid": "43250048",
-   "title": "Leaders in cardiovascular research: Thomas F. L&#xfc;scher.",
-   "abstract": "",
-   "journal": "Cardiovascular research",
+   "pmid": "43253415",
+   "title": "Surgery-specific risk and outcomes in patients referred to general medicine perioperative services: a Victorian multicentre cross-sectional study.",
+   "abstract": "Our primary aim was to evaluate patient characteristics and surgery-specific risk profiles within general physician-led perioperative services in Victoria, Australia. Secondary aims were to examine risk distribution across perioperative models of care and whether high surgical risk independently influenced outcomes. Adult surgical referrals at 11 public hospitals were stratified into low-, intermediate- and high-risk categories per European Society of Cardiology guidelines. Perioperative models of care were classified as reactive, mixed and proactive. Univariable and multivariable analyses of patient- and system-level outcomes were conducted across surgical risk profiles. Overall, 697 (65.1%) patients underwent or awaited planned surgery (median age 73 (62-81) years, 43.3% female, median Charlson Comorbidity Index 4 (3-6), Clinical Frailty Scale 4 (3-5)). Surgical risk was low in 28.4%, intermediate in 61.8% and high in 9.8%. Major vascular surgery accounted for 54.4% of high-risk procedures. Of high-risk patients, 50.0% were managed reactively (P =&#x2009;0.085), and 70.6% were referred post-operatively (P =&#x2009;0.024). High surgical risk was significantly associated with ongoing perioperative input and prolonged median length of stay, but not mortality. After adjustment, high surgical risk remained associated with prolonged length of stay (P <&#x2009;0.0001) and lower odds of discharge to usual residence (P =&#x2009;0.02). One in 10 patients underwent high-risk surgery, and most were referred post-operatively. High-risk surgery was independently associated with prolonged length of stay and lower likelihood of discharge to usual residence. Surgery-specific risk may warrant inclusion alongside patient risk profiling to proactively identify high-risk perioperative patients.",
+   "journal": "Internal medicine journal",
    "year": "2026",
    "authors": [
-    "Thomas F L&#xfc;scher",
-    "Tomasz J Guzik"
+    "Chloe Carew",
+    "Graham Donen",
+    "Eldho Paul",
+    "Amy Osborne",
+    "Ar Kar Aung",
+    "Victorian General Medicine Perioperative Collaboration"
    ],
-   "doi": "10.1093/cvr/cvag269",
+   "doi": "10.1111/imj.70737",
    "field": "cardiology",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250048/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253415/"
   },
   {
-   "pmid": "43250237",
-   "title": "Subcutaneous Efgartigimod for IgG4 Anti-Neurofascin 155 Autoimmune Nodopathy: Clinical and Biomarker Outcomes.",
-   "abstract": "IgG4 anti-neurofascin 155 autoimmune nodopathy is a rare immune-mediated neuropathy that is often refractory to conventional immunotherapies. Because disease-associated IgG4 antibodies are central to the presumed disease mechanism, neonatal Fc receptor blockade represents a potential therapeutic strategy. We evaluated clinical, biomarker, electrophysiologic, and safety outcomes after subcutaneous efgartigimod. In this multicenter prospective observational cohort study, 13 consecutive patients initiated subcutaneous efgartigimod at 4 Japanese centers. All had anti-NF155 IgG with confirmed IgG4 subclass positivity or predominance. Clinical scales and serum biomarkers were assessed at baseline and approximately 1, 3, and 6 months; nerve conduction studies were compared between baseline and 6 months when paired data were available. The median age was 38 years (range, 17-68), and the median disease duration was 10 years (range, 1-22). Most patients had received multiple prior immunotherapies. Median serum IgG decreased from 929 mg/dL at baseline to 294 mg/dL at 1 month and 217 mg/dL at 6 months. Median anti-NF155 IgG optical density (OD) values decreased from 1.45 to 0.32 OD units, median anti-NF155 IgG4 subclass titers decreased from 65.1 to 27.5 U/mL, and median serum neurofilament light chain (sNfL) levels decreased from 12.6 to 8.0 pg/mL. Median total serum IgG4 decreased from 36.3 mg/dL at baseline to 20.1 mg/dL at 6 months. Clinical measures remained largely unchanged overall; the adjusted Inflammatory Neuropathy Cause and Treatment score improved by 1 point in 1 patient and did not worsen in any patient. No patient required rescue therapy or discontinued efgartigimod. Oral prednisolone was reduced in 4 of 10 patients receiving prednisolone at baseline. One herpes zoster episode and 1 episode of marked IgG reduction requiring dosing interval extension were observed. During 6 months of efgartigimod exposure, IgG-related biomarkers and sNfL levels decreased while clinical measures remained largely unchanged. Given the uncontrolled design and heterogeneous previous and concomitant immunotherapies, these findings are hypothesis generating and do not establish efficacy. This study provides Class IV evidence that in patients with anti-NF155 autoimmune nodopathy, once-weekly subcutaneous efgartigimod administration is safe and well tolerated at 6 months.",
-   "journal": "Neurology(R) neuroimmunology & neuroinflammation",
-   "year": "2027",
-   "authors": [
-    "Yuki Fukami",
-    "Hidenori Ogata",
-    "Motoi Kuwahara",
-    "Shumpei Matsumoto",
-    "Naoaki Takemura",
-    "Satoru Yagi",
-    "Keizo Yasui",
-    "Yoshitaka Nagai",
-    "Noriko Isobe",
-    "Masahisa Katsuno"
-   ],
-   "doi": "10.1212/NXI.0000000000200691",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250237/"
-  },
-  {
-   "pmid": "43250228",
-   "title": "Gradient-Recalled Echo vs Susceptibility-Weighted Imaging for Screening Patients for Anti-Amyloid-Beta Immunotherapy.",
-   "abstract": "Anti-amyloid-beta (Anti-A&#x3b2;) immunotherapies require screening of patients before and during treatment for cerebral microbleeds (CMBs) and superficial siderosis (SS) (comprising amyloid-related imaging abnormalities-hemorrhage subtype, ARIA-H). This study assessed the impact of using the susceptibility-weighted imaging (SWI) sequence rather than the conventional T2* gradient-recalled echo (GRE) sequence for determining anti-A&#x3b2; immunotherapy eligibility and potential ARIA-H classification. This retrospective single-center study included patients undergoing eligibility screening for anti-A&#x3b2; immunotherapy from May 2022 to July 2023 using a 3T PET/MRI scanner that included GRE and SWI sequences on which CMBs or SS were detected. CMBs and SS were evaluated by consensus between 2 neuroradiologists, which was considered the reference standard, and then in a blinded, independent fashion by 3 different neuroradiologists. Anti-A&#x3b2; immunotherapy eligibility and extrapolated ARIA-H classification based on GRE or SWI were compared using McNemar and Wilcoxon signed-rank tests. Several performance statistics were used to characterize different thresholds for CMBs on SWI corresponding to &#x2264;4 CMBs on GRE. Simple and weighted kappa characterized eligibility and ARIA-H classification agreement between the reference standard and readers. Bootstrap and effect modeling techniques were used to compare agreement and accuracy between GRE and SWI. Imaging studies from 75 patients (mean age 78 &#xb1; 8.18 years, 43 men) were reviewed. SWI excluded an additional 10.7% of patients with hemorrhage compared with GRE (40/75 [53.3%] vs 48/75 [64.0%] eligible, respectively; p = 0.006). The extrapolated results also suggest that ARIA-H categorization would be shifted toward higher severity with SWI (none/mild/moderate/severe: GRE 2.7%/72.0%/12.0%/13.3% vs SWI 0%/56.0%/24.0%/20.0%; p < 0.001), with a 73% relative increase in moderate or severe grades. The optimal cutoff for determining &#x2264;4 CMBs on GRE was considered to be &#x2264; 6 CMBs on SWI (93% sensitivity, 94% specificity, and 93% accuracy). Agreement for eligibility and ARIA-H classification ranged from substantial to almost perfect. No differences in inter-reader agreement or accuracy were present between GRE and SWI. SWI reduced patient eligibility for anti-A&#x3b2; immunotherapy and increased extrapolated ARIA-H grading severity compared with GRE; however, inter-reader agreement and accuracy were similar between the sequences.",
-   "journal": "Neurology. Clinical practice",
-   "year": "2027",
-   "authors": [
-    "James Ryan Loftus",
-    "Seon-Hi Shin",
-    "Gopi K Nayak",
-    "Kevin Hsu",
-    "Andrew C McClelland",
-    "Martin Sadowski",
-    "Thomas Wisniewski",
-    "Timothy M Shepherd"
-   ],
-   "doi": "10.1212/CPJ.0000000000200701",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250228/"
-  },
-  {
-   "pmid": "43250178",
-   "title": "Antibody maturation increases rigidity in protein-contacting regions and flexibility at glycan interfaces.",
-   "abstract": "Antibody design is a challenging task that could be improved by understanding the conformational changes accompanying affinity maturation. Antibody maturation is a critical immune system process by which antibodies gain mutations that improve affinity and specificity for antigen targets. However, how these mutations change antibody dynamics, specifically whether antigen-free antibodies become more rigid as they mature, remains a contested topic. Using adaptive sampling molecular dynamics and over 9.7 ms of Folding@home simulations of seven lineages, we find that affinity maturation selectively tunes the dynamics of antibody paratope regions depending on whether they contact protein residues or glycans. Consistent with other studies, we find that antigen-contacting regions almost universally become more rigid through maturation. However, glycan-contacting residues often become more flexible. This pattern holds regardless of whether one includes the constant region in the simulations, indicating that the computational cost of all-atom antibody MD simulations can be reduced by half without sacrificing the accuracy of the variable region's dynamics. The principles identified in this study have the potential to enable precise, dynamics-based engineering of high-affinity antibodies and to inform immunogen design against challenging, glycan-shielded viral targets such as HIV.",
-   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
-   "year": "2027",
-   "authors": [
-    "Shahlo O Solieva",
-    "Joyce Park",
-    "Justin J Miller",
-    "Austin Kriews",
-    "Amelia Escolano",
-    "Gregory R Bowman"
-   ],
-   "doi": "10.1073/pnas.2618824124",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250178/"
-  },
-  {
-   "pmid": "43250008",
-   "title": "Kafka, or the Trial of Clinical Judgement: The Paradox of Immunisation.",
-   "abstract": "Clinical decisions shape the evidence later available to evaluate the judgements on which they rest. In psychosocial rehabilitation, the team that holds a characterisation of a person's abilities also arranges, or does not arrange, the situations that could test it. This article examines how such characterisations can keep guiding decisions while the opportunities to revise them diminish. Conceptual analysis building on the judgement-action-outcome-feedback loop described by Einhorn and Hogarth, illustrated by a composite vignette concerning an application for independent housing. A narrative device borrowed from Kafka, in which effects precede their reasons, frames the analysis. The analysis suggests that a characterisation established under specific conditions can lose those conditions as it circulates between professionals. Judgement shapes its own feedback through production (decisions alter the abilities displayed), selection (decisions determine the opportunities for observation) and interpretation (judgement guides how observations are read). Feedback warrants maintaining or revising a judgement only to the extent that it could have revealed the errors at issue. We call immunisation the configuration in which a judgement continues to guide decisions with a scope or degree of confidence that the available tests do not warrant, while those decisions make informative tests less likely than clinical constraints, available resources and the person's preferences reasonably justify. Immunisation can arise without bias in individual reasoning. Clinical decisions can be made without becoming irrevisable when characterisations retain the conditions under which they were established and when decisions preserve opportunities to challenge them, including, when reassessment is deferred, by specifying what would reopen the question. We propose review questions and a case-note format, and outline a retrospective record study.",
-   "journal": "Journal of evaluation in clinical practice",
-   "year": "2027",
-   "authors": [
-    "Ilyass El Mahfoudi"
-   ],
-   "doi": "10.1111/jep.70842",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250008/"
-  },
-  {
-   "pmid": "43249971",
-   "title": "Next-generation therapies for tuberculosis: targeting mycobacterial survival and persistence.",
-   "abstract": "Despite major advances in tuberculosis (TB) treatment, achieving sterilizing cure remains challenging because Mycobacterium tuberculosis ( Mtb ) can survive antimicrobial exposure across diverse physiological states and heterogeneous tissue microenvironments. Metabolic adaptation, phenotypic drug tolerance, stress responses, intracellular survival, host-pathogen interactions, and spatial differences in drug exposure can collectively limit bacterial clearance and prolong treatment. These biological barriers also reveal vulnerabilities that could be exploited to improve therapeutic efficacy. Next-generation strategies increasingly aim to target the mechanisms that sustain Mtb survival and persistence rather than bacterial replication alone. Disrupting bacterial adaptation, interfering with mechanisms that support survival within the host, modulating detrimental host responses, and overcoming barriers at sites of persistence may complement direct antimycobacterial activity. However, mechanistic plausibility must be distinguished from therapeutic potential, particularly given bacterial plasticity, host and lesion heterogeneity, and the complexity of multidrug treatment. Integration of these approaches with existing and emerging antimycobacterial regimens may improve sterilizing activity, shorten treatment, and reduce relapse. Identifying therapeutically actionable bacterial, host, and lesion-specific vulnerabilities may ultimately enable more precise and effective TB treatment.",
-   "journal": "Frontiers in tuberculosis",
-   "year": "2026",
-   "authors": [
-    "Swati Jaiswal"
-   ],
-   "doi": "10.3389/ftubr.2026.1994858",
-   "field": "immunotherapy",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43249971/"
-  },
-  {
-   "pmid": "43250240",
-   "title": "World Gastroenterology Organisation Hepatitis B Practice Guidelines: Hepatitis B Treatment and Care Guidelines Update 2026: A Global Perspective: Erratum.",
-   "abstract": "",
-   "journal": "Journal of clinical gastroenterology",
-   "year": "2026",
-   "authors": [
-    "Alice U Lee",
-    "Martin Brand",
-    "Maria C Cabrera",
-    "Naranjargal Dashdorj",
-    "Mohamed El-Kassas",
-    "Saeed Hamid",
-    "Kathy Jackson",
-    "Joseph K Lim",
-    "C Wendy Spearman",
-    "Fu-Sheng Wang",
-    "Suna Yapali",
-    "Nancy Reau",
-    "Calvin Q Pan"
-   ],
-   "doi": "10.1097/MCG.0000000000002498",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250240/"
-  },
-  {
-   "pmid": "43250182",
-   "title": "Ribozymes as orthogonal tools for synthetic operon processing in plastids.",
-   "abstract": "Most chloroplast genes are organized in operons and transcribed as large polycistronic precursor transcripts. Transcript maturation involves a complex series of RNA processing events, including intercistronic cleavage into oligocistronic or monocistronic mRNAs that then undergo efficient translation. Multigene expression from synthetic operons represents one of the key advantages of chloroplast genome engineering for biotechnology and synthetic biology. However, our limited understanding of the rules that govern intercistronic processing currently hampers the rational design of synthetic operons for efficient expression from transgenic chloroplast genomes. Here we show that the use of intergenic spacer sequences from endogenous chloroplast operons can impair plant growth, likely due to depletion of transcript specific RNA-binding proteins. To develop a general solution to this problem, we have explored ribozymes as RNA-only and transcript-intrinsic processing signals for synthetic polycistronic operon transcripts. We show that self-cleaving ribozymes act as completely orthogonal RNA processing elements that convert polycistronic precursor transcripts into monocistronic units at unparalleled efficiency. When using the best-performing ribozyme, the hepatitis delta virus ribozyme (HDVRz), to express a reporter protein from the downstream cistron, protein accumulation from the processed mRNA reached levels that surpassed even those achieved by expression from a monocistronic cassette. Our work provides an improved framework for the design and construction of complex synthetic operons for metabolic pathway engineering and synthetic biology applications in chloroplasts.",
-   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
-   "year": "2027",
-   "authors": [
-    "Zachary Taylor",
-    "Xenia Kroop",
-    "Daniel Karcher",
-    "Stephanie Ruf",
-    "Ralph Bock"
-   ],
-   "doi": "10.1073/pnas.2627047123",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250182/"
-  },
-  {
-   "pmid": "43250041",
-   "title": "Hepatitis B Vaccine Coverage and Seroprotective Levels in Family Members of Index Cases, Rural Puducherry, India.",
-   "abstract": "Hepatitis B virus (HBV) continues to contribute to chronic liver disease in India, with intrafamilial transmission remaining a key concern. This study evaluated hepatitis B vaccination status, seroprotective antibody levels, vaccine initiation and completion, and factors associated with unwillingness to receive vaccination among household contacts of HBV-positive individuals in rural Puducherry, India. Our study reports the household-contact follow-up component of a larger community-based analytical study conducted in four rural villages of Puducherry. Household contacts of the hepatitis B surface antigen (HBsAg)-positive individuals were assessed for vaccination status from April 2023 to March 2024. Using a structured questionnaire, data were collected on sociodemographic, clinical, and behavioral characteristics. Serological screening assessed HBsAg and anti-HBs titers. Vaccination status and anti-HBs titers were assessed, eligible contacts were offered hepatitis B vaccination, and vaccine initiation and three-dose completion were assessed after 6 months. Factors associated with unwillingness to receive vaccination were analyzed using multivariable log-binomial regression and reported as adjusted prevalence ratios (aPRs) with 95% confidence intervals (CIs). Among 338 household contacts assessed, 10 of 244 adults (4.1%) had previously received hepatitis B vaccination, whereas all 94 children had been vaccinated. Protective anti-HBs titers were detected in 76 of 104 previously vaccinated individuals (73.1%). Of 262 contacts eligible for vaccination, 157 (59.9%; 95% CI: 53.7-65.9) initiated vaccination by receiving at least one dose. In multivariable analysis, no formal education (aPR: 3.1; 95% CI: 1.6-6.1), middle-school education (aPR: 2.5; 95% CI: 1.3-4.8), secondary-school education (aPR: 1.7; 95% CI: 1.0-2.9), and tobacco use (aPR: 1.6; 95% CI: 1.1-2.3) were associated with greater unwillingness to receive hepatitis B vaccination. Among those unwilling, 86.7% reported no specific reason. Hepatitis B vaccination among adult household contacts was low at baseline. Among family members of HBV patients, two-fifths refused to take HBV vaccine and of three-fifths who received the first dose, the majority of them completed three doses. Older age, lower education, being married, and tobacco use were associated with unwillingness to receive hepatitis B vaccine. R&#xe9;sum&#xe9; Introduction: Le virus de l&#x2019;h&#xe9;patite B (VHB) continue de contribuer aux maladies chroniques du foie en Inde, et la transmission intrafamiliale demeure une pr&#xe9;occupation majeure. Cette &#xe9;tude a &#xe9;valu&#xe9; le statut vaccinal contre l&#x2019;h&#xe9;patite B, les taux d&#x2019;anticorps s&#xe9;roprotecteurs, l&#x2019;initiation et l&#x2019;ach&#xe8;vement de la vaccination, ainsi que les facteurs associ&#xe9;s au refus de la vaccination chez les contacts familiaux de personnes positives au VHB dans la r&#xe9;gion rurale de Puducherry, en Inde. M&#xe9;thodes: Notre &#xe9;tude rapporte la composante de suivi des contacts familiaux d&#x2019;une &#xe9;tude analytique communautaire plus vaste men&#xe9;e dans quatre villages ruraux de Puducherry. Les contacts familiaux des personnes positives &#xe0; l&#x2019;antig&#xe8;ne de surface de l&#x2019;h&#xe9;patite B (AgHBs) ont &#xe9;t&#xe9; &#xe9;valu&#xe9;s quant &#xe0; leur statut vaccinal d&#x2019;avril 2023 &#xe0; mars 2024. &#xc0; l&#x2019;aide d&#x2019;un questionnaire structur&#xe9;, des donn&#xe9;es sociod&#xe9;mographiques, cliniques et comportementales ont &#xe9;t&#xe9; recueillies. Le d&#xe9;pistage s&#xe9;rologique a &#xe9;valu&#xe9; l&#x2019;AgHBs et les titres d&#x2019;anti-HBs. Le statut vaccinal et les titres d&#x2019;anti-HBs ont &#xe9;t&#xe9; &#xe9;valu&#xe9;s; les contacts &#xe9;ligibles se sont vu proposer la vaccination contre l&#x2019;h&#xe9;patite B, et l&#x2019;initiation de la vaccination ainsi que l&#x2019;ach&#xe8;vement du sch&#xe9;ma &#xe0; trois doses ont &#xe9;t&#xe9; &#xe9;valu&#xe9;s apr&#xe8;s 6 mois. Les facteurs associ&#xe9;s au refus de la vaccination ont &#xe9;t&#xe9; analys&#xe9;s par r&#xe9;gression log-binomiale multivariable et rapport&#xe9;s sous forme de rapports de pr&#xe9;valence ajust&#xe9;s (RPa) avec intervalles de confiance (IC) &#xe0; 95%. R&#xe9;sultats: Parmi 338 contacts familiaux &#xe9;valu&#xe9;s, 10 des 244 adultes (4.1%) avaient d&#xe9;j&#xe0; re&#xe7;u une vaccination contre l&#x2019;h&#xe9;patite B, tandis que les 94 enfants avaient tous &#xe9;t&#xe9; vaccin&#xe9;s. Des titres protecteurs d&#x2019;anti-HBs ont &#xe9;t&#xe9; d&#xe9;tect&#xe9;s chez 76 des 104 personnes pr&#xe9;c&#xe9;demment vaccin&#xe9;es (73.1%). Parmi 262 contacts &#xe9;ligibles &#xe0; la vaccination, 157 (59.9%; IC &#xe0; 95% : 53.7-65.9) ont initi&#xe9; la vaccination en recevant au moins une dose. Dans l&#x2019;analyse multivariable, l&#x2019;absence d&#x2019;instruction formelle (RPa : 3.1; IC &#xe0; 95% : 1.6 6.1), le niveau coll&#xe8;ge (RPa : 2.5; IC &#xe0; 95% : 1.3-4.8), le niveau secondaire (RPa : 1.7; IC &#xe0; 95% : 1.0-2.9) et l&#x2019;usage du tabac (RPa : 1.6; IC &#xe0; 95% : 1.1-2.3) &#xe9;taient associ&#xe9;s &#xe0; une plus grande r&#xe9;ticence &#xe0; recevoir la vaccination contre l&#x2019;h&#xe9;patite B. Parmi les personnes r&#xe9;ticentes, 86.7% n&#x2019;ont rapport&#xe9; aucune raison sp&#xe9;cifique. Conclusion: La vaccination contre l&#x2019;h&#xe9;patite B chez les contacts familiaux adultes &#xe9;tait faible au d&#xe9;part. Parmi les membres de la famille de patients atteints du VHB, deux cinqui&#xe8;mes ont refus&#xe9; la vaccination contre le VHB et, parmi les trois cinqui&#xe8;mes ayant re&#xe7;u la premi&#xe8;re dose, la majorit&#xe9; a compl&#xe9;t&#xe9; les trois doses. Un &#xe2;ge plus avanc&#xe9;, un niveau d&#x2019;&#xe9;ducation plus faible, le fait d&#x2019;&#xea;tre mari&#xe9; et l&#x2019;usage du tabac &#xe9;taient associ&#xe9;s &#xe0; la r&#xe9;ticence &#xe0; recevoir le vaccin contre l&#x2019;h&#xe9;patite B.",
-   "journal": "Annals of African medicine",
-   "year": "2026",
-   "authors": [
-    "Adhisakthi Rajalatchumi",
-    "Sadhana Subramanian",
-    "Rahul Dhodapkar",
-    "Sitanshu Sekhar Kar",
-    "Ruben Raj",
-    "Pazhanivel Mohan",
-    "Palanivel Chinnakali"
-   ],
-   "doi": "10.4103/aam.aam_921_26",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250041/"
-  },
-  {
-   "pmid": "43250032",
-   "title": "Combination of Fuzheng Huayu Recipe and entecavir alleviates CCl4-induced liver fibrosis in HBV-transgenic mice: Potential involvement of the CX3CL1/CX3CR1 axis and macrophage polarization.",
-   "abstract": "Liver fibrosis, driven by chronic hepatitis B virus (HBV) infection, is a pivotal stage leading to cirrhosis and hepatocellular carcinoma; however, no specific drugs target it. Combined Fuzheng Huayu Recipe (FZHY) and entecavir (ETV) shows clinical efficacy in treating HBV-related fibrosis, but the underlying mechanisms remain unclear, potentially involving bone marrow-derived restorative macrophages (BMDRMs). We retrospectively analyzed 42 liver biopsies from HBV-fibrosis patients treated with ETV alone or ETV+FZHY. Parallel experiments were conducted using CCl4-induced HBV-Tg, wild-type, and CX3CR1-/- mice. Macrophage subsets were characterized by multiplex fluorescence immunohistochemistry, flow cytometry, and immunofluorescence. Liver pathology was assessed by hematoxylin and eosin, Sirius red and immunohistochemical staining. Inflammatory and fibrotic mediators were quantified using ELISA and western blotting, respectively. In vitro, bone marrow-derived macrophages (BMDMs) were cultured to test FZHY's effects on macrophage polarization and hepatic stellate cell (HSC) activation. Clinically, ETV+FZHY combination therapy increased the proportion of CD14-CD16+ BMDRMs compared with ETV alone. In CCl4-induced HBV-Tg mice, ETV+FZHY reduced Ly6ChighCCR2+ pro-inflammatory BMDMs (BMDIMs) and elevated Ly6ClowCX3CR1+ BMDRMs. In wild-type mice, FZHY monotherapy significantly attenuated CCl4-induced liver injury, inflammation, collagen deposition, and &#x3b1;-SMA expression; importantly, these antifibrotic effects were abrogated in CX3CR1-/- mice despite FZHY upregulating hepatic CX3CL1 expression in both strains. In vitro, FZHY promoted the polarization of Ly6ChighCCR2+ BMDIMs to Ly6ClowCX3CR1+ BMDRMs and inhibited HSC activation. Our study elucidated that the combination of FZHY and ETV alleviates CCl4-induced liver fibrosis in HBV-Tg mice, a process potentially involving CX3CL1 upregulation to recruit CX3CR1+ BMDRMs and promote a pro-inflammatory-to-restorative macrophage phenotypic switch. These findings provide valuable insights into the potential mechanisms supporting the clinical efficacy of this integrated TCM-antiviral regimen and highlight the CX3CL1/CX3CR1 axis as a promising therapeutic target for anti-fibrotic interventions.",
+   "pmid": "43253405",
+   "title": "Comparison of machine learning models for predicting aortic stenosis progression using large-scale echocardiographic data.",
+   "abstract": "Aortic stenosis (AS) is a progressive valvular disease with variable rates of deterioration. Current follow-up strategies rely on population natural history averages and often fail to capture individual risk. Machine learning (ML) models may enhance prediction by identifying complex echocardiographic patterns associated with AS progression. We conducted a retrospective cohort study including 21,810 echocardiographic examinations from 11,378 patients with mild, mild-to-moderate, or moderate AS. Echocardiographic and demographic features were extracted, and seven ML models - logistic regression, CatBoost, LightGBM, XGBoost, random forest, support vector machine, and k-nearest neighbors, were trained to predict progression to severe AS within five years. Data were split at the patient level into development and held-out test sets, with inverse probability of censoring weighting used to account for incomplete follow-up. Performance was assessed using ROC-AUC, PR-AUC, calibration, and sensitivity analyses. In the held-out test set, ROC-AUC ranged from 0.850 to 0.880 and PR-AUC from 0.766 to 0.819. XGBoost had the highest numerical ROC-AUC (0.880), while LightGBM had the highest PR-AUC (0.819); differences among CatBoost, LightGBM, and XGBoost were not statistically significant. All multivariable models significantly outperformed reference models based on baseline AS severity. Calibration was similar across models, and results were robust across sensitivity analyses. Multiple ML approaches achieved good discrimination for predicting AS progression using routinely collected echocardiographic and demographic data. Gradient boosting models showed the highest numerical performance, although no single implementation was clearly superior. These findings support further evaluation of ML-based risk stratification for individualized AS surveillance.",
    "journal": "PloS one",
    "year": "2026",
    "authors": [
-    "Lu Xing",
-    "Rui Zeng",
-    "Hongliang Liu",
-    "Tingting Zhu",
-    "YiXiao Bin",
-    "Xudong Hu",
-    "Chenghai Liu"
+    "Edward Itelman",
+    "Yuval Altman",
+    "Bar Yacobi",
+    "Yaron Shapira",
+    "Alon Shechter",
+    "Mordehay Vaturi",
+    "Shmuel Schwartzenberg",
+    "Yeela Talmor-Barkan",
+    "Pablo Codner",
+    "Ran Kornowski",
+    "Leor Perl"
    ],
-   "doi": "10.1371/journal.pone.0364322",
-   "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250032/"
+   "doi": "10.1371/journal.pone.0364647",
+   "field": "cardiology",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253405/"
   },
   {
-   "pmid": "43250017",
-   "title": "Hepatitis E virus and Guillain-Barr&#xe9; syndrome: A systematic review.",
-   "abstract": "Hepatitis E virus (HEV) infection is increasingly recognized to cause extrahepatic complications, particularly neurological disorders. Guillain-Barr&#xe9; syndrome (GBS) has been repeatedly reported in association with acute HEV infection, but published evidence remains limited to case reports and small series with heterogeneous clinical details. We conducted a systematic review to consolidate available evidence and better define the clinical profile, severity patterns, and prognostic indicators of HEV-associated GBS. We performed a PRISMA-compliant systematic review across four databases from their inception through August 1, 2026. Eligible reports included patients with confirmed acute HEV infection and clinically and neurophysiologically supported GBS with a clear temporal association. Cases with alternative established GBS triggers or insufficient diagnostic data were excluded. Data on demographics, hepatic and neurologic features, electrophysiology, laboratory findings, treatment, and outcomes were extracted and synthesized. Twenty-six studies comprising 42 patients met the inclusion criteria. Mean age clustered in the sixth decade, with male predominance. 28% of patients lacked preceding hepatic or systemic symptoms. Sensory deficits (69%) and cranial nerve involvement (&#x2248;50%) were common. Almost half reached a Guillain-Barr&#xe9; disability score &#x2265;4 at nadir. Acute inflammatory demyelinating polyneuropathy was the predominant electrophysiological subtype, although axonal variants were observed and were more frequently associated with marked hepatic involvement and detectable HEV RNA. Mechanical ventilation was required in 19% of cases. Cranial nerve involvement andsevere disability at nadir were significantly associated with ventilatory support necessity. Geographic differences were observed, with European cases tending to be older and more often asymptomatic hepatically, while Asian/African cases showed more overt hepatic dysfunction. Among cases with available follow-up, nearly two-thirds achieved full recovery within six months. HEV-associated GBS demonstrates a heterogeneous but recognizable clinical pattern, frequently with sensory and cranial nerve involvement and a substantial risk of severe disability and respiratory failure. A notable proportion of patients lack overt hepatic symptoms. Certain clinical and hepatic features may help identify higher-risk cases. Larger prospective studies are needed to clarify mechanisms, validate prognostic markers, and guide management strategies.",
+   "pmid": "43253403",
+   "title": "Sensitivity and independent replication of adipose and skeletal muscle regulatory colocalization signals for heart failure.",
+   "abstract": "Regulatory associations derived from expression quantitative trait locus and heart failure summary statistics can depend on colocalization assumptions and outcome datasets. We assessed 51 gene-tissue pairs from 28 literature-informed heart failure or cardiomyopathy genes with detectable cis-expression quantitative trait loci in GTEx V10 visceral adipose tissue, subcutaneous adipose tissue, or skeletal muscle and no detectable left-ventricular entry. We performed single-signal colocalization with European HERMES heart failure statistics, varied the shared-variant prior, conducted secondary multi-signal analysis, applied summary-data-based Mendelian randomization with the heterogeneity in dependent instruments test, and evaluated the seven prioritized pairs in FinnGen release 10. Seven HERMES pairs involving PSRC1, MIA3, POM121C, and HSPB7 had posterior probability for a shared causal variant of at least 0.75 under the primary model. Only PSRC1 in skeletal muscle remained above this threshold when the shared-variant prior was reduced to 10^-6. In the secondary multi-signal analysis only PSRC1 in skeletal muscle exceeded the 0.75 threshold (maximum PP.H4&#x2009;=&#x2009;0.980); HSPB7 in skeletal muscle reached 0.739, and colocalization was not computable for either MIA3 pair because no heart-failure credible set was identified. None of the seven pairs met the 0.75 threshold in FinnGen; posterior probabilities ranged from 0.013 to 0.138. A secondary re-analysis reproduced the previously reported association between genetically predicted visceral adiposity and heart failure, but it did not identify a molecular mediator. The initial HERMES signals therefore remain assumption-sensitive hypotheses rather than independently replicated regulatory mechanisms. Differences in phenotype definition, regional association strength, and locus architecture mean that the FinnGen results should be interpreted as lack of support under the specified analysis, not proof that shared variants are absent.",
    "journal": "PloS one",
    "year": "2026",
    "authors": [
-    "Moneeb Al-Taj",
-    "Mohammad J Alhwari",
-    "Mohammad Abu Suilik",
-    "Tariq Ma'ali",
-    "Ibrahim Al-Sawalha",
-    "Ahmed Abdellateef Hassan Bakry",
-    "Husam Abu Dawood",
-    "Hashem Abu Serhan"
+    "Yuan Liu",
+    "Yaobin Yue",
+    "Ying Yang",
+    "Zhenhua Cao",
+    "Yibin Zhang",
+    "Bingqiang Li",
+    "Ling Zhang",
+    "Hong Zhang",
+    "Gao Lu"
    ],
-   "doi": "10.1371/journal.pone.0364423",
+   "doi": "10.1371/journal.pone.0359494",
+   "field": "cardiology",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253403/"
+  },
+  {
+   "pmid": "43253222",
+   "title": "Reductions in Health Care Carbon Footprint Linked to Virtual Cardiovascular Care: A Real-World Longitudinal Study.",
+   "abstract": "Patient transportation to outpatient visits constitutes a potentially modifiable fraction of the health care carbon footprint. The expansion of virtual care during the COVID-19 pandemic allowed us to estimate the effect of telemedicine on patient travel and related emissions. The objective of our research was to estimate the reduction in carbon emissions associated with virtual outpatient cardiology consultations by calculating avoided patient travel distances and their related greenhouse gas emissions. We conducted a longitudinal observational study at a tertiary cardiovascular center, including all outpatient consultations between January 1, 2019, and December 31, 2023. Comparative analyses focused on three predefined periods: (1) prepandemic (2019), (2) intrapandemic (2021), and (3) postpandemic (2023). Geospatial analysis of residential addresses was performed using the OpenStreetMap API. Avoided round-trip distance for virtual visits was estimated using straight-line geographic coordinates, and carbon emissions were calculated using a standardized factor of 0.252 kg CO 2 /km. A total of 669,354 consultations were identified, of which 80,137 (12.0%) were virtual. In the three-period cohort ( n = 408,733), telemedicine adoption increased from 1.1% in 2019 to 24.2% in 2021, followed by a decline to 2.5% in 2023 ( p 2 reductions of 141,722 kg, 645,370 kg, and 89,732 kg. Overall, telemedicine was associated with an aggregate reduction of 876,824 kg of CO 2 , representing 10.4% of the total potential travel-related emissions. Virtual cardiology care significantly reduced patient travel burden and associated carbon emissions. These findings support the use of telemedicine as part of routine cardiovascular care when clinically appropriate, particularly for patients who would otherwise travel longer distances.",
+   "journal": "Telemedicine journal and e-health : the official journal of the American Telemedicine Association",
+   "year": "2026",
+   "authors": [
+    "Lucas Leonardo Suarez",
+    "Mariano N Benzadon",
+    "Lucrecia M Burgos"
+   ],
+   "doi": "10.1177/15305627261519544",
+   "field": "cardiology",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253222/"
+  },
+  {
+   "pmid": "43253523",
+   "title": "Correction to \"Genetically Engineered Hematopoietic Stem Cells Deliver TGF-&#x3b2; Inhibitor to Enhance Bone Metastases Immunotherapy\".",
+   "abstract": "",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": "2026",
+   "authors": [],
+   "doi": "10.1002/advs.79260",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253523/"
+  },
+  {
+   "pmid": "43253498",
+   "title": "CD276-Targeted CAR-M Therapy Remodels Tumor Immunity and Potentiates Antigen-Matched Vaccination.",
+   "abstract": "Solid tumors often evade immunotherapy due to an immunosuppressive tumor microenvironment (TME) characterized by dysfunctional myeloid cells and insufficient cytotoxic T cell responses. Strategies capable of reprogramming tumor-associated myeloid cells while promoting adaptive antitumor immunity remain limited. Here, CD276-targeted chimeric antigen receptor macrophages (CAR-M) were engineered using an adenoviral platform to remodel tumor immunity and enhance therapeutic vaccination. CAR-M displayed an M1-like phenotype with enhanced phagocytosis, tumor cell killing, and antigen presentation capacity. In multiple tumor models, CAR-M therapy significantly suppressed tumor growth, reduced metastasis, and prolonged survival. Mechanistically, CAR-M reprogrammed the tumor myeloid niche, promoted dendritic cell activation, increased effector T cell infiltration, and reduced immunosuppressive populations. CAR-M also enhanced tumor antigen presentation and drove CD8 + T cell activation and effector differentiation, while CD8 + T cell depletion largely abrogated therapeutic efficacy. Notably, combining CAR-M therapy with antigen-matched cancer vaccination further enhanced CD8 + T cell responses and improved antitumor efficacy. The therapeutic potential of this combination strategy were further validated in humanized mouse models. Collectively, our findings identify CAR-M as immune orchestrators that bridge innate and adaptive immunity and highlight a promising combinatorial strategy to overcome immune resistance in solid tumors.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": "2026",
+   "authors": [
+    "Fei Zhu",
+    "Wenjing Tang",
+    "Nan Sun",
+    "Bowen Lu",
+    "Guijuan Ji",
+    "Yanyan Zheng",
+    "Zijin Wan",
+    "Shanshan Liu",
+    "Meng Wang",
+    "Lin Fang",
+    "Huizhong Li",
+    "Lijun Mao",
+    "Gang Wang",
+    "Dafei Chai"
+   ],
+   "doi": "10.1002/advs.79539",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253498/"
+  },
+  {
+   "pmid": "43253496",
+   "title": "Computational design and in vitro validation of high-affinity anti-PD-L1 DNA aptamers, Apta63, enhancing T cell-mediated cytotoxicity in NSCLC.",
+   "abstract": "Despite clinical advances with immune checkpoint inhibitors targeting the PD-1/PD-L1 axis, therapeutic response remains limited, as nearly 60% of PD-L1-positive patients fail to benefit from anti-PD-L1 monoclonal antibody therapy due to immune-related adverse effects. Aptamers are short, single-stranded DNA or RNA oligonucleotides that selectively bind to target molecules with high affinity and specificity. Compared to monoclonal antibodies, aptamers offer several advantages, including lower production cost, faster synthesis, improved thermal stability, longer shelf life, and minimal immunogenicity, making them attractive candidates for targeted cancer therapy. In this study, we designed DNA aptamers specific to the immune checkpoint receptor PD-L1, which is overexpressed on non-small cell lung cancer (NSCLC) cells and serves as a key regulator of tumour-induced immune suppression. Using comprehensive in silico screening, structural modelling, and interaction analysis, aptamer63 (Apta63) was identified as the strongest PD-L1 binder based on predicted thermodynamic stability and molecular interaction energy profiles. To experimentally validate its functional potential, Apta63 was fluorescently labelled with TAMRA and visualised under a fluorescence microscope, confirming its binding to the cell surface of PD-L1-expressing NCI-H460 NSCLC cells. Subsequent in vitro assays assessed the immunomodulatory effect of Apta63 in the presence of activated T lymphocytes. Cytotoxicity and dye exclusion assays demonstrated a dose-dependent reduction in tumour cell viability, with significant inhibition observed at 100&#x2009;nM. Hoechst 33342/propidium iodide (PI) dual staining revealed dose-dependent nuclear condensation (Hoechst) and membrane compromise (PI), most prominent at 100&#x2009;nM. Flow cytometry further revealed a marked decrease in viable cell count across all tested concentrations, with the greatest reduction again observed at 100&#x2009;nM.",
+   "journal": "Nucleosides, nucleotides & nucleic acids",
+   "year": "2026",
+   "authors": [
+    "Priyatharcini Kejamurthy",
+    "Yash Sansare",
+    "K T Ramya Devi"
+   ],
+   "doi": "10.1080/15257770.2026.2783298",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253496/"
+  },
+  {
+   "pmid": "43253484",
+   "title": "Correction to \"Advanced Biomaterials for Cell-Specific Modulation and Restore of Cancer Immunotherapy\".",
+   "abstract": "",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": "2026",
+   "authors": [],
+   "doi": "10.1002/advs.78194",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253484/"
+  },
+  {
+   "pmid": "43253414",
+   "title": "Electronic school immunization consent forms: A scoping review protocol.",
+   "abstract": "School-based immunization programs are among the most effective interventions for achieving equitable vaccination coverage among school-aged population. Despite their success, coverage rates in school-aged children have declined. Evidence suggests that administrative processes such as paper-based consent forms create immunization barriers. In response to this challenge, interest in electronic consent has grown. Research on digital health interventions supports their effectiveness in improving vaccination uptake, but evidence on the implementation and impact of e-consent in school-based immunization programs remains limited. This scoping review aims to map the existing literature on the usage of electronic consent forms in school-based immunization programs examining any benefits, challenges, recommendations, cost factors, and impacts. Following JBI Evidence Synthesis Methodology - Scoping Review framework and PRISMA-ScR reporting standards, the search was conducted across the following data bases: MEDLINE (Ovid), Web of Science (Clarivate), CINAHL (EBSCO), EconLit (ProQuest), the education database (EBSCO), EMBASE, SCOPUS (Elsevier), and EBSCO (eBook Collection (EBSCOhost);Academic Search Complete;Alternative Press Inc; and gray literature sites: ProQuest Dissertations and Theses (Clarivate), Policy Commons, Canada Commons, Health Systems Evidence, and Data Station Life Science. Inclusion criteria were any peer-reviewed studies or gray literature that included school-age children, electronic immunization consent forms, and school-based immunization programs. The search is limited to studies published in English and Spanish with no restrictions on date of publication or geographic location. Screening was conducted by two independent reviewers for title and abstract and then full text review. A data extraction form was created and will be conducted by two independent reviewers. Data will be thematically analyzed using NVIVO 14. Our scoping review will provide foundational knowledge to advance the evidence base of electronic school immunization consent forms, help to inform the usage of these consent forms, and support the development of a program evaluation of electronic school immunization consent form usage in Canada.",
+   "journal": "PloS one",
+   "year": "2026",
+   "authors": [
+    "Charlene Thompson",
+    "Kofi Junior Effah-Frimpong",
+    "Alejandra Fonseca-Cuevas"
+   ],
+   "doi": "10.1371/journal.pone.0364134",
+   "field": "immunotherapy",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253414/"
+  },
+  {
+   "pmid": "43253478",
+   "title": "Bioorthogonal Fluorogenic Recording of Cell-Cell Contacts Through Covalent Interfacial Locking.",
+   "abstract": "Transient cell-cell contacts are readily disrupted during sample processing, limiting recovery of stable, well-defined cell-pair populations for downstream analysis. In the current study, we introduce Click chemistry Ligated Interaction Profiling (CLIP), a non-genetic strategy that records membrane-apposed contacts through fluorogenic activation and covalent interfacial ligation. CLIP functionalizes cell surfaces with complementary lipid-anchored tetrazine-BODIPY (TzBDP) and bicyclo[6.1.0]non-4-yne (BCN) probes. When apposed membranes bring the probes together, their inverse electron-demand Diels-Alder reaction generates fluorescence and improves retention of associated cell pairs during processing. In an antigen-dependent dendritic cell-T cell model, CLIP preferentially enriched cognate cell-pair events and enhanced post-sort retention of fluorescence-defined contact-associated populations, identifying 0.5&#xa0;h as an operational capture window with limited bulk transcriptomic divergence between fluorescence-defined groups. In ex vivo primary murine splenocyte co-cultures, CLIP resolved heterogeneous cell-pair populations at high dimensionality, with fluorogenic intensity serving as a relative axis for stratifying cell-pair classes. In ex vivo splenocytes from a concanavalin A-induced acute hepatitis model, this stratification revealed inflammation-associated B-CD4 + T and B-B cell-pair patterns that were less evident in aggregate analyses. CLIP therefore provides a bioorthogonal chemical framework for stabilizing, enriching, and molecularly profiling transient cell-cell contact records in complex ex vivo systems.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": "2026",
+   "authors": [
+    "Di Ma",
+    "Lijun Deng",
+    "Rui Liu",
+    "Rongjin Fan",
+    "Haiying Ran",
+    "Hanwen Rao",
+    "Wenxuan Cao",
+    "Shengli Niu",
+    "Rong Zeng",
+    "Qin Ouyang",
+    "Ying Wan"
+   ],
+   "doi": "10.1002/advs.79504",
    "field": "Hepatitis",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250017/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253478/"
   },
   {
-   "pmid": "43250116",
-   "title": "Outcomes of Patients with Metastatic Well-differentiated Type III Gastric Neuroendocrine Tumor - a Retrospective Study.",
-   "abstract": "Metastatic well-differentiated gastric neuroendocrine tumors (gNETs) are rare, and data on their clinical course and treatment response remain limited. We conducted a population-based retrospective study of outcomes in patients with metastatic well-differentiated gNETs treated in British Columbia, Canada. Patients with cytologically or histologically confirmed metastatic, well-differentiated gNET evaluated by Medical Oncology between January 2009 and August 2024 were identified through the Provincial Cancer Registry; poorly differentiated neuroendocrine carcinomas were excluded. Overall survival (OS) was defined from diagnosis of metastatic disease to death from any cause, and progression-free survival (PFS) from initiation of first-line systemic therapy to progression or death. Survival was estimated using Kaplan-Meier methods. Eighteen patients were included; all tumors were clinically consistent with Type III gNETs. Median age was 71 years, and 67% were male. Most patients (83%) presented with de novo metastatic disease, with liver involvement in 89%. Tumor grades were G1 (22%), G2 (61%), and G3 (17%). Fifteen patients received systemic therapy, most commonly a somatostatin analogue (SSA, n=12). Median PFS was 11.7 months overall and significantly shorter in G3 (2.2 months) versus G2 (11.7 months) and G1 (42.3 months) disease (p=0.048). Median OS was 18.5 months and decreased with increasing grade (82.5, 22.9, and 3.9 months for G1, G2, and G3, respectively). Metastatic well-differentiated Type III gNETs demonstrate aggressive clinical behavior and limited benefit from currently available systemic therapies. Given the small sample size and heterogeneous treatment exposure, these findings should be regarded as hypothesis-generating, and prospective studies addressing this rare subtype are urgently needed.",
-   "journal": "Endocrine oncology (Bristol, England)",
-   "year": "2026",
-   "authors": [
-    "Renata D'Alpino Peixoto",
-    "Emma Titmuss",
-    "Joao Paulo Solar-Vasconcelos",
-    "Jonathan M Loree"
-   ],
-   "doi": "10.1530/EO-26-0024",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43250116/"
-  },
-  {
-   "pmid": "43249917",
-   "title": "Genetic predisposition to pediatric hepatoblastoma: syndromic risk, surveillance, and WNT/ &#x3b2; -catenin therapeutic implications.",
-   "abstract": "Hepatoblastoma is the most common primary malignant liver tumor of childhood and is increasingly recognized within the broader framework of pediatric cancer predisposition. Although most cases are sporadic, clinically important subsets arise in association with overgrowth and imprinting disorders, hereditary polyposis syndromes, chromosomal disorders, developmental syndromes, and selected metabolic or perinatal risk contexts. This review synthesizes the genetic syndromes associated with hepatoblastoma, summarizes surveillance strategies using alpha-fetoprotein and abdominal ultrasound, and examines the biological and clinical relevance of WNT/ &#x3b2; -catenin signaling. It also addresses familial adenomatous polyposis, sporadic occurrence in rare and exceedingly rare genetic syndromes, activation of germline and somatic pathways, therapeutic challenges, emerging clinical trials, and future research directions. Recognizing syndromic predisposition and risk tier has direct implications for early detection, genetic counseling, family testing, trial design, and biologically informed treatment strategies.",
-   "journal": "Frontiers in pediatrics",
-   "year": "2026",
-   "authors": [
-    "Consolato M Sergi"
-   ],
-   "doi": "10.3389/fped.2026.1944673",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43249917/"
-  },
-  {
-   "pmid": "43249845",
-   "title": "Open Surgical Resection for Late Intravascular Recurrence of Pheochromocytoma in the Inferior Vena Cava: A Case Report.",
-   "abstract": "Pheochromocytoma occasionally develops into metastatic disease; however, delayed intravascular recurrence within the inferior vena cava after primary tumor resection is extremely rare. A 50-year-old man underwent laparoscopic right adrenalectomy for pheochromocytoma with vascular invasion and a Grading System for Adrenal Pheochromocytoma and Paraganglioma score of 6. Two years later, pulmonary metastasis was resected. Subsequently, interaortocaval lymph node metastasis and a suspected intravascular lesion adjacent to the liver were detected. Ultrasonography confirmed a tumor within the inferior vena cava. During follow-up, lymph node enlargement and persistent elevation of urinary normetanephrine were observed. Open surgical metastasectomy was performed, and no recurrence has been observed for 12&#x2009;months. Late intravascular recurrence of pheochromocytoma can occur, and surgical resection may provide effective control in selected patients with localized recurrence.",
-   "journal": "IJU case reports",
+   "pmid": "43253237",
+   "title": "Impact of elimination of hepatitis B virus- and human papillomavirus-related cancers on resource utilization in the United States and Europe.",
+   "abstract": "This study evaluated the potential impact of implementing the World Health Organization (WHO) elimination strategies for viral hepatitis and cervical cancer on cancer-related healthcare resource utilization in the United States (US) and five Western European (5WE) countries (France, Germany, Italy, Spain, and the United Kingdom). The analysis also evaluated additional cancers associated with human papillomavirus (HPV), including anal, oropharyngeal, penile, vaginal, and vulvar cancers. The analysis was conducted in two phases. Phase 1 modeled the impact of achieving WHO targets including a 90% reduction in HBV infections and reducing cervical cancer incidence to fewer than 4 cases per 100,000 women. Phase 2 estimated a hypothetical 90% reduction in other HPV-related cancers. Epidemiological data for 2024 were sourced from the CancerMPact&#xae; database, and population attributable fractions were applied to estimate cancer cases linked to HBV/HPV. Achieving WHO targets was projected by the model to prevent approximately 23,300 cases of hepatocellular carcinoma and cervical cancer, resulting in 12,631 fewer surgeries, 11,606 fewer patients needing systemic anti-cancer therapy (SACT), and 8,064 fewer patients requiring radiation therapy annually. Under the hypothetical scenario in which 90% elimination of non-cervical HPV-related cancers was achieved, the model estimated that an additional 39,249 patients would avoid a cancer diagnosis, with approximately 16,202 fewer patients needing surgery, 21,657 fewer requiring SACT, and 19,593 fewer needing radiation therapy. These model-based estimates suggest that achieving WHO elimination goals could substantially reduce the burden of HBV- and HPV-related cancers, demonstrating the potential benefits of broader vaccination efforts. Cancer remains a major global public health challenge, contributing substantially to morbidity and mortality. A notable portion of cancer cases are attributable to viral infections, with hepatitis B and C viruses (HBV and HCV) being major contributors to liver cancer, and human papillomavirus (HPV), which is associated with cervical, penile, anal, vulvar, vaginal, and certain head and neck cancers. Preventive strategies, including vaccination programs, have reduced the incidence and the overall burden of these attributed cancers. The World Health Organization (WHO) has set ambitious targets to eliminate virus-related cancers by 2030, with a particular focus on HPV and HBV. While global and national targets are well defined, understanding how these infections and their downstream effects impact healthcare infrastructure is crucial to inform the decision-making process for implementing and managing preventive strategies. The results of this analysis suggest that the successful implementation of the WHO elimination strategies could substantially reduce medical resource utilization in France, Germany, Italy, Spain, the United Kingdom, and the United States. An estimated 23,300 cases of hepatocellular carcinoma and cervical cancer could be prevented, resulting in 12,631 fewer patients requiring surgical procedures, 11,606 fewer patients requiring systemic anti-cancer therapy, and 8,064 fewer patients requiring radiation therapy annually. These findings provide valuable evidence to guide policymakers in prioritizing public health interventions that yield broad and lasting impacts on population health and healthcare systems.",
+   "journal": "Human vaccines & immunotherapeutics",
    "year": "2027",
    "authors": [
-    "Yuta Mine",
-    "Waku Takigawa",
-    "Takahiro Mizui",
-    "Minoru Esaki",
-    "Ryoko Saito-Koyama",
-    "Yoshiyuki Matsui"
+    "Kevin M Bakker",
+    "Amanda L Eiden",
+    "Ga&#xeb;lle Farge",
+    "Olga Ovcinnikova-Hutchings",
+    "Kayla Engelbrecht",
+    "Marcie Fisher-Borne",
+    "Carey Strader",
+    "Otavio Clark",
+    "Josh Lankin",
+    "Goran Bencina"
    ],
-   "doi": "10.1002/iju5.70308",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43249845/"
+   "doi": "10.1080/21645515.2026.2779454",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253237/"
   },
   {
-   "pmid": "43249786",
-   "title": "A DAMPs-related signature identifies STC2 as a mediator of tumor-promoting macrophage remodeling in hepatocellular carcinoma.",
-   "abstract": "Damage-associated molecular patterns (DAMPs) link cellular stress, chronic inflammation, and immune remodeling, but their prognostic value and relationship with immune remodeling involving macrophages (M&#x3c6;s) in hepatocellular carcinoma (HCC) remain incompletely defined. Single-cell and bulk RNA sequencing data were integrated to identify DAMPs-related genes and develop a prognostic signature in the TCGA-LIHC cohort, followed by validation in three independent cohorts and evaluation of immune infiltration and predicted immunotherapy response. STC2 was prioritized for functional evaluation using HCC cell-M&#x3c6; co-culture and in vivo models, with molecular docking, CD18 blockade, and AKT modulation for mechanistic investigation. An eight-gene DAMPs-related prognostic signature stratified survival risk across multiple cohorts, with the high-risk group showing poorer overall survival and enrichment of M2-like M&#x3c6; features associated with immunosuppression. Among the signature genes, STC2 was prioritized based on its association with estimated M&#x3c6; infiltration, particularly M2-like M&#x3c6; features. STC2 was upregulated in HCC tissues and cell lines, and visual inspection of representative immunofluorescence images suggested more CD68 + CD206 + M&#x3c6;s in the section with stronger STC2 staining. Using HCC cell models with STC2 knockdown or overexpression, we demonstrated that tumor cell-derived STC2 promoted M2-like M&#x3c6; remodeling and altered M&#x3c6; secretory functions, which were associated with changes in M&#x3c6;-mediated HCC-cell phenotypes and angiogenic activity. In vivo xenograft experiments further supported these tumor-promoting effects. Mechanistically, CD18 blockade attenuated STC2-associated changes in CD206 expression and AKT phosphorylation, while AKT modulation altered M2-like M&#x3c6; features. These findings support the involvement of CD18 and AKT signaling in STC2-associated M&#x3c6; remodeling. This study establishes a DAMPs-related prognostic signature for HCC and supports a role for STC2 in M2-like M&#x3c6; remodeling and associated tumor-promoting effects. The findings suggest potential involvement of CD18 and AKT signaling in this process, providing a basis for further investigation of STC2-associated tumor cell-M&#x3c6; interactions in HCC.",
-   "journal": "Frontiers in immunology",
+   "pmid": "43253018",
+   "title": "Drug repurposing identifies topiramate as an EPAS1/HIF-2&#x3b1;-dependent modulator of CTL differentiation and tumor cytotoxicity.",
+   "abstract": "Cytotoxic T lymphocyte (CTL) exhaustion limits cancer immunotherapy efficacy. Screening 1,971 FDA-approved compounds identified topiramate as a potent CTL enhancer, increasing antigen-specific cytotoxicity in a dose-dependent, T-cell-intrinsic manner. In immunocompetent mouse models, topiramate suppressed tumor growth with ~50% complete regression in Hepa1-6-bearing mice and remodeled the tumor microenvironment by enriching activated, IFN- &#x3b3; -producing, and central memory-like CD8&#x207a; T cells while reducing terminal exhaustion. Transcriptomic profiling revealed enhanced TCR activation and stemness programs, with EPAS1 (HIF-2&#x3b1;) as a key mediator. Single-cell RNA-seq of human HCC TILs confirmed an EPAS1 expression gradient declining from central memory to exhausted CD8&#x207a; T cells. EPAS1 silencing or belzutifan-mediated inhibition attenuated topiramate-enhanced cytotoxicity and memory differentiation. Topiramate potentiated antigen-dependent TCR signaling with PI3K-AKT pathway enrichment and attenuated mitochondrial dysfunction, with reduced ROS accumulation and lower mitochondrial membrane potential but unchanged mitochondrial mass. It also enhanced adaptive T-cell immunity and improved the efficacy of adoptive T-cell therapy in orthotopic HCC and B16-OVA melanoma models. Collectively, topiramate promotes durable, less-exhausted CTL immunity at least in part through EPAS1 -linked differentiation and coordinated TCR and mitochondrial reprogramming, supporting its repurposing as a clinically translatable strategy for T-cell-based immunotherapy.",
+   "journal": "Oncoimmunology",
    "year": "2026",
    "authors": [
-    "Dan Xiang",
-    "Zhihang Yu",
-    "Shijing Tang",
-    "Yuqing Zhao",
-    "Xuehua Kong",
-    "Shiyu Cao",
-    "Shan Yu",
-    "Jingying Zhou",
-    "Liang Duan"
+    "Na Ma",
+    "Xiangling Huang",
+    "Fang Liu",
+    "Liangyun Zhang",
+    "Li Guo",
+    "Huiqiong Fang",
+    "Luyi Wang",
+    "Jiayi Xie",
+    "Wei Zhu",
+    "Xinyu Lu"
    ],
-   "doi": "10.3389/fimmu.2026.2022540",
-   "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43249786/"
+   "doi": "10.1080/2162402X.2026.2784598",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253018/"
   },
   {
-   "pmid": "43249774",
-   "title": "Single-cell RNA sequencing identifies a candidate Lgals9 - Cd44 communication axis between activated hepatic stellate cells and T cells in MenSC-treated mice with alcohol-related liver fibrosis.",
-   "abstract": "This study aimed to evaluate the effects of menstrual blood-derived mesenchymal stromal cells (MenSCs) on alcohol-related liver fibrosis (ALD-LF) in mice and to identify candidate cell-cell communication signals associated with MenSC treatment. A mouse model of ALD-LF was established, followed by tail-vein administration of MenSCs. Serological and histopathological analyses were performed to evaluate liver injury, inflammation, and fibrosis. The animal experiment included Normal, Model, Vehicle, and MenSC groups; Model mice received no intravenous injection, whereas Vehicle mice received phosphate-buffered saline on the same schedule. Single-cell RNA sequencing (scRNA-seq) was performed on liver tissues from the Normal, Model, and MenSC groups to characterize changes in hepatic cell populations and cellular states and to infer potential intercellular communication. Particular attention was paid to interactions between hepatic stellate cells and immune cells. Compared with the Vehicle group, MenSC treatment reduced serum markers of liver injury and inflammation, collagen deposition, and the expression of markers associated with hepatic stellate cell activation in mice with ALD-LF. scRNA-seq analysis further showed that MenSC treatment was associated with reduced inflammation-, chemotaxis-, and extracellular matrix-related transcriptional features, together with changes in cell-cycle regulation, DNA repair, and metabolic processes. Analysis of predicted intercellular communication revealed changes in interactions between HSCs and immune cells after MenSC treatment. Notably, the Lgals9-Cd44 (Gal-9-CD44) ligand-receptor interaction between activated HSCs (aHSCs) and T cells was predicted mainly in the MenSC group. This finding, together with the observed changes in T-cell subsets and T-cell-related transcriptional features, suggests a potential association between aHSC-T-cell communication and the immune changes accompanying MenSC treatment. MenSC treatment attenuated inflammatory and fibrotic features in mice with ALD-LF and was associated with changes in hepatic cellular states and predicted intercellular communication. The predicted Lgals9-Cd44 interaction between aHSCs and T cells is a candidate communication signal that may relate to the T-cell changes observed after MenSC treatment. However, its functional and causal roles in MenSC-mediated attenuation of liver fibrosis remain to be determined through further experimental validation.",
-   "journal": "Frontiers in cell and developmental biology",
+   "pmid": "43252698",
+   "title": "Dysfunction of DNTs in Aplastic Anemia is Associated With TIM-3 Expression and Functional Exhaustion.",
+   "abstract": "In aplastic anemia (AA), dysregulated T-cell activity impairs hematopoiesis, leading to immune-mediated bone marrow failure. Double-negative T cells (DNTs) exhibit diverse pro-inflammatory or immunoregulatory functions across autoimmune diseases, yet their role in AA remains unclear. Peripheral blood samples were obtained from 23 patients with AA who had received immunosuppressive therapy (IST) and 18 healthy controls (HCs). Flow cytometry was performed to assess the frequency of DNTs among CD3 + T cells, the expression of co-inhibitory receptors (Cytotoxic T-Lymphocyte Antigen 4 (CTLA-4), Programmed Cell Death Protein 1 (PD-1), Lymphocyte Activation Gene-3 (LAG-3), and T cells immunoglobulin and mucin-domain containing-3 (TIM-3)), and the intracellular production of tumor necrosis factor-alpha (TNF-&#x3b1;) and interferon-gamma (IFN-&#x3b3;). Patients with AA exhibited reduced frequencies of peripheral blood DNTs and impaired TNF-&#x3b1; and IFN-&#x3b3; production, with a marked reduction in the frequency of IFN-&#x3b3; + TNF-&#x3b1; + double-producing cells. These functional alterations were accompanied by an increased frequency of TIM-3 + cells among DNTs, particularly those expressing TIM-3 alone. In contrast, CD4 + and CD8 + T cells from patients showed reduced frequencies of cells expressing other inhibitory receptors, particularly CTLA-4 and LAG-3, accompanied by increased frequencies of IFN-&#x3b3;-producing cells. Patients with AA exhibit distinct phenotypic and functional alterations in DNTs, characterized by increased TIM-3 positivity and reduced pro-inflammatory cytokine production. The contrasting patterns of inhibitory receptor expression across T-cell subsets underscore the importance of subset-specific immune profiling for a more comprehensive understanding of immune dysregulation in AA.",
+   "journal": "Frontiers in bioscience (Landmark edition)",
    "year": "2026",
    "authors": [
-    "Jingyu Cui",
-    "Zhiyuan Wei",
-    "Yingshan Fu",
-    "Muqing Wu",
-    "Qiang Chen",
-    "Man Lin",
-    "Xinping Chen",
-    "Tao Wu"
+    "Sini Fan",
+    "Yuping Zhang",
+    "Xueqin Li",
+    "Xiaoqing He",
+    "Mengjun Zhong",
+    "Shujuan Wu",
+    "Qiuzhi Qin",
+    "Guixuan Huang",
+    "Wei Bian",
+    "Yangqiu Li",
+    "Yi Zhang",
+    "Bo Li"
    ],
-   "doi": "10.3389/fcell.2026.2033073",
+   "doi": "10.31083/FBL57078",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43252698/"
+  },
+  {
+   "pmid": "43252488",
+   "title": "Yersinia enterocolitica Outbreak in Sanctuary Chimpanzees (Pan troglodytes).",
+   "abstract": "Yersinia enterocolitica can cause enteric and systemic disease in nonhuman primates (NHPs). This retrospective case series describes an outbreak in sanctuary chimpanzees (Pan troglodytes). Medical records were reviewed for chimpanzees meeting confirmed or probable case definitions. Of 18 affected chimpanzees, 4 (22%) were confirmed and 14 (78%) probable cases. All had lethargy and hyporexia; 13 (72%) diarrhea, 9 (50%) respiratory signs and 4 (22%) muscle weakness. Of 7 chimpanzees with bloodwork, 4 (57%) had neutrophilia and increased liver enzymes, and 3 (43%) had leukocytosis and azotemia. Y. enterocolitica was isolated from feces (n&#x2009;=&#x2009;2) and hepatic abscesses (n&#x2009;=&#x2009;2). Both chimpanzees examined post-mortem had severe hepatitis. Cefpodoxime was the primary oral antimicrobial treatment offered to all sanctuary chimpanzees. Sixteen cases (89%) recovered fully. Y. enterocolitica can cause acute to subacute enteric and systemic disease in chimpanzees. Appropriate diagnostic testing, antimicrobial treatment, and outbreak control are important.",
+   "journal": "Journal of medical primatology",
+   "year": "2027",
+   "authors": [
+    "Jenny E Jaffe",
+    "Jenny K Lau",
+    "Lauri Crimmins",
+    "Ian N Moore",
+    "Melissa A Roy"
+   ],
+   "doi": "10.1111/jmp.70139",
+   "field": "Hepatitis",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43252488/"
+  },
+  {
+   "pmid": "43253407",
+   "title": "BGMSNet: A multiscale perception network for liver tumor CT image segmentation.",
+   "abstract": "Accurate liver tumor segmentation from computed tomography (CT) images is challenging because of variations in lesion size and morphology, blurred boundaries, low contrast, and interference from surrounding tissues. To address these challenges, we propose BGMSNet, a U-Net-based multiscale perception network incorporating three complementary modules. The lesion-aware adaptive multiscale context module (LA-MSCM) combines convolutional branches with different receptive fields and adaptive scale weighting to enhance multiscale lesion representation. The EMA attention skip fusion module (EMA-Skip) uses decoder-guided attention to refine encoder features and suppress background redundancy, while the multiscale boundary refinement module (MS-BRM) strengthens boundary-related representations during decoding. Comparative experiments on the LiTS dataset were evaluated across three random seeds (11, 42, and 2026). Among seven segmentation models, BGMSNet achieved the highest mean Dice of 0.9097&#x2009;&#xb1;&#x2009;0.0096 and mean IoU of 0.8407&#x2009;&#xb1;&#x2009;0.0121, together with an ASD of 1.7364&#x2009;&#xb1;&#x2009;0.3265 and an HD95 of 17.4092&#x2009;&#xb1;&#x2009;2.1664. Additional robustness experiments under Gaussian noise, Gaussian blur, and contrast reduction showed relatively small decreases in segmentation accuracy as image quality deteriorated. These results demonstrate the effectiveness of BGMSNet in improving region overlap accuracy and maintaining segmentation performance under image degradation.",
+   "journal": "PloS one",
+   "year": "2026",
+   "authors": [
+    "Jing Shen",
+    "Jian Gao",
+    "Lipeng Gao",
+    "Meng Chen"
+   ],
+   "doi": "10.1371/journal.pone.0364834",
    "field": "Liver cancer",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43249774/"
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253407/"
+  },
+  {
+   "pmid": "43253242",
+   "title": "Hepatic succinate dehydrogenase is a pivotal center of systemic metabolism and nitrogen disposal.",
+   "abstract": "Succinate dehydrogenase (SDH) is a crucial metabolic node bridging the Krebs cycle and the electron transport chain (ETC). Despite mutations in SDH subunits being associated with metabolic diseases, their underlying pathophysiological mechanisms remain poorly defined. Here, we report that mice with liver-specific SDHB deficiency (Sdhb L-/- ) exhibited systemic growth retardation, progressive fat depletion, and premature lethality. Additionally, hepatic SDHB deficiency impaired gluconeogenesis and nitrogen disposal, which leads to hypoglycemia, hyperammonemia, and liver damage. These lethal defects were completely resolved by high-sucrose or high-fat diets, but exacerbated by a high-protein diet, indicating a critical role for nitrogen metabolism. Mechanistically, SDHB loss disrupted complex II assembly and activated a succinate-HIF1&#x3b1;-c-Myc axis to upregulate catabolism. Notably, a short-term succinate treatment ameliorated hepatic steatosis and hyperglycemia in Ob/Ob mice. Collectively, our findings unveil an indispensable role for hepatic complex II in regulating systemic metabolism and nitrogen disposal, thus offering potential avenues for treating related metabolic disorders.",
+   "journal": "Cell reports",
+   "year": "2026",
+   "authors": [
+    "Chenglong Mu",
+    "Biao Ma",
+    "Meng Wang",
+    "Dan Liu",
+    "Qiufen Bi",
+    "Dameng Li",
+    "Jinming Liu",
+    "Guangfeng Geng",
+    "Linbo Chen",
+    "Tian Zhao",
+    "Hongcheng Cheng",
+    "Kaili Ma",
+    "Hao Wu",
+    "Lei Liu",
+    "Yong Zhang",
+    "Yungang Zhao",
+    "Guanghou Shui",
+    "Qi Ma",
+    "Hui Liu",
+    "Zhibo Liu",
+    "Lin Yang",
+    "Yanjun Li",
+    "Fang Huang",
+    "Xudong Liao",
+    "Bo Ma",
+    "Quan Chen",
+    "Yushan Zhu"
+   ],
+   "doi": "10.1016/j.celrep.2026.118501",
+   "field": "Liver cancer",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253242/"
+  },
+  {
+   "pmid": "43253236",
+   "title": "CEUS LI-RADS With Washout Criterion of 45 Seconds Shows Comparable Diagnostic Performance for Focal Liver Lesions Compared With CT/MRI.",
+   "abstract": "To determine the diagnostic performance of Contrast-enhanced ultrasound (CEUS) Liver Imaging Reporting and Data System (LI-RADS) based on different washout onset times for hepatocellular carcinoma (HCC) in focal liver lesions. This retrospective study included patients with focal liver lesions at risk for HCC who underwent both CEUS and CT/MRI. Diagnostic performance of CEUS LI-RADS based on current and literature-reported criteria for washout onset time (60 vs. 45s) was calculated and compared against CT/MRI LI-RADS. A total of 205 patients (156 male, median age of 56 years) with 205 focal liver lesions (151 malignant lesions) were included. For LR-M, the washout time 0.05). Incorporating washout time of 45 seconds into CEUS LI-RADS can significantly improve diagnostic performance, and it is comparable to that of CT/MRI LI-RADS.",
+   "journal": "Ultrasound quarterly",
+   "year": "2027",
+   "authors": [
+    "Zhixian Zhu",
+    "Mengjiao Zhu",
+    "Yang Wang",
+    "Size Wu"
+   ],
+   "doi": "10.1097/RUQ.0000000000000768",
+   "field": "Liver cancer",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253236/"
+  },
+  {
+   "pmid": "43253233",
+   "title": "Contrast-Enhanced Ultrasound Evaluation of Hepatocellular Carcinomas Treated With Nonradiation Locoregional Therapies: A Pictorial Essay.",
+   "abstract": "Locoregional therapies are central to hepatocellular carcinoma (HCC) management in patients who are not surgical candidates or as a bridge to transplantation. Accurate post-treatment evaluation is critical to assess therapeutic efficacy, accurately detect residual or recurrent disease, and guide retreatment decisions. Contrast-enhanced ultrasound (CEUS) provides real-time, radiation-free assessment of tumor vascularity for characterization of treatment response, enabling early detection of viable tumor and longitudinal follow-up. The LI-RADS CEUS Nonradiation Treatment Response Assessment algorithm (TRA v2024) now standardizes post-treatment interpretation across ablation, nonradiation intra-arterial embolization, and surgical resection. This pictorial essay reviews applications of CEUS in the evaluation of HCC following nonradiation locoregional therapies. Emphasis is placed on the LI-RADS CEUS TRA v2024, including interpretation of case-based examples across different categories. It also reviews a standardized CEUS protocol, discusses common pitfalls with illustrative examples, and explores research gaps and future directions.",
+   "journal": "Ultrasound quarterly",
+   "year": "2027",
+   "authors": [
+    "Fregenet Gichamo",
+    "Mojdeh Mirmomen",
+    "Adam C Searleman",
+    "Krishna Mundada",
+    "Yuko Kono",
+    "David T Fetzer",
+    "John Eisenbrey",
+    "Andrej Lyshchik",
+    "Aman Khurana"
+   ],
+   "doi": "10.1097/RUQ.0000000000000760",
+   "field": "Liver cancer",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43253233/"
   }
  ],
- "lastUpdated": "2026-12-29T10:15:40.253521+00:00",
+ "lastUpdated": "2026-12-30T03:19:46.322796+00:00",
  "fields": [
   "cardiology",
   "immunotherapy",

@@ -65,14 +65,6 @@
    "source": "https://movie.douban.com/subject/35807331/"
   },
   {
-   "name": "楚弓计划",
-   "type": "书籍",
-   "rating": "7.5",
-   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/37308184/",
-   "source": "https://book.douban.com/subject/37308184/"
-  },
-  {
    "name": "精神分析中的生与死",
    "type": "书籍",
    "rating": "8.9",
@@ -81,53 +73,61 @@
    "source": "https://book.douban.com/subject/38923478/"
   },
   {
-   "name": "谈宋",
-   "type": "书籍",
-   "rating": "8.5",
-   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38996798/",
-   "source": "https://book.douban.com/subject/38996798/"
-  },
-  {
-   "name": "文化想象的永恒双极",
-   "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38915055/",
-   "source": "https://book.douban.com/subject/38915055/"
-  },
-  {
-   "name": "中国早期方术与文献丛考",
+   "name": "从“妇功”到“劳动”",
    "type": "书籍",
    "rating": "",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38915065/",
-   "source": "https://book.douban.com/subject/38915065/"
+   "doubanLink": "https://book.douban.com/subject/38613713/",
+   "source": "https://book.douban.com/subject/38613713/"
   },
   {
-   "name": "黎明的祈愿",
+   "name": "鲸歌",
    "type": "书籍",
    "rating": "",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38569224/",
-   "source": "https://book.douban.com/subject/38569224/"
+   "doubanLink": "https://book.douban.com/subject/39040614/",
+   "source": "https://book.douban.com/subject/39040614/"
   },
   {
-   "name": "萧条时代的爱情",
+   "name": "胡桃木农场笔记",
    "type": "书籍",
-   "rating": "",
-   "comment": "<img src=\"https://img2.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/38899092/",
-   "source": "https://book.douban.com/subject/38899092/"
+   "rating": "8.7",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38926072/",
+   "source": "https://book.douban.com/subject/38926072/"
   },
   {
-   "name": "别样书写",
+   "name": "成为你自己",
    "type": "书籍",
-   "rating": "",
+   "rating": "9",
    "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
-   "doubanLink": "https://book.douban.com/subject/37930973/",
-   "source": "https://book.douban.com/subject/37930973/"
+   "doubanLink": "https://book.douban.com/subject/38913516/",
+   "source": "https://book.douban.com/subject/38913516/"
+  },
+  {
+   "name": "暗涌",
+   "type": "书籍",
+   "rating": "9.2",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39011887/",
+   "source": "https://book.douban.com/subject/39011887/"
+  },
+  {
+   "name": "那片美洲",
+   "type": "书籍",
+   "rating": "8.2",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38595081/",
+   "source": "https://book.douban.com/subject/38595081/"
+  },
+  {
+   "name": "潮涌东南",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38926073/",
+   "source": "https://book.douban.com/subject/38926073/"
   }
  ],
- "lastUpdated": "2026-12-31T09:58:40.275218+00:00"
+ "lastUpdated": "2027-01-01T03:19:52.407368+00:00"
 }

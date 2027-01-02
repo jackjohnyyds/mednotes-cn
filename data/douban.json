@@ -19,7 +19,7 @@
   {
    "name": "克里夫·布斯的惊险再冒险",
    "type": "电影",
-   "rating": "7.9",
+   "rating": "8.0",
    "comment": "</p><p><img src=\"https://img3.doubanio.com/view/photo/m_rati…",
    "doubanLink": "https://movie.douban.com/subject/37296243/",
    "source": "https://movie.douban.com/subject/37296243/"
@@ -63,7 +63,71 @@
    "comment": "</p><p><img src=\"https://img3.doubanio.com/view/photo/m_rati…",
    "doubanLink": "https://movie.douban.com/subject/38208000/",
    "source": "https://movie.douban.com/subject/38208000/"
+  },
+  {
+   "name": "心物件",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38676732/",
+   "source": "https://book.douban.com/subject/38676732/"
+  },
+  {
+   "name": "人类考察箴言录",
+   "type": "书籍",
+   "rating": "7.5",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38685810/",
+   "source": "https://book.douban.com/subject/38685810/"
+  },
+  {
+   "name": "书籍的秩序",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38634736/",
+   "source": "https://book.douban.com/subject/38634736/"
+  },
+  {
+   "name": "你喜欢更黑暗",
+   "type": "书籍",
+   "rating": "8.6",
+   "comment": "<img src=\"https://img3.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38995390/",
+   "source": "https://book.douban.com/subject/38995390/"
+  },
+  {
+   "name": "我是肖大妹",
+   "type": "书籍",
+   "rating": "8.5",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39032632/",
+   "source": "https://book.douban.com/subject/39032632/"
+  },
+  {
+   "name": "向上的流动",
+   "type": "书籍",
+   "rating": "7.4",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38941278/",
+   "source": "https://book.douban.com/subject/38941278/"
+  },
+  {
+   "name": "小动物学历史",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/39130449/",
+   "source": "https://book.douban.com/subject/39130449/"
+  },
+  {
+   "name": "潮涌东南",
+   "type": "书籍",
+   "rating": "",
+   "comment": "<img src=\"https://img9.doubanio.com/view/subject/m/public/s3…",
+   "doubanLink": "https://book.douban.com/subject/38926073/",
+   "source": "https://book.douban.com/subject/38926073/"
   }
  ],
- "lastUpdated": "2027-01-01T10:29:17.077820+00:00"
+ "lastUpdated": "2027-01-02T03:18:14.502523+00:00"
 }

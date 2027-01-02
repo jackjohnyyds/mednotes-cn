@@ -103,6 +103,54 @@
    "source": "WHO 新闻",
    "summary": "Nine CEPI-supported candidate vaccines are part of the COVAX initiative, with a further nine candidates under evaluation, and procurement conversations on-going…",
    "english": true
+  },
+  {
+   "title": "Why your hangover might feel especially bad - and food swaps to try today",
+   "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+   "time": "Fri, 01 Jan 2027 01:43:13 GMT",
+   "source": "BBC Health",
+   "summary": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
+   "english": true
+  },
+  {
+   "title": "Lifelong smoking ban for under-18s starts in UK",
+   "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+   "time": "Fri, 01 Jan 2027 00:03:29 GMT",
+   "source": "BBC Health",
+   "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
+   "english": true
+  },
+  {
+   "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
+   "link": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
+   "time": "Thu, 31 Dec 2026 10:50:55 GMT",
+   "source": "BBC Health",
+   "summary": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
+   "english": true
+  },
+  {
+   "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
+   "time": "Tue, 29 Dec 2026 03:21:17 GMT",
+   "source": "BBC Health",
+   "summary": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
+   "english": true
+  },
+  {
+   "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
+   "link": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
+   "time": "Mon, 28 Dec 2026 10:02:37 GMT",
+   "source": "BBC Health",
+   "summary": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
+   "english": true
+  },
+  {
+   "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+   "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+   "time": "Mon, 28 Dec 2026 09:09:15 GMT",
+   "source": "BBC Health",
+   "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+   "english": true
   }
  ],
  "progress": {
@@ -123,6 +171,46 @@
     "source": "人民网健康",
     "time": "2027-01-02",
     "summary": "作为新版医保目录最受关注的创新疗法之一——CAR‑T，也就是嵌合抗原受体T细胞治疗药品也首次被纳入国家基本医保。昨天，多名接受治疗的患者拿到了CAR-T医保治疗“账单”，曾经百万元级的“天价抗癌药”实现临床可及。 此外值得注意的是：CAR‑T有着明确的适用条件，并不是“人人适用”的“万能抗癌药”。曾经公开价格上百万元的…",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2027-01-02"
+   },
+   {
+    "title": "2026 CCHIO | 陈蔚教授：ERAS落地高龄肿瘤患者难点解析，多模式镇痛助力肿瘤全程管理",
+    "link": "https://www.medsci.cn/article/show_article.do?id=30229e340125",
+    "source": "梅斯医学",
+    "time": "2027-01-02",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2027-01-02"
+   },
+   {
+    "title": "年度盘点 | 任刚教授：头颈部肿瘤放疗联合系统治疗2026年度进展——精准加减与联合模式优化",
+    "link": "https://www.medsci.cn/article/show_article.do?id=b8059e340026",
+    "source": "梅斯医学",
+    "time": "2027-01-02",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2027-01-02"
+   },
+   {
+    "title": "幽门螺杆菌治疗最新方案（2026版）",
+    "link": "https://www.medsci.cn/article/show_article.do?id=2a8b9e3399fe",
+    "source": "梅斯医学",
+    "time": "2027-01-02",
+    "summary": "",
+    "english": false,
+    "cat": "disease",
+    "firstSeen": "2027-01-02"
+   },
+   {
+    "title": "2026 梅斯医学【肿瘤科】期刊文献年度风向榜",
+    "link": "https://www.medsci.cn/article/show_article.do?id=563a9e16962a",
+    "source": "梅斯医学",
+    "time": "2027-01-02",
+    "summary": "",
     "english": false,
     "cat": "disease",
     "firstSeen": "2027-01-02"
@@ -160,46 +248,6 @@
    {
     "title": "“白大褂不要穿得像个杀猪匠”，主任痛批医生“乱穿搭”！医护直言上班冻得瑟瑟发抖；医院精打细算，被患者投诉舍不得开空调",
     "link": "https://www.medsci.cn/article/show_article.do?id=f6ef9e3349db",
-    "source": "梅斯医学",
-    "time": "2027-01-01",
-    "summary": "",
-    "english": false,
-    "cat": "disease",
-    "firstSeen": "2027-01-01"
-   },
-   {
-    "title": "郑州大学，最新AM：顺铂纳米转化器突破化疗免疫治疗瓶颈",
-    "link": "https://www.medsci.cn/article/show_article.do?id=c0889e3333bf",
-    "source": "梅斯医学",
-    "time": "2027-01-01",
-    "summary": "",
-    "english": false,
-    "cat": "disease",
-    "firstSeen": "2027-01-01"
-   },
-   {
-    "title": "恩替卡韦临床用药中的释疑解惑（上）",
-    "link": "https://www.medsci.cn/article/show_article.do?id=87419e3331cb",
-    "source": "梅斯医学",
-    "time": "2027-01-01",
-    "summary": "",
-    "english": false,
-    "cat": "disease",
-    "firstSeen": "2027-01-01"
-   },
-   {
-    "title": "2026 梅斯医学【心血管科】期刊文献年度风向榜",
-    "link": "https://www.medsci.cn/article/show_article.do?id=e39e9e165402",
-    "source": "梅斯医学",
-    "time": "2027-01-01",
-    "summary": "",
-    "english": false,
-    "cat": "disease",
-    "firstSeen": "2027-01-01"
-   },
-   {
-    "title": "是否所有>60岁的急性髓系白血病老年患者均应接受非强化化疗？正方观点",
-    "link": "https://www.medsci.cn/article/show_article.do?id=a5629e3283a4",
     "source": "梅斯医学",
     "time": "2027-01-01",
     "summary": "",
@@ -411,5 +459,5 @@
    }
   ]
  },
- "lastUpdated": "2027-01-02T03:18:41.710140+00:00"
+ "lastUpdated": "2027-01-02T09:46:02.500959+00:00"
 }
